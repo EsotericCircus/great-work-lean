@@ -50,3 +50,37 @@ import GreatWorkLean
 #print axioms hopfThreshold_le_dcThreshold_iff
 #print axioms dcThreshold_lt_hopfThreshold_iff
 #print axioms all_modes_stable_iff_criticalDamping_lt
+
+#print axioms flipAt_self
+#print axioms flipAt_ne
+#print axioms hopfieldEnergy_flipAt_sub
+#print axioms hopfieldEnergy_strict_descent_of_hysteresis
+#print axioms hysteresis_trajectory_step_bound
+#print axioms sync_antiferromagnetic_two_cycle
+#print axioms attractor_margin_perturbation_stability
+
+#print axioms observational_equivalence_corrigible_gaming
+#print axioms corrigibility_separation_zero_one
+#print axioms verbal_compliance_masks_zero_downstream_corrigibility
+#print axioms naiveCouplingLoss_nonneg
+#print axioms naiveCouplingLoss_zero_at_zero_capability
+#print axioms coupling_pos_of_capability_floors
+
+#print axioms linear_coupling_iff_log_offset
+#print axioms scaled_log_iff_rpow_coupling
+#print axioms rpow_lt_linear_iff_log_gt
+#print axioms aggregate_hides_zero_coupling_subsystem
+#print axioms mean_prod_covariance_identity
+#print axioms complementary_specialists_require_inter_node_budget
+
+#print axioms isingDot3_penalizes_complementarity
+#print axioms unionCount3_rewards_complementarity
+#print axioms notP1_comm_notP2
+#print axioms notP2_noncomm_cnotP2C3_all_64
+#print axioms majorityThreeRel_gt_allThreeRel
+#print axioms majorityThreeRel_gt_single_iff
+
+#print axioms klPointwise_nonneg
+#print axioms klPointwise_eq_zero_iff
+#print axioms mutualInfo_nonneg
+#print axioms mutualInfo_eq_zero_iff_factorizes

@@ -5,3 +5,8 @@ import GreatWorkLean.LineageGateSoundness
 import GreatWorkLean.DiscreteHolonomy
 import GreatWorkLean.MetricSamplingInvariance
 import GreatWorkLean.CirculantStability
+import GreatWorkLean.HopfieldLyapunov
+import GreatWorkLean.CouplingProxyBlindSpot
+import GreatWorkLean.ScalingDualityComposition
+import GreatWorkLean.LatticeComplementarity
+import GreatWorkLean.MarkovShannonInseparability

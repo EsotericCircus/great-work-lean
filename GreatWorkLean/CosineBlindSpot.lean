@@ -1,7 +1,7 @@
 /-
-Copyright (c) 2026 GreatWorkLean Contributors. All rights reserved.
-Released under Apache 2.0 license as described in the file LICENSE.
-Authors: GreatWorkLean Contributors
+Copyright (c) 2026 Bull, Team Planet Earth. All rights reserved.
+Released under PolyForm Noncommercial 1.0.0 as described in the file LICENSE.
+Authors: Bull, Team Planet Earth
 -/
 module
 

@@ -1,6 +1,6 @@
 # great-work-lean
 
-Machine-checked Lean 4 + Mathlib formalizations for spectral stability, Byzantine graph propagation soundness, rational bounds on global cosine similarity, metric sampling invariance, typed epistemic ledgers, and discrete loop holonomy.
+Machine-checked Lean 4 + Mathlib formalizations for spectral stability, Byzantine graph propagation soundness, rational bounds on global cosine similarity, metric sampling invariance, typed epistemic ledgers, discrete loop holonomy, Hopfield Lyapunov stabilization, interventional corrigibility blind spots, scaling duality, lattice complementarity, and finite-state mutual information factorization.
 
 ## Toolchain & Dependencies
 
@@ -18,18 +18,34 @@ lake env lean scripts/check_axioms.lean
 
 Every theorem in this repository is required to compile with zero `sorry`, zero `admit`, and zero custom `axiom` declarations. Standard Lean foundations only (`propext`, `Classical.choice`, `Quot.sound`), verified in [`AXIOMS.txt`](AXIOMS.txt).
 
+## What Is Proven vs. What Is Not
+
+- **Proven (`[FORMAL]`):** All 73 theorems across the 12 Lean 4 modules listed below compile with zero `sorryAx` and zero custom axioms, certifying the exact algebraic, combinatorial, spectral, dynamical, and information-theoretic claims as stated in `GreatWorkLean/`.
+- **Not Proven (`[HYPOTHESIS]`):** Empirical claims—including whether interventional corrigibility predicts lower proxy-gaming rates in deployed systems and whether candidate threshold $\delta = 21/64 = 0.328125$ holds empirically—are **not** proven by Lean and remain unrun hypotheses. See [`docs/WHITE_PAPER_RELATIONAL_COUPLING_AND_NETWORK_INVARIANTS.md`](docs/WHITE_PAPER_RELATIONAL_COUPLING_AND_NETWORK_INVARIANTS.md) and [`docs/NETWORK_SYSTEMS_ENGINEERING_GUIDE.md`](docs/NETWORK_SYSTEMS_ENGINEERING_GUIDE.md).
+
 ## Module Roadmap
 
 | Module | Mathematical Scope | Status |
 | --- | --- | --- |
-| `GreatWorkLean/SmokeTest.lean` | Toolchain, Mathlib integration, and axiom-audit smoke test | Checkpoint 1 (Verified) |
-| `GreatWorkLean/CosineBlindSpot.lean` | Exact $\mathbb{Q}$ witness showing $\cos^2 \theta > 99/100$ under $4\times$ tail inflation | Verified (Checkpoint 2) |
-| `GreatWorkLean/LineageGateSoundness.lean` | Dual-gate and disjoint-pair soundness against Byzantine graph cascades | Verified (Checkpoint 2) |
-| `GreatWorkLean/EpistemicLedger.lean` | Indexed 5-tier claim type system and non-collapse isolation theorem | Verified (Checkpoint 2) |
-| `GreatWorkLean/CirculantStability.lean` | $5 \times 5$ circulant spectrum, damping threshold, and $\varphi^2$ Hopf/DC boundary | Verified (Checkpoint 3) |
-| `GreatWorkLean/MetricSamplingInvariance.lean` | Exact $\tau$-cancellation ($4/\pi$, $8/\pi$) vs. coordinate-gauge drift | Verified (Checkpoint 3) |
-| `GreatWorkLean/DiscreteHolonomy.lean` | Discrete $C_n$ loop holonomy gauge invariance and exactness obstruction | Verified (Checkpoint 2) |
+| `GreatWorkLean/SmokeTest.lean` | Toolchain, Mathlib integration, and axiom-audit smoke test | Verified (`v0.1.0`) |
+| `GreatWorkLean/CosineBlindSpot.lean` | Exact $\mathbb{Q}$ witness showing $\cos^2 \theta > 99/100$ under $4\times$ tail inflation | Verified (`v0.1.0`) |
+| `GreatWorkLean/LineageGateSoundness.lean` | Dual-gate and disjoint-pair soundness against Byzantine graph cascades | Verified (`v0.1.0`) |
+| `GreatWorkLean/EpistemicLedger.lean` | Indexed 5-tier claim type system and non-collapse isolation theorem | Verified (`v0.1.0`) |
+| `GreatWorkLean/CirculantStability.lean` | $5 \times 5$ circulant spectrum, damping threshold, and $\varphi^2$ Hopf/DC boundary | Verified (`v0.1.0`) |
+| `GreatWorkLean/MetricSamplingInvariance.lean` | Exact $\tau$-cancellation ($4/\pi$, $8/\pi$) vs. coordinate-gauge drift | Verified (`v0.1.0`) |
+| `GreatWorkLean/DiscreteHolonomy.lean` | Discrete $C_n$ loop holonomy gauge invariance and exactness obstruction | Verified (`v0.1.0`) |
+| `GreatWorkLean/HopfieldLyapunov.lean` | Single-flip Hopfield energy drop, step bound, synchronous 2-cycle, $L_1$ basin margin | Verified (`v0.2.0-dev`) |
+| `GreatWorkLean/CouplingProxyBlindSpot.lean` | Passive/verbal compliance masking zero downstream $C_{\text{corr}}$; hinge capability collapse | Verified (`v0.2.0-dev`) |
+| `GreatWorkLean/ScalingDualityComposition.lean` | Log-offset vs. power-law crossover & 2-node covariance coupling deficit | Verified (`v0.2.0-dev`) |
+| `GreatWorkLean/LatticeComplementarity.lean` | Ising dot penalty vs. union gain, $64/64$ gate commutator, 2-of-3 quorum dominance | Verified (`v0.2.0-dev`) |
+| `GreatWorkLean/MarkovShannonInseparability.lean` | Gibbs' inequality & exact $I(A:B) = 0 \iff P_{AB} = P_A \otimes P_B$ factorization | Verified (`v0.2.0-dev`) |
 
 ## Separation of Formalism and Conceptual Context
 
 All Lean source files in `GreatWorkLean/` use strictly standard mathematical terminology. Conceptual mappings to motivating project frameworks and experimental protocols live separately in [`BRIDGE.md`](BRIDGE.md).
+
+## Licensing (Free Non-Commercial / Paid Commercial Dual License)
+
+- **Free Non-Commercial Use:** Lean 4 proofs and code are licensed under **PolyForm Noncommercial License 1.0.0** (`PolyForm-Noncommercial-1.0.0`), and documentation/white papers are licensed under **CC BY-NC 4.0**.
+- **Commercial Use:** Any commercial, for-profit, or revenue-generating use requires a separate paid commercial license from **Bull** and **Team Planet Earth** (contact via [github.com/EsotericCircus](https://github.com/EsotericCircus)).
+- **Historical `v0.1.0` Snapshot:** The previously tagged `v0.1.0` snapshot (`6fca4e8`, Zenodo `10.5281/zenodo.24862167`) remains under its original `Apache-2.0` grant; all subsequent `main` commits and `v0.2.0`+ releases are governed by this Dual License. See [`LICENSE`](LICENSE).
