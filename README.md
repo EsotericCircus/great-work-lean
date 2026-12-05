@@ -34,11 +34,11 @@ Every theorem in this repository is required to compile with zero `sorry`, zero 
 | `GreatWorkLean/CirculantStability.lean` | $5 \times 5$ circulant spectrum, damping threshold, and $\varphi^2$ Hopf/DC boundary | Verified (`v0.1.0`) |
 | `GreatWorkLean/MetricSamplingInvariance.lean` | Exact $\tau$-cancellation ($4/\pi$, $8/\pi$) vs. coordinate-gauge drift | Verified (`v0.1.0`) |
 | `GreatWorkLean/DiscreteHolonomy.lean` | Discrete $C_n$ loop holonomy gauge invariance and exactness obstruction | Verified (`v0.1.0`) |
-| `GreatWorkLean/HopfieldLyapunov.lean` | Single-flip Hopfield energy drop, step bound, synchronous 2-cycle, $L_1$ basin margin | Verified (`v0.2.0-dev`) |
-| `GreatWorkLean/CouplingProxyBlindSpot.lean` | Passive/verbal compliance masking zero downstream $C_{\text{corr}}$; hinge capability collapse | Verified (`v0.2.0-dev`) |
-| `GreatWorkLean/ScalingDualityComposition.lean` | Log-offset vs. power-law crossover & 2-node covariance coupling deficit | Verified (`v0.2.0-dev`) |
-| `GreatWorkLean/LatticeComplementarity.lean` | Ising dot penalty vs. union gain, $64/64$ gate commutator, 2-of-3 quorum dominance | Verified (`v0.2.0-dev`) |
-| `GreatWorkLean/MarkovShannonInseparability.lean` | Gibbs' inequality & exact $I(A:B) = 0 \iff P_{AB} = P_A \otimes P_B$ factorization | Verified (`v0.2.0-dev`) |
+| `GreatWorkLean/HopfieldLyapunov.lean` | Single-flip Hopfield energy drop, step bound, synchronous 2-cycle, $L_1$ basin margin | Verified (`v0.2.0`) |
+| `GreatWorkLean/CouplingProxyBlindSpot.lean` | Passive/verbal compliance masking zero downstream $C_{\text{corr}}$; hinge capability collapse | Verified (`v0.2.0`) |
+| `GreatWorkLean/ScalingDualityComposition.lean` | Log-offset vs. power-law crossover & 2-node covariance coupling deficit | Verified (`v0.2.0`) |
+| `GreatWorkLean/LatticeComplementarity.lean` | Ising dot penalty vs. union gain, $64/64$ gate commutator, 2-of-3 quorum dominance | Verified (`v0.2.0`) |
+| `GreatWorkLean/MarkovShannonInseparability.lean` | Gibbs' inequality & exact $I(A:B) = 0 \iff P_{AB} = P_A \otimes P_B$ factorization | Verified (`v0.2.0`) |
 
 ## Separation of Formalism and Conceptual Context
 
@@ -48,4 +48,5 @@ All Lean source files in `GreatWorkLean/` use strictly standard mathematical ter
 
 - **Free Non-Commercial Use:** Lean 4 proofs and code are licensed under **PolyForm Noncommercial License 1.0.0** (`PolyForm-Noncommercial-1.0.0`), and documentation/white papers are licensed under **CC BY-NC 4.0**.
 - **Commercial Use:** Any commercial, for-profit, or revenue-generating use requires a separate paid commercial license from **Bull** and **Team Planet Earth** (contact via [github.com/EsotericCircus](https://github.com/EsotericCircus)).
+- **Sponsorship, Research Partnerships & Commercial Licensing:** R&D sponsorship, research/think-tank partnerships, and paid commercial licensing inquiries with **Bull** and **Team Planet Earth** are welcome via [github.com/EsotericCircus](https://github.com/EsotericCircus); all commercial rights and corporate/Pty Ltd licensing assignment remain reserved by the copyright holders.
 - **Historical `v0.1.0` Snapshot:** The previously tagged `v0.1.0` snapshot (`6fca4e8`, Zenodo `10.5281/zenodo.24862167`) remains under its original `Apache-2.0` grant; all subsequent `main` commits and `v0.2.0`+ releases are governed by this Dual License. See [`LICENSE`](LICENSE).
