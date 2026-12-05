@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "great-work-lean: Machine-Checked Formalizations in Lean 4"
+type: software
+version: 0.1.0
+date-released: "2026-12-05"
+license: Apache-2.0
+repository-code: "https://github.com/EsotericCircus/great-work-lean"
+authors:
+  - name: "GreatWorkLean Contributors"
+abstract: >-
+  Machine-checked Lean 4 and Mathlib formalizations covering 5-node circulant
+  spectral stability and golden-ratio-squared Hopf-vs-DC phase boundaries,
+  Byzantine graph propagation soundness, an exact rational counterexample to
+  global cosine similarity monitoring, intrinsic metric sampling invariance, an
+  epistemic tier ledger with non-collapse soundness, and discrete loop holonomy.
+keywords:
+  - lean4
+  - mathlib
+  - formal-verification
+  - circulant-matrices
+  - discrete-holonomy
+  - byzantine-fault-tolerance
