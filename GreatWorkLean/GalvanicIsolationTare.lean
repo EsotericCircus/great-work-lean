@@ -149,8 +149,8 @@ public theorem inductiveLoadPower_pos_of_ac {R1 R2 L1 L2 M ω Rload : ℝ} {V1 :
   unfold inductiveLoadPower
   positivity
 
-/-- Time-averaged AC cross-coupling `(1 / 2) * A * B * cos φ` vanishes at quadrature (`φ = π / 2`),
-eliminating coherent passband echo when channels are phase-decorrelated. -/
+/-- Time-averaged AC cross-product `(1 / 2) * A * B * cos φ`, which vanishes at `φ = π / 2`
+(`cos (π / 2) = 0`). -/
 public noncomputable def acCrossCoupling (A B φ : ℝ) : ℝ :=
   (1 / 2 : ℝ) * A * B * Real.cos φ
 

@@ -98,6 +98,7 @@ import GreatWorkLean
 #print axioms innovationCapacity_trig_at_pi_div_four
 #print axioms unobserved_drift_breaches_wall
 #print axioms observerReflectedStep_bounded
+#print axioms innovationCapacity_neg_self
 
 #print axioms frameProjector_nonneg
 #print axioms frameProjector_le_one
@@ -120,6 +121,7 @@ import GreatWorkLean
 #print axioms freezeRouting7_singular
 #print axioms freezeRouting7_witness_exact
 #print axioms freezeRouting7_simplex_collision
+#print axioms applyMat_l1_dist_le
 
 #print axioms boundaryFlux_zero_conductance
 #print axioms boundaryDrop_lt_of_large_conductance
@@ -132,3 +134,64 @@ import GreatWorkLean
 #print axioms inductiveLoadPower_zero_freq
 #print axioms inductiveLoadPower_pos_of_ac
 #print axioms acCrossCoupling_quadrature_zero
+
+#print axioms dimMassSpeedPow_eq_add_smul
+#print axioms dimMassSpeedPow_succ
+#print axioms dimMassSpeedPow_two
+#print axioms dimMassSpeedPow_eq_energy_iff
+#print axioms dimMassSpeedPow_injective
+#print axioms dimMassSpeedPow_three
+#print axioms dimMassSpeedPow_three_ne_energy
+#print axioms powerLadder_succ
+#print axioms powerLadder_four
+#print axioms powerLadder_one
+#print axioms powerLadder_pos
+#print axioms powerLadder_strictMono
+#print axioms directedBeamFlux_eq
+#print axioms landauerBits_pos
+#print axioms landauerBits_add
+#print axioms landauerBits_mul_cost
+#print axioms landauerBits_two_mul_cost
+#print axioms landauerBits_powerLadder_three
+#print axioms landauerBits_powerLadder_succ
+
+#print axioms sum_stepDrop_eq
+#print axioms sum_stepDrop_pos_iff
+#print axioms signFlipCount_eq_zero_of_nonneg
+#print axioms oscillating_stall_witness
+#print axioms coupled_oscillating_trajectory_witness
+#print axioms binaryImpurity_symm
+#print axioms overpruning_amnesia_blind_spot
+#print axioms reopening_raises_impurity_lowers_error
+
+#print axioms grossEfficiency_one
+#print axioms grossEfficiency_nonpos_of_le_one
+#print axioms grossSurplus_le_of_bounded_throughput
+#print axioms unbounded_throughput_counterexample
+#print axioms friction_zero_at_zero_capital
+#print axioms netSurplus_zero_capital
+#print axioms netSurplus_neg_of_small_tau
+#print axioms stop_ev_neg_iff
+#print axioms stop_ev_pos_witness
+#print axioms asymmetric_penalty_chills_socially_positive_halt
+
+#print axioms strictlyViable_implies_viable
+#print axioms not_isViable4_of_single_breach
+#print axioms logBarrier_strictMonoOn
+#print axioms logBarrier_unbounded_above
+#print axioms discrete_step_overshoots_barrier
+#print axioms contractive_step_preserves_strict_viability
+#print axioms varietySurplus_le_zero_iff
+#print axioms varietySurplus_pos_of_deficit
+#print axioms logBarrier_zero_and_neg_one
+#print axioms logBarrier_neg_eq
+#print axioms logBarrier_overshoot_mirror_witness
+
+#print axioms rsa_mul_pow_mod
+#print axioms rsa_mul_pow_modEq
+#print axioms garnerRecomb_modEq_q
+#print axioms garnerRecomb_modEq_p
+#print axioms garner_crt_equiv
+#print axioms bellcore_fault_gcd_eq_q
+#print axioms bellcore_witness_3233
+#print axioms bellcore_fault_diff_witness_3233

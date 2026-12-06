@@ -1,6 +1,7 @@
 # Dual License: Free Non-Commercial / Paid Commercial License
 
 Copyright (c) 2026 Bull, Team Planet Earth. All rights reserved.
+Copyright covers the original human architectural selection, module decomposition, formal specification structure, boundary-witness design, Lean source files, proof scripts, and prose documentation.
 
 Required Notice: Copyright (c) 2026 Bull, Team Planet Earth (https://github.com/EsotericCircus)
 
@@ -10,10 +11,11 @@ Required Notice: Copyright (c) 2026 Bull, Team Planet Earth (https://github.com/
    - **Software & Lean 4 Formalizations (`GreatWorkLean/`, `scripts/`, build configuration):** Licensed free of charge for non-commercial purposes under the **PolyForm Noncommercial License 1.0.0** (`PolyForm-Noncommercial-1.0.0`), reproduced in full below.
    - **Documentation, White Papers, & Guides (`docs/`, `README.md`, `BRIDGE.md`):** Licensed free of charge for non-commercial purposes under **Creative Commons Attribution-NonCommercial 4.0 International (`CC BY-NC 4.0`)**: <https://creativecommons.org/licenses/by-nc/4.0/>.
 
-2. **Commercial Use (Paid License Required):**
+2. **Commercial Use (Paid License & Revenue Share Required):**
    - Any use outside the Permitted Purposes of **PolyForm Noncommercial License 1.0.0** (for code/proofs, which permits personal non-commercial use as well as educational, charitable, public research, and government institutions per its terms below) or **CC BY-NC 4.0** (for documentation)—such as private commercial products, for-profit enterprise deployment, or paid commercial services—requires negotiating a separate paid commercial license with **Bull** and **Team Planet Earth**.
-   - Copyright covers the original Lean source files, proof scripts, and prose documentation; abstract mathematical facts remain free for anyone to test or re-derive independently.
-   - Commercial licensing inquiries: <https://github.com/EsotericCircus>
+   - Any commercial license includes an agreed share of revenue to the copyright holders, executed in writing before commercial use begins.
+   - Copyright covers the original source files, proof scripts, architectural curation, and prose documentation; abstract mathematical facts remain free for anyone to test or re-derive independently.
+   - See `COMMERCIAL.md` for commercial terms and `NOTICE` for provenance and upstream attributions. Commercial licensing inquiries: <https://github.com/EsotericCircus>
 
 3. **Scope, Historical Snapshot, & External Dependencies:**
    - **Historical `v0.1.0` Snapshot:** The previously published `v0.1.0` release (`6fca4e8`, Zenodo `10.5281/zenodo.24862167`) remains available under its original `Apache-2.0` grant. All commits on `main` after `v0.1.0`, all new `v0.2.0`+ modules and documentation, and future releases are governed by this Dual License.

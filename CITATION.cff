@@ -2,9 +2,10 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "great-work-lean: Machine-Checked Formalizations in Lean 4"
 type: software
-version: 0.3.0
+version: 0.4.0
 date-released: "2026-12-06"
 license: PolyForm-Noncommercial-1.0.0
+license-url: "https://github.com/EsotericCircus/great-work-lean/blob/main/LICENSE"
 repository-code: "https://github.com/EsotericCircus/great-work-lean"
 authors:
   - name: "Bull"
@@ -12,14 +13,17 @@ authors:
 abstract: >-
   Machine-checked Lean 4 and Mathlib formalizations covering 5-node circulant
   spectral stability and golden-ratio-squared Hopf-vs-DC phase boundaries,
-  Byzantine graph propagation soundness, an exact rational counterexample to
-  global cosine similarity monitoring, intrinsic metric sampling invariance, an
-  epistemic tier ledger with non-collapse soundness, discrete loop holonomy,
-  Hopfield Lyapunov descent and margin stability, interventional corrigibility
-  blind spots, scaling duality and multi-boundary covariance composition,
-  lattice complementarity, finite-state mutual information factorization,
-  EP2 nilpotent sin-cos peak bounds, normalized channel partitions, singular
-  Markovian routing, and inductive DC-bias rejection.
+  Byzantine graph propagation soundness, rational bounds on global cosine
+  similarity monitoring, intrinsic metric sampling invariance, an epistemic
+  tier ledger with non-collapse soundness, discrete loop holonomy, Hopfield
+  Lyapunov descent and margin stability, interventional corrigibility blind
+  spots, scaling duality and multi-boundary covariance composition, lattice
+  complementarity, finite-state mutual information factorization, EP2 nilpotent
+  sin-cos peak bounds, normalized channel partitions, singular Markovian routing,
+  inductive DC-bias rejection, dimensional power ladders, finite-horizon
+  telemetry bounds, dissipative surplus and asymmetric restitution crossovers,
+  logarithmic viability barriers, and lowered modular CRT/Bellcore fault
+  arithmetic.
 keywords:
   - lean4
   - mathlib
@@ -30,6 +34,8 @@ keywords:
   - hopfield-networks
   - relational-coupling
   - mutual-information
-  - tight-frames
+  - normalized-partitions
   - markov-matrices
   - galvanic-isolation
+  - viability-kernels
+  - modular-arithmetic

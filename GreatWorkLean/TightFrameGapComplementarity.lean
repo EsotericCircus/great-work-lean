@@ -34,13 +34,13 @@ Formalizes the finite-dimensional and pointwise algebra of multi-channel observa
 public def totalEnvelope {m : ℕ} {Ω : Type*} (H : Fin m → Ω → ℝ) (ω : Ω) : ℝ :=
   ∑ j : Fin m, H j ω
 
-/-- Normalized projector `P_k(ω) = H_k(ω) / H_total(ω)`. -/
+/-- Normalized channel weight `P_k(ω) = H_k(ω) / H_total(ω)`. -/
 public noncomputable def frameProjector {m : ℕ} {Ω : Type*} (H : Fin m → Ω → ℝ)
     (k : Fin m) (ω : Ω) : ℝ :=
   H k ω / totalEnvelope H ω
 
-/-- Each normalized projector is bounded in `[0, 1]` when channels are non-negative and the
-total envelope is strictly positive. -/
+/-- Each normalized channel weight is bounded in `[0, 1]` when channels are non-negative and
+the total envelope is strictly positive. -/
 public theorem frameProjector_nonneg {m : ℕ} {Ω : Type*} {H : Fin m → Ω → ℝ} {ω : Ω}
     (hnonneg : ∀ j, 0 ≤ H j ω) (htot : 0 < totalEnvelope H ω) (k : Fin m) :
     0 ≤ frameProjector H k ω := by
@@ -54,7 +54,8 @@ public theorem frameProjector_le_one {m : ℕ} {Ω : Type*} {H : Fin m → Ω �
   rw [div_le_one htot]
   exact Finset.single_le_sum (fun j _ => hnonneg j) (Finset.mem_univ k)
 
-/-- Tight-frame partition of unity: `∑ k, P_k(ω) = 1` whenever `totalEnvelope H ω > 0`. -/
+/-- Normalized channel partition of unity: `∑ k, P_k(ω) = 1` whenever
+`totalEnvelope H ω > 0`. -/
 public theorem frameProjector_sum_eq_one {m : ℕ} {Ω : Type*} {H : Fin m → Ω → ℝ} {ω : Ω}
     (htot : 0 < totalEnvelope H ω) :
     ∑ k : Fin m, frameProjector H k ω = 1 := by
@@ -64,8 +65,8 @@ public theorem frameProjector_sum_eq_one {m : ℕ} {Ω : Type*} {H : Fin m → �
   change totalEnvelope H ω * (totalEnvelope H ω)⁻¹ = 1
   exact mul_inv_cancel₀ hne
 
-/-- Exact Gap Complementarity: any channel projector equals `1` minus the sum of all other
-projectors (`P_k = 1 - ∑_{j ≠ k} P_j`). -/
+/-- Exact Gap Complementarity: any normalized channel weight equals `1` minus the sum of all
+other normalized channel weights (`P_k = 1 - ∑_{j ≠ k} P_j`). -/
 public theorem frameProjector_eq_gap_complement {m : ℕ} {Ω : Type*} {H : Fin m → Ω → ℝ} {ω : Ω}
     (htot : 0 < totalEnvelope H ω) (k : Fin m) :
     frameProjector H k ω = 1 - ∑ j ∈ Finset.univ.erase k, frameProjector H j ω := by

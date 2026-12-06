@@ -96,8 +96,8 @@ public theorem isColumnStochastic_mul {n : ℕ} {A B : Fin n → Fin n → ℝ}
     simp_rw [hinner]
     exact hB.2 k
 
-/-- Freeze-redistribution ratchet singularity: if column `k` equals a linear combination of the
-remaining columns `j ≠ k`, then `T` has a non-trivial kernel (`∃ u ≠ 0, T u = 0`) and is not
+/-- Non-injective column-span singularity: if column `k` equals a linear combination of the
+remaining columns, then `T` has a non-trivial kernel (`∃ u ≠ 0, T u = 0`) and is not
 invertible. -/
 public theorem singular_of_col_in_other_span {n : ℕ} (T : Fin n → Fin n → ℝ)
     (k : Fin n) (w : Fin n → ℝ)
@@ -186,3 +186,35 @@ public theorem freezeRouting7_simplex_collision :
   · simp [Fin.sum_univ_seven]; norm_num
   · ext i
     fin_cases i <;> simp [applyMat, freezeRouting7, Fin.sum_univ_seven]
+
+/-- Any column-stochastic routing operator is non-expansive in `L1` distance:
+`∑ i, |(T x) i - (T y) i| ≤ ∑ j, |x j - y j|`. -/
+public theorem applyMat_l1_dist_le {n : ℕ} {T : Fin n → Fin n → ℝ}
+    (hT : IsColumnStochastic T) (x y : Fin n → ℝ) :
+    ∑ i : Fin n, |applyMat T x i - applyMat T y i| ≤ ∑ j : Fin n, |x j - y j| := by
+  have hdiff : ∀ i : Fin n,
+      applyMat T x i - applyMat T y i = ∑ j : Fin n, T i j * (x j - y j) := by
+    intro i
+    unfold applyMat
+    rw [← Finset.sum_sub_distrib]
+    refine Finset.sum_congr rfl ?_
+    intro j _
+    ring
+  have hrow : ∀ i : Fin n,
+      |applyMat T x i - applyMat T y i| ≤ ∑ j : Fin n, T i j * |x j - y j| := by
+    intro i
+    rw [hdiff i]
+    refine le_trans (Finset.abs_sum_le_sum_abs _ _) (le_of_eq ?_)
+    refine Finset.sum_congr rfl ?_
+    intro j _
+    rw [abs_mul, abs_of_nonneg (hT.1 i j)]
+  calc
+    ∑ i : Fin n, |applyMat T x i - applyMat T y i|
+      ≤ ∑ i : Fin n, ∑ j : Fin n, T i j * |x j - y j| :=
+        Finset.sum_le_sum fun i _ => hrow i
+    _ = ∑ j : Fin n, ∑ i : Fin n, T i j * |x j - y j| :=
+        Finset.sum_comm
+    _ = ∑ j : Fin n, |x j - y j| := by
+        refine Finset.sum_congr rfl ?_
+        intro j _
+        rw [← Finset.sum_mul, hT.2 j, one_mul]

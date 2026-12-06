@@ -187,3 +187,19 @@ public theorem observerReflectedStep_bounded {thresh y step : ℝ}
     have hbounds := abs_le.mp hle
     rw [abs_le]
     constructor <;> linarith
+
+/-- Opposite-sign detuning (`dG = -D`, `D ≠ 0`) attains the symmetric negative extremum
+`-(1 / 2)`. -/
+public theorem innovationCapacity_neg_self {D : ℝ} (hD : D ≠ 0) :
+    innovationCapacity D (-D) = -(1 / 2) := by
+  unfold innovationCapacity
+  have hsq : D ^ 2 ≠ 0 := by
+    intro h0
+    exact hD (sq_eq_zero_iff.mp h0)
+  have hpos : D ^ 2 + (-D) ^ 2 ≠ 0 := by
+    have hnonneg : 0 ≤ D ^ 2 := sq_nonneg D
+    have hpos' : 0 < D ^ 2 := lt_of_le_of_ne hnonneg (Ne.symm hsq)
+    have hneg_nonneg : 0 ≤ (-D) ^ 2 := sq_nonneg (-D)
+    linarith
+  field_simp [hpos]
+  ring
