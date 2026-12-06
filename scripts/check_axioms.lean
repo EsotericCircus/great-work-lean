@@ -18,6 +18,7 @@ import GreatWorkLean
 #print axioms cosSq_witness_exact
 #print axioms cosSq_witness_gt_ninety_nine_hundredths
 #print axioms exists_cosine_blind_spot
+#print axioms cosSq_boundary_lt_ninety_nine_hundredths
 
 #print axioms believingNeighbors_card_le_one_of_single_source
 #print axioms dualGateStep_eq_self_of_single_source
@@ -84,3 +85,50 @@ import GreatWorkLean
 #print axioms klPointwise_eq_zero_iff
 #print axioms mutualInfo_nonneg
 #print axioms mutualInfo_eq_zero_iff_factorizes
+
+#print axioms ep2Mat_sq_zero
+#print axioms ep2Mat_kernel_collapse
+#print axioms ep2Mat_exp_inverse
+#print axioms hodge_partition_sum_one
+#print axioms innovationCapacity_zero
+#print axioms innovationCapacity_le_half
+#print axioms innovationCapacity_eq_half_iff
+#print axioms innovationCapacity_trig_eq
+#print axioms innovationCapacity_trig_le_half
+#print axioms innovationCapacity_trig_at_pi_div_four
+#print axioms unobserved_drift_breaches_wall
+#print axioms observerReflectedStep_bounded
+
+#print axioms frameProjector_nonneg
+#print axioms frameProjector_le_one
+#print axioms frameProjector_sum_eq_one
+#print axioms frameProjector_eq_gap_complement
+#print axioms normSq_nonneg
+#print axioms normSq_eq_zero_iff
+#print axioms dotProd_residual_alloy_eq_zero
+#print axioms normSq_add_of_orthogonal
+#print axioms alloy_pythagorean_residual_pos
+#print axioms duplicate_channel_shifts_weights
+
+#print axioms applyMat_nonneg
+#print axioms applyMat_sum_eq
+#print axioms applyMat_l1_eq
+#print axioms isColumnStochastic_mul
+#print axioms singular_of_col_in_other_span
+#print axioms freezeRouting7_isColumnStochastic
+#print axioms freezeRouting7_zeros_frozen
+#print axioms freezeRouting7_singular
+#print axioms freezeRouting7_witness_exact
+#print axioms freezeRouting7_simplex_collision
+
+#print axioms boundaryFlux_zero_conductance
+#print axioms boundaryDrop_lt_of_large_conductance
+#print axioms regulated_conductance_viable
+#print axioms directWireBiasLeak_ne_zero
+#print axioms inductiveDenom_re
+#print axioms inductiveDenom_im
+#print axioms inductiveDenom_ne_zero
+#print axioms inductiveCurrent_zero_freq
+#print axioms inductiveLoadPower_zero_freq
+#print axioms inductiveLoadPower_pos_of_ac
+#print axioms acCrossCoupling_quadrature_zero

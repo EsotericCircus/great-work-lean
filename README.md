@@ -1,6 +1,6 @@
 # great-work-lean
 
-Machine-checked Lean 4 + Mathlib formalizations for spectral stability, Byzantine graph propagation soundness, rational bounds on global cosine similarity, metric sampling invariance, typed epistemic ledgers, discrete loop holonomy, Hopfield Lyapunov stabilization, interventional corrigibility blind spots, scaling duality, lattice complementarity, and finite-state mutual information factorization.
+Machine-checked Lean 4 + Mathlib formalizations for spectral stability, Byzantine graph propagation soundness, rational bounds on global cosine similarity, metric sampling invariance, typed epistemic ledgers, discrete loop holonomy, Hopfield Lyapunov stabilization, interventional corrigibility blind spots, scaling duality, lattice complementarity, finite-state mutual information factorization, EP2 nilpotent sin-cos peak bounds, normalized channel partitions, singular Markovian routing, and inductive DC-bias rejection.
 
 ## Toolchain & Dependencies
 
@@ -20,8 +20,8 @@ Every theorem in this repository is required to compile with zero `sorry`, zero 
 
 ## What Is Proven vs. What Is Not
 
-- **Proven (`[FORMAL]`):** All 73 theorems across the 12 Lean 4 modules listed below compile with zero `sorryAx` and zero custom axioms, certifying the exact algebraic, combinatorial, spectral, dynamical, and information-theoretic claims as stated in `GreatWorkLean/`.
-- **Not Proven (`[HYPOTHESIS]`):** Empirical claims—including whether interventional corrigibility predicts lower proxy-gaming rates in deployed systems and whether candidate threshold $\delta = 21/64 = 0.328125$ holds empirically—are **not** proven by Lean and remain unrun hypotheses. See [`docs/WHITE_PAPER_RELATIONAL_COUPLING_AND_NETWORK_INVARIANTS.md`](docs/WHITE_PAPER_RELATIONAL_COUPLING_AND_NETWORK_INVARIANTS.md) and [`docs/NETWORK_SYSTEMS_ENGINEERING_GUIDE.md`](docs/NETWORK_SYSTEMS_ENGINEERING_GUIDE.md).
+- **Proven (`[FORMAL]`):** All 117 theorems across the 16 Lean 4 modules listed below compile with zero `sorryAx` and zero custom axioms, certifying the exact algebraic, combinatorial, spectral, dynamical, and information-theoretic claims as stated in `GreatWorkLean/`.
+- **Not Proven (`[HYPOTHESIS]`):** Empirical claims—including whether interventional corrigibility predicts lower proxy-gaming rates in deployed systems, whether candidate threshold $\delta = 21/64 = 0.328125$ holds empirically, and whether inductive write-isolation with blind receipt-first checking lowers multi-agent error propagation—are **not** proven by Lean and remain unrun hypotheses. See [`docs/WHITE_PAPER_RELATIONAL_COUPLING_AND_NETWORK_INVARIANTS.md`](docs/WHITE_PAPER_RELATIONAL_COUPLING_AND_NETWORK_INVARIANTS.md), [`docs/WHITE_PAPER_OBSERVER_OPTICS_ROUTING_AND_ISOLATION.md`](docs/WHITE_PAPER_OBSERVER_OPTICS_ROUTING_AND_ISOLATION.md), and [`docs/NETWORK_SYSTEMS_ENGINEERING_GUIDE.md`](docs/NETWORK_SYSTEMS_ENGINEERING_GUIDE.md).
 
 ## Module Roadmap
 
@@ -39,14 +39,26 @@ Every theorem in this repository is required to compile with zero `sorry`, zero 
 | `GreatWorkLean/ScalingDualityComposition.lean` | Log-offset vs. power-law crossover & 2-node covariance coupling deficit | Verified (`v0.2.0`) |
 | `GreatWorkLean/LatticeComplementarity.lean` | Ising dot penalty vs. union gain, $64/64$ gate commutator, 2-of-3 quorum dominance | Verified (`v0.2.0`) |
 | `GreatWorkLean/MarkovShannonInseparability.lean` | Gibbs' inequality & exact $I(A:B) = 0 \iff P_{AB} = P_A \otimes P_B$ factorization | Verified (`v0.2.0`) |
+| `GreatWorkLean/NilpotentVitalDetuning.lean` | EP2 $\mathbf{A}^2=0$, rational partition, $\mathcal{I} \le 1/2$ peak at $\Delta G = D$ ($D>0$), 1-step bounded reflection | Verified (`v0.3.0`) |
+| `GreatWorkLean/TightFrameGapComplementarity.lean` | Normalized partition $\sum P_k = 1$, gap complement, duplicate-channel shift, Pythagorean residual | Verified (`v0.3.0`) |
+| `GreatWorkLean/MarkovianTorqueRouting.lean` | Column-stochastic $L_1$-norm conservation (`v ≥ 0`), composition, singular routing & simplex collision | Verified (`v0.3.0`) |
+| `GreatWorkLean/GalvanicIsolationTare.lean` | Conductance extrema, direct-wire leak, $I_2(0)=0$ DC rejection, AC transfer, $\cos(\pi/2)=0$ | Verified (`v0.3.0`) |
 
 ## Separation of Formalism and Conceptual Context
 
-All Lean source files in `GreatWorkLean/` use strictly standard mathematical terminology. Conceptual mappings to motivating project frameworks and experimental protocols live separately in [`BRIDGE.md`](BRIDGE.md).
+All Lean source files in `GreatWorkLean/` exclude project-specific mythic or internal lore terminology. Conceptual mappings to motivating project frameworks and experimental protocols live separately in [`BRIDGE.md`](BRIDGE.md).
 
 ## Licensing (Free Non-Commercial / Paid Commercial Dual License)
 
 - **Free Non-Commercial Use:** Lean 4 proofs and code are licensed under **PolyForm Noncommercial License 1.0.0** (`PolyForm-Noncommercial-1.0.0`), and documentation/white papers are licensed under **CC BY-NC 4.0**.
-- **Commercial Use:** Any commercial, for-profit, or revenue-generating use requires a separate paid commercial license from **Bull** and **Team Planet Earth** (contact via [github.com/EsotericCircus](https://github.com/EsotericCircus)).
+- **Commercial Use:** Any use outside the Permitted Purposes of `PolyForm-Noncommercial-1.0.0` or `CC BY-NC 4.0`—such as private commercial products, for-profit enterprise deployment, or paid commercial services—requires a separate paid commercial license from **Bull** and **Team Planet Earth** (contact via [github.com/EsotericCircus](https://github.com/EsotericCircus)). Copyright covers code and prose expression; mathematical facts remain free to test independently.
 - **Sponsorship, Research Partnerships & Commercial Licensing:** R&D sponsorship, research/think-tank partnerships, and paid commercial licensing inquiries with **Bull** and **Team Planet Earth** are welcome via [github.com/EsotericCircus](https://github.com/EsotericCircus); all commercial rights and corporate/Pty Ltd licensing assignment remain reserved by the copyright holders.
 - **Historical `v0.1.0` Snapshot:** The previously tagged `v0.1.0` snapshot (`6fca4e8`, Zenodo `10.5281/zenodo.24862167`) remains under its original `Apache-2.0` grant; all subsequent `main` commits and `v0.2.0`+ releases are governed by this Dual License. See [`LICENSE`](LICENSE).
+
+### Release & Provenance Ledger
+
+| Version | Scope | License | Archive / DOI |
+| --- | --- | --- | --- |
+| `v0.1.0` (`6fca4e8`) | 7 modules, 44 theorems | `Apache-2.0` (irrevocable historical snapshot) | `10.5281/zenodo.24862167` |
+| `v0.2.0` (`e9e6de2`) | 12 modules, 73 theorems | `PolyForm-Noncommercial-1.0.0` (code) · `CC BY-NC 4.0` (docs) | `10.5281/zenodo.24865106` |
+| `v0.3.0` | 16 modules, 117 theorems | `PolyForm-Noncommercial-1.0.0` (code) · `CC BY-NC 4.0` (docs) | Concept DOI `10.5281/zenodo.24862166` |

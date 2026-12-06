@@ -10,3 +10,7 @@ import GreatWorkLean.CouplingProxyBlindSpot
 import GreatWorkLean.ScalingDualityComposition
 import GreatWorkLean.LatticeComplementarity
 import GreatWorkLean.MarkovShannonInseparability
+import GreatWorkLean.NilpotentVitalDetuning
+import GreatWorkLean.TightFrameGapComplementarity
+import GreatWorkLean.MarkovianTorqueRouting
+import GreatWorkLean.GalvanicIsolationTare

@@ -76,3 +76,12 @@ public theorem exists_cosine_blind_spot :
       (99 : ℚ) / 100 < cosSq4 π x :=
   ⟨piDist, xDist, piDist_sum_eq_one, xDist_sum_eq_one, piDist_pos, xDist_pos,
     tail_inflation_eq_four, cosSq_witness_gt_ninety_nine_hundredths⟩
+
+/-- Boundary distribution with `4.5x` tail state (`9/100`), dropping squared cosine below
+`99 / 100`. -/
+public def xBoundaryDist : Fin 4 → ℚ :=
+  ![65 / 100, 16 / 100, 10 / 100, 9 / 100]
+
+public theorem cosSq_boundary_lt_ninety_nine_hundredths :
+    cosSq4 piDist xBoundaryDist < (99 : ℚ) / 100 := by
+  norm_num [cosSq4, normSq4, dotProd4, piDist, xBoundaryDist, Fin.sum_univ_four]

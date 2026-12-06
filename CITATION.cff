@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "great-work-lean: Machine-Checked Formalizations in Lean 4"
 type: software
-version: 0.2.0
+version: 0.3.0
 date-released: "2026-12-06"
 license: PolyForm-Noncommercial-1.0.0
 repository-code: "https://github.com/EsotericCircus/great-work-lean"
@@ -17,7 +17,9 @@ abstract: >-
   epistemic tier ledger with non-collapse soundness, discrete loop holonomy,
   Hopfield Lyapunov descent and margin stability, interventional corrigibility
   blind spots, scaling duality and multi-boundary covariance composition,
-  lattice complementarity, and finite-state mutual information factorization.
+  lattice complementarity, finite-state mutual information factorization,
+  EP2 nilpotent sin-cos peak bounds, normalized channel partitions, singular
+  Markovian routing, and inductive DC-bias rejection.
 keywords:
   - lean4
   - mathlib
@@ -28,3 +30,6 @@ keywords:
   - hopfield-networks
   - relational-coupling
   - mutual-information
+  - tight-frames
+  - markov-matrices
+  - galvanic-isolation

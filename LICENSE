@@ -11,7 +11,8 @@ Required Notice: Copyright (c) 2026 Bull, Team Planet Earth (https://github.com/
    - **Documentation, White Papers, & Guides (`docs/`, `README.md`, `BRIDGE.md`):** Licensed free of charge for non-commercial purposes under **Creative Commons Attribution-NonCommercial 4.0 International (`CC BY-NC 4.0`)**: <https://creativecommons.org/licenses/by-nc/4.0/>.
 
 2. **Commercial Use (Paid License Required):**
-   - Any commercial, for-profit, or revenue-generating use—including commercial products, paid services, commercial internal deployment, or commercial redistribution—requires purchasing a separate paid commercial license from **Bull** and **Team Planet Earth**.
+   - Any use outside the Permitted Purposes of **PolyForm Noncommercial License 1.0.0** (for code/proofs, which permits personal non-commercial use as well as educational, charitable, public research, and government institutions per its terms below) or **CC BY-NC 4.0** (for documentation)—such as private commercial products, for-profit enterprise deployment, or paid commercial services—requires negotiating a separate paid commercial license with **Bull** and **Team Planet Earth**.
+   - Copyright covers the original Lean source files, proof scripts, and prose documentation; abstract mathematical facts remain free for anyone to test or re-derive independently.
    - Commercial licensing inquiries: <https://github.com/EsotericCircus>
 
 3. **Scope, Historical Snapshot, & External Dependencies:**
