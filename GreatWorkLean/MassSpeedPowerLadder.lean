@@ -37,16 +37,16 @@ or `m c⁴` as a measure of time. See `BRIDGE.md`.
 /-! ## 1. Dimensional analysis on exponent triples `(M, L, T)` -/
 
 /-- Dimension of mass: `M¹ L⁰ T⁰`. -/
-public def dimMass : ℤ × ℤ × ℤ := (1, 0, 0)
+@[expose] public def dimMass : ℤ × ℤ × ℤ := (1, 0, 0)
 
 /-- Dimension of a speed: `M⁰ L¹ T⁻¹`. -/
-public def dimSpeed : ℤ × ℤ × ℤ := (0, 1, -1)
+@[expose] public def dimSpeed : ℤ × ℤ × ℤ := (0, 1, -1)
 
 /-- Dimension of energy: `M¹ L² T⁻²`. -/
-public def dimEnergy : ℤ × ℤ × ℤ := (1, 2, -2)
+@[expose] public def dimEnergy : ℤ × ℤ × ℤ := (1, 2, -2)
 
 /-- Dimension of `m * c ^ n`: `M¹ Lⁿ T⁻ⁿ`. -/
-public def dimMassSpeedPow (n : ℕ) : ℤ × ℤ × ℤ := (1, (n : ℤ), -(n : ℤ))
+@[expose] public def dimMassSpeedPow (n : ℕ) : ℤ × ℤ × ℤ := (1, (n : ℤ), -(n : ℤ))
 
 /-- Multiplying quantities adds dimension exponents: `dim (m c ⁿ) = dim m + n • dim c`. -/
 public theorem dimMassSpeedPow_eq_add_smul (n : ℕ) :
@@ -91,7 +91,7 @@ public theorem dimMassSpeedPow_three_ne_energy : dimMassSpeedPow 3 ≠ dimEnergy
 /-! ## 2. The ladder `m * c ^ n` over `ℝ` -/
 
 /-- The `n`-th rung `m * c ^ n`. -/
-public def powerLadder (m c : ℝ) (n : ℕ) : ℝ := m * c ^ n
+@[expose] public def powerLadder (m c : ℝ) (n : ℕ) : ℝ := m * c ^ n
 
 /-- Each rung is the previous rung times `c`. -/
 public theorem powerLadder_succ (m c : ℝ) (n : ℕ) :
@@ -133,7 +133,7 @@ public theorem directedBeamFlux_eq (ρ c : ℝ) : (ρ * c ^ 2) * c = ρ * c ^ 3 
 
 /-- Ideal Landauer erasure budget `E / ε` at per-bit cost `ε` (physically `ε = k_B T ln 2`);
 computes an erasure budget, not stored information. -/
-public noncomputable def landauerBits (ε E : ℝ) : ℝ := E / ε
+@[expose] public noncomputable def landauerBits (ε E : ℝ) : ℝ := E / ε
 
 /-- Positive energy at positive cost pays for a positive number of bits. -/
 public theorem landauerBits_pos {ε E : ℝ} (hε : 0 < ε) (hE : 0 < E) :

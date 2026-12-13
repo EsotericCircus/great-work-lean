@@ -50,6 +50,7 @@ Every theorem in this repository is required to compile with zero `sorry`, zero 
 | `GreatWorkLean/MarkovianTorqueRouting.lean` | Column-stochastic $L_1$-norm conservation (`v ≥ 0`), composition, singular routing & simplex collision | Verified (`v0.3.0`) |
 | `GreatWorkLean/GalvanicIsolationTare.lean` | Conductance extrema, direct-wire leak, $I_2(0)=0$ DC rejection, AC transfer, $\cos(\pi/2)=0$ | Verified (`v0.3.0`) |
 | `GreatWorkLean/MassSpeedPowerLadder.lean` | `(M, L, T)` dimensions, `n = 2` energy uniqueness, `m c^n` recursion, `ρ c³` flux algebra, linear `E / ε` budget | Verified (`v0.4.0`) |
+| `GreatWorkLean/MassSpeedPowerEpistemicBridge.lean` | Dimensional tombstone walls, constitutive quotient bridges, Hawking `1280 · τ · I` identity & `640` trap, `[HYPOTHESIS]` customs gate | Verified (post-`v0.5.0`, unreleased; 20 theorems) |
 | `GreatWorkLean/CircuitBreakerTelemetry.lean` | Telescoping step-drop identity, sign-flip counter, oscillating stall & Gini amnesia/reopening witnesses | Verified (`v0.4.0`) |
 | `GreatWorkLean/DissipativeSurplusRentBounds.lean` | EROI & `τ` surplus collapse, unbounded-throughput witness, stop-EV `A/(A+W)` crossover, safety-chill witness | Verified (`v0.4.0`) |
 | `GreatWorkLean/ViabilityBarrierBoundary.lean` | 4-constraint viability, log-barrier blow-up, discrete step overshoot vs contraction guard, Ashby variety deficit | Verified (`v0.4.0`) |

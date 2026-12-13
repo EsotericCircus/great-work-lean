@@ -252,3 +252,24 @@ import GreatWorkLean
 #print axioms SignFlip.witness_not_antitone
 #print axioms SignFlip.witness_one_zero_neg_one
 #print axioms SignFlip.witness_residue_discarded
+
+#print axioms dimMassSpeedPow_ne_none
+#print axioms dimMassSpeedPow_three_ne_none
+#print axioms dimMassSpeedPow_ne_time
+#print axioms dimMassSpeedPow_four_ne_time
+#print axioms dimMassSpeedPow_three_sub_energy
+#print axioms dimSpeed_ne_none
+#print axioms dim_landauerFlux
+#print axioms dim_bekensteinHawking
+#print axioms dim_spacetimeStiffness
+#print axioms dim_hawkingTime
+#print axioms dim_gravTime
+#print axioms dim_gravLength
+#print axioms landauerFlux_eq
+#print axioms bhNatsOfArea_horizonArea
+#print axioms hawkingTime_eq_gravTime_mul_bhNats
+#print axioms hawkingTime_eq_crossing_mul_bhNats
+#print axioms spacetimeStiffness_mul_gravLength
+#print axioms hawking_bridge_conditional
+#print axioms hawking_bridge_conditional_formal
+#print axioms hawking_bridge_hypothesis
