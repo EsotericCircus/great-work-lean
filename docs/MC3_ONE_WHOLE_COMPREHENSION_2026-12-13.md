@@ -4,6 +4,16 @@
 
 **License:** CC BY-NC 4.0 (working note; distinct from the PolyForm Noncommercial Lean source).
 
+## Read from the foundations upward
+
+1. Begin with the familiar rest-energy relation \(E=mc^2\), stating that \(m\) is mass and \(c\) is speed.
+2. Check the units before interpreting a new power: \(mc^3\) is \(E\) times a speed. This rules out calling bare \(mc^3\) either energy or a number of bits.
+3. Ask what additional premises yield a measurable quantity. For a directed beam, replace object mass with mass-equivalent **density** and specify the direction and surface; the result is energy flux \(\rho c^3\).
+4. Choose a physical operation before counting information. A temperature and an erasure protocol turn an energy **budget** into a bound on ideal reset operations. A receiver and a joint distribution are needed to measure information conveyed.
+5. Try to break each interpretation: opposite beams defeat a direction-free flux claim; equal-energy channels can have different mutual information. The unbroken algebra stays; stronger physical or semantic readings remain questions.
+
+Each step adds a premise in plain sight. A reader can stop at any step and still know exactly which claim has been established.
+
 ## One sentence to carry into the room
 
 \(E=mc^2\) assigns rest energy to a mass. Multiplying by a speed gives \(mc^3=Ec\), whose units are energy times speed. A **mass-equivalent density** moving as a directed beam gives a different, useful quantity, \(F=\rho c^3\), with units of energy flux. Neither equality says that energy is information. A specified encoding or erasure process is the bridge to an information measure.
