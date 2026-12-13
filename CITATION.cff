@@ -2,8 +2,12 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "great-work-lean: Machine-Checked Formalizations in Lean 4"
 type: software
-version: 0.4.0
-date-released: "2026-12-06"
+version: 0.5.0
+date-released: "2026-12-13"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24862166
+    description: "Concept DOI (all versions)"
 license: PolyForm-Noncommercial-1.0.0
 license-url: "https://github.com/EsotericCircus/great-work-lean/blob/main/LICENSE"
 repository-code: "https://github.com/EsotericCircus/great-work-lean"
@@ -22,10 +26,12 @@ abstract: >-
   sin-cos peak bounds, normalized channel partitions, singular Markovian routing,
   inductive DC-bias rejection, dimensional power ladders, finite-horizon
   telemetry bounds, dissipative surplus and asymmetric restitution crossovers,
-  logarithmic viability barriers, and lowered modular CRT/Bellcore fault
+  logarithmic viability barriers, sign-flip counters over rational step lists,
+  and lowered modular CRT/Bellcore fault
   arithmetic.
 keywords:
   - lean4
+  - sign-flip-counting
   - mathlib
   - formal-verification
   - circulant-matrices

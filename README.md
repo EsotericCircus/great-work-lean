@@ -1,6 +1,10 @@
 # great-work-lean
 
-Machine-checked Lean 4 + Mathlib formalizations for spectral stability, Byzantine graph propagation soundness, rational bounds on global cosine similarity, metric sampling invariance, typed epistemic ledgers, discrete loop holonomy, Hopfield Lyapunov stabilization, interventional corrigibility blind spots, scaling duality, lattice complementarity, finite-state mutual information factorization, EP2 nilpotent sin-cos peak bounds, normalized channel partitions, singular Markovian routing, inductive DC-bias rejection, dimensional power ladders, finite-horizon telemetry bounds, dissipative surplus and asymmetric restitution crossovers, logarithmic viability barriers, and lowered modular CRT/Bellcore fault arithmetic.
+Machine-checked Lean 4 + Mathlib formalizations for spectral stability, Byzantine graph propagation soundness, rational bounds on global cosine similarity, metric sampling invariance, typed epistemic ledgers, discrete loop holonomy, Hopfield Lyapunov stabilization, interventional corrigibility blind spots, scaling duality, lattice complementarity, finite-state mutual information factorization, EP2 nilpotent sin-cos peak bounds, normalized channel partitions, singular Markovian routing, inductive DC-bias rejection, dimensional power ladders, finite-horizon telemetry bounds, dissipative surplus and asymmetric restitution crossovers, logarithmic viability barriers, lowered modular CRT/Bellcore fault arithmetic, and sign-flip counters over rational step lists.
+
+## Upgrading to v0.5.0
+
+The ledger type `Derivation` is now `EpistemicDerivation` so that this library can load alongside `import Mathlib`. Update references to the ledger type. Its theorem names are unchanged.
 
 ## Toolchain & Dependencies
 
@@ -14,14 +18,15 @@ Machine-checked Lean 4 + Mathlib formalizations for spectral stability, Byzantin
 lake exe cache get
 lake build
 lake env lean scripts/check_axioms.lean
+lake env lean scripts/check_signflip.lean   # finds every SignFlip theorem itself
 ```
 
 Every theorem in this repository is required to compile with zero `sorry`, zero `admit`, and zero custom `axiom` declarations. Standard Lean foundations only (`propext`, `Classical.choice`, `Quot.sound`), verified in [`AXIOMS.txt`](AXIOMS.txt).
 
 ## What Is Proven vs. What Is Not
 
-- **Proven (`[FORMAL]`):** All 175 theorems across the 21 content modules (23 `.lean` files including `GreatWorkLean.lean` and `scripts/check_axioms.lean`) listed below compile with zero `sorryAx` and zero custom axioms, certifying the exact algebraic, combinatorial, spectral, dynamical, modular, and information-theoretic claims as stated in `GreatWorkLean/`. Degenerate boundary witnesses for every module are indexed in [`WITNESSES.md`](WITNESSES.md).
-- **Mathematical Level & Verification Methodology:** The formalized statements are finite-dimensional, algebraic, combinatorial, and scalar models together with exact counterexamples (showing where naive proxies, unclamped step sizes, symmetric impurities, or totalized barrier functions fail); they do not constitute validation of deployed AI-safety systems. Modules and reviews are produced through human-directed multi-model formalization and adversarial cross-checking (including independent external technical review notes by Agentaus, unaffiliated with WHBO), with correctness anchored in deterministic Lean `v4.36.0` kernel checking across multiple build hosts and [`AXIOMS.txt`](AXIOMS.txt).
+- **Proven (`[FORMAL]`):** All 231 theorems across the 31 content modules (34 `.lean` files including `GreatWorkLean.lean` and the two audit scripts) listed below compile with zero `sorryAx` and zero custom axioms, certifying the exact algebraic, combinatorial, spectral, dynamical, modular, and information-theoretic claims as stated in `GreatWorkLean/`. Degenerate boundary witnesses for every module are indexed in [`WITNESSES.md`](WITNESSES.md).
+- **Mathematical Level & Verification Methodology:** The formalized statements are finite-dimensional, algebraic, combinatorial, and scalar models together with exact counterexamples (showing where naive proxies, unclamped step sizes, symmetric impurities, or totalized barrier functions fail); they do not constitute validation of deployed AI-safety systems. Modules and reviews are produced through human-directed multi-model formalization and adversarial cross-checking (including independent external technical review notes by Agentaus, unaffiliated with WHBO), with correctness anchored in deterministic Lean `v4.36.0` kernel checking across multiple build hosts and [`AXIOMS.txt`](AXIOMS.txt). The `SignFlip` modules pass the same kernel and axiom checks but have not had an external review, and nothing here shows that any of these counters is useful on real data.
 - **Not Proven (`[HYPOTHESIS]`):** Empirical claims—including whether interventional corrigibility predicts lower proxy-gaming rates in deployed systems, whether candidate threshold $\delta = 21/64 = 0.328125$ holds empirically, whether inductive write-isolation lowers multi-agent error propagation, and whether $mc^3$ / $mc^4$ correspond to physical information or deep time—are **not** proven by Lean and remain falsifiable hypotheses. See [`docs/WHITE_PAPER_RELATIONAL_COUPLING_AND_NETWORK_INVARIANTS.md`](docs/WHITE_PAPER_RELATIONAL_COUPLING_AND_NETWORK_INVARIANTS.md), [`docs/WHITE_PAPER_OBSERVER_OPTICS_ROUTING_AND_ISOLATION.md`](docs/WHITE_PAPER_OBSERVER_OPTICS_ROUTING_AND_ISOLATION.md), [`docs/WHITE_PAPER_MASS_SPEED_POWER_LADDER.md`](docs/WHITE_PAPER_MASS_SPEED_POWER_LADDER.md), [`docs/WHITE_PAPER_VIABILITY_SURPLUS_TELEMETRY_AND_TRANSLATION.md`](docs/WHITE_PAPER_VIABILITY_SURPLUS_TELEMETRY_AND_TRANSLATION.md), and [`docs/NETWORK_SYSTEMS_ENGINEERING_GUIDE.md`](docs/NETWORK_SYSTEMS_ENGINEERING_GUIDE.md).
 
 ## Module Roadmap
@@ -49,6 +54,16 @@ Every theorem in this repository is required to compile with zero `sorry`, zero 
 | `GreatWorkLean/DissipativeSurplusRentBounds.lean` | EROI & `τ` surplus collapse, unbounded-throughput witness, stop-EV `A/(A+W)` crossover, safety-chill witness | Verified (`v0.4.0`) |
 | `GreatWorkLean/ViabilityBarrierBoundary.lean` | 4-constraint viability, log-barrier blow-up, discrete step overshoot vs contraction guard, Ashby variety deficit | Verified (`v0.4.0`) |
 | `GreatWorkLean/GarnerBellcoreFault.lean` | RSA power homomorphism, Garner CRT recombination mod `pq`, Bellcore GCD fault extraction & `N = 3233` witness | Verified (`v0.4.0`) |
+| `GreatWorkLean/SignFlip/Basic.lean` | Adjacent, zero-removing and deadband sign-flip counters with their invariances | Verified (`v0.5.0`) |
+| `GreatWorkLean/SignFlip/ZeroGap.lean` | Blind spot of the released adjacent counter: a zero step hides a reversal | Verified (`v0.5.0`) |
+| `GreatWorkLean/SignFlip/Residue.lean` | Residue counter: bounded residue, inserted-zero invariance, deadband lower bound, stated limits | Verified (`v0.5.0`) |
+| `GreatWorkLean/SignFlip/Ceiling.lean` | Raw nonzero count bounds residue flips. Strictly one-directional drift above $\tau$ registers from zero or aligned residue of magnitude at most $\tau$ | Verified (`v0.5.0`) |
+| `GreatWorkLean/SignFlip/Boundary.lean` | Exact silence test after an opposite sign, and the $2\tau$ sufficient condition | Verified (`v0.5.0`) |
+| `GreatWorkLean/SignFlip/Spec.lean` | Observable conditions for a thresholded counter and the residue counter meeting them | Verified (`v0.5.0`) |
+| `GreatWorkLean/SignFlip/Underdetermination.lean` | Those conditions plus anchored quiet admit different counters | Verified (`v0.5.0`) |
+| `GreatWorkLean/SignFlip/ReleaseBridge.lean` | Released `signFlipCount` against the residue counter at zero tolerance | Verified (`v0.5.0`) |
+| `GreatWorkLean/SignFlip/Threshold.lean` | Every positive threshold separates the three counts on some input | Verified (`v0.5.0`) |
+| `GreatWorkLean/SignFlip/PairedDecisions.lean` | Paired binary decisions: changed weight bounds the gain | Verified (`v0.5.0`) |
 
 ## Separation of Formalism and Conceptual Context
 
@@ -71,4 +86,7 @@ All Lean source files in `GreatWorkLean/` exclude project-specific mythic or int
 | `v0.1.0` (`6fca4e8`) | 7 modules, 44 theorems | `Apache-2.0` (irrevocable historical snapshot) | `10.5281/zenodo.24862167` |
 | `v0.2.0` (`e9e6de2`) | 12 modules, 73 theorems | `PolyForm-Noncommercial-1.0.0` (code) · `CC BY-NC 4.0` (docs) | `10.5281/zenodo.24865106` |
 | `v0.3.0` (`9ef6866`) | 16 modules, 117 theorems | `PolyForm-Noncommercial-1.0.0` (code) · `CC BY-NC 4.0` (docs) | `10.5281/zenodo.24883773` |
-| `v0.4.0` | 21 content modules (23 `.lean` files), 175 theorems | `PolyForm-Noncommercial-1.0.0` (code) · `CC BY-NC 4.0` (docs) | Concept DOI `10.5281/zenodo.24862166` |
+| `v0.4.0` | 21 content modules (23 `.lean` files), 175 theorems | `PolyForm-Noncommercial-1.0.0` (code) · `CC BY-NC 4.0` (docs) | `10.5281/zenodo.24908795` |
+| `v0.5.0` | 31 content modules (34 `.lean` files), 231 theorems | `PolyForm-Noncommercial-1.0.0` (code) · `CC BY-NC 4.0` (docs) | `10.5281/zenodo.24862166` (all versions) |
+
+Concept DOI for all versions: `10.5281/zenodo.24862166`.

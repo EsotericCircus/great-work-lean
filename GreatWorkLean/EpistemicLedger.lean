@@ -9,7 +9,7 @@ module
 # Epistemic Tier Ledger and Non-Collapse Soundness
 
 Defines a five-tier epistemic classification (`EpistemicTier`) and an indexed
-derivation relation (`Derivation`) enforcing that only formally justified premises
+derivation relation (`EpistemicDerivation`) enforcing that only formally justified premises
 can inhabit the `.formal` tier. Proves kernel soundness for `.formal` derivations
 and proves that no total coercion exists from `.hypothesis` or `.metaphor` into
 `.formal`.
@@ -26,21 +26,21 @@ public inductive EpistemicTier where
 
 /-- Indexed derivation system separating verified formal proofs from empirical,
 normative, and interpretive tiers. -/
-public inductive Derivation : EpistemicTier → Prop → Prop where
-  | formalProof {P : Prop} : P → Derivation .formal P
+public inductive EpistemicDerivation : EpistemicTier → Prop → Prop where
+  | formalProof {P : Prop} : P → EpistemicDerivation .formal P
   | formalMP {P Q : Prop} :
-      Derivation .formal (P → Q) → Derivation .formal P → Derivation .formal Q
-  | observedFact {P : Prop} : P → Derivation .observed P
-  | hypothesisClaim {P : Prop} : Derivation .hypothesis P
-  | chosenRule {P : Prop} : Derivation .chosen P
-  | metaphorFrame {P : Prop} : Derivation .metaphor P
+      EpistemicDerivation .formal (P → Q) → EpistemicDerivation .formal P → EpistemicDerivation .formal Q
+  | observedFact {P : Prop} : P → EpistemicDerivation .observed P
+  | hypothesisClaim {P : Prop} : EpistemicDerivation .hypothesis P
+  | chosenRule {P : Prop} : EpistemicDerivation .chosen P
+  | metaphorFrame {P : Prop} : EpistemicDerivation .metaphor P
   | liftHypothesis {H P : Prop} :
-      Derivation .hypothesis H → (H → Derivation .formal P) → Derivation .hypothesis P
+      EpistemicDerivation .hypothesis H → (H → EpistemicDerivation .formal P) → EpistemicDerivation .hypothesis P
   | liftObserved {O P : Prop} :
-      Derivation .observed O → (O → Derivation .formal P) → Derivation .observed P
+      EpistemicDerivation .observed O → (O → EpistemicDerivation .formal P) → EpistemicDerivation .observed P
 
 /-- Every `.formal` derivation yields an actual Lean kernel proof of its proposition. -/
-public theorem formal_soundness {P : Prop} (d : Derivation .formal P) : P := by
+public theorem formal_soundness {P : Prop} (d : EpistemicDerivation .formal P) : P := by
   generalize h : EpistemicTier.formal = t at d
   induction d with
   | formalProof hp => exact hp
@@ -53,17 +53,17 @@ public theorem formal_soundness {P : Prop} (d : Derivation .formal P) : P := by
   | liftObserved _ _ _ => cases h
 
 /-- Consistency of the formal tier: `False` is not derivable in `.formal`. -/
-public theorem not_derivation_formal_false : ¬ Derivation .formal False :=
+public theorem not_derivation_formal_false : ¬ EpistemicDerivation .formal False :=
   fun d => formal_soundness d
 
 /-- Non-collapse theorem: no total coercion from `.metaphor` to `.formal` exists. -/
 public theorem no_metaphor_to_formal_coercion :
-    ¬ (∀ P : Prop, Derivation .metaphor P → Derivation .formal P) := by
+    ¬ (∀ P : Prop, EpistemicDerivation .metaphor P → EpistemicDerivation .formal P) := by
   intro coerce
-  exact not_derivation_formal_false (coerce False Derivation.metaphorFrame)
+  exact not_derivation_formal_false (coerce False EpistemicDerivation.metaphorFrame)
 
 /-- Non-collapse theorem: no total coercion from `.hypothesis` to `.formal` exists. -/
 public theorem no_hypothesis_to_formal_coercion :
-    ¬ (∀ P : Prop, Derivation .hypothesis P → Derivation .formal P) := by
+    ¬ (∀ P : Prop, EpistemicDerivation .hypothesis P → EpistemicDerivation .formal P) := by
   intro coerce
-  exact not_derivation_formal_false (coerce False Derivation.hypothesisClaim)
+  exact not_derivation_formal_false (coerce False EpistemicDerivation.hypothesisClaim)
