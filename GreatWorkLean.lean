@@ -15,6 +15,7 @@ import GreatWorkLean.TightFrameGapComplementarity
 import GreatWorkLean.MarkovianTorqueRouting
 import GreatWorkLean.GalvanicIsolationTare
 import GreatWorkLean.MassSpeedPowerLadder
+import GreatWorkLean.MassSpeedPowerEpistemicBridge
 import GreatWorkLean.CircuitBreakerTelemetry
 import GreatWorkLean.DissipativeSurplusRentBounds
 import GreatWorkLean.ViabilityBarrierBoundary
