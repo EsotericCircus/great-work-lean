@@ -25,11 +25,15 @@ public inductive EpistemicTier where
   deriving DecidableEq, Repr
 
 /-- Indexed derivation system separating verified formal proofs from empirical,
-normative, and interpretive tiers. -/
+normative, and interpretive tiers.
+
+The tier is a label chosen by whoever builds the derivation. `.observed` asks for a Lean
+proof of `P`; it does not record or check that anything was measured. -/
 public inductive EpistemicDerivation : EpistemicTier → Prop → Prop where
   | formalProof {P : Prop} : P → EpistemicDerivation .formal P
   | formalMP {P Q : Prop} :
       EpistemicDerivation .formal (P → Q) → EpistemicDerivation .formal P → EpistemicDerivation .formal Q
+  /-- Needs a proof of `P` in Lean's logic, not a measurement: `2 + 2 = 4` is accepted. -/
   | observedFact {P : Prop} : P → EpistemicDerivation .observed P
   | hypothesisClaim {P : Prop} : EpistemicDerivation .hypothesis P
   | chosenRule {P : Prop} : EpistemicDerivation .chosen P
