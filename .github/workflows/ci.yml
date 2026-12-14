@@ -27,5 +27,8 @@ jobs:
             echo "ERROR: Forbidden sorryAx or custom axiom detected!"
             exit 1
           fi
-          ! grep -qvE "^'.*' depends on axioms: \[(propext|Classical\.choice|Quot\.sound|, )+\]$|^'.*' does not depend on any axioms$" AXIOMS.ci.txt
+          if grep -qvE "^'.*' depends on axioms: \[(propext|Classical\.choice|Quot\.sound|, )+\]$|^'.*' does not depend on any axioms$" AXIOMS.ci.txt; then
+            echo "ERROR: Nonconforming axiom line detected!"
+            exit 1
+          fi
           tr -d '\r' < AXIOMS.txt | diff -u - AXIOMS.ci.txt

@@ -1,7 +1,7 @@
 # From Energy to Information: The $mc^2 \to mc^3 \to mc^4$ Ladder
 
 **License:** CC BY-NC 4.0 (White Paper Text) · PolyForm-Noncommercial-1.0.0 (Lean 4 Proofs) · Commercial license required for revenue-generating use  
-**Status:** Verified in `v0.4.0` — built and axiom-audited out-of-tree on U7 and I7, cold-checked on R7, and verified in CI (`GreatWorkLean/MassSpeedPowerLadder.lean`, Lean `v4.36.0` + Mathlib `v4.36.0`)
+**Status:** Verified in `v0.4.0` — built and axiom-audited out-of-tree on two independent machines, cold-checked on a third, and verified in CI (`GreatWorkLean/MassSpeedPowerLadder.lean`, Lean `v4.36.0` + Mathlib `v4.36.0`)
 
 ---
 
