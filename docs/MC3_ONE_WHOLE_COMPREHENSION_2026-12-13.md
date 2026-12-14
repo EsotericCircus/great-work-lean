@@ -1,6 +1,6 @@
 # The third rung: what \(mc^3\) proves, and what it asks
 
-**13 December 2026 · BROARL / Champion working note · claim ledger, not a new physical law**
+**13 December 2026 · BROARL / ChatGPT working note · claim ledger, not a new physical law**
 
 **License:** CC BY-NC 4.0 (working note; distinct from the PolyForm Noncommercial Lean source).
 
