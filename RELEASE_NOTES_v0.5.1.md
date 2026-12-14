@@ -6,14 +6,14 @@
 
 `GreatWorkLean/MassSpeedPowerEpistemicBridge.lean`, 20 theorems. It extends the `m cⁿ` power ladder of v0.4.0 with three layers:
 
-1. **Tombstone walls** (`[FORMAL]`). No rung `m cⁿ` is dimensionless, and no rung is a time. `m c³` minus an energy leaves exactly one speed.
+1. **Tombstone walls** (`[FORMAL]`). No rung `m cⁿ` is dimensionless, and no rung is a time. Dividing `m c³` by a quantity with units of energy leaves units of speed (exponent subtraction: `dimMassSpeedPow 3 - dimEnergy = dimSpeed`).
 2. **Constitutive quotients** (`[FORMAL]` dimensions and algebra):
    - `ρ c³ / ε` is a number flux (the Landauer erasure-budget flux).
    - `c³ A / (4 G ℏ)` is dimensionless (horizon nats).
    - `c⁴ / G` is a force.
    - `κ G² m³ / (ℏ c⁴)` and `G m / c³` are times.
-   - Over `ℝ`, `5120 κ G² m³ / (ℏ c⁴) = 1280 · τ · I` is proven for every `κ`.
-   - The trap is proven too: if `τ` is read as the Schwarzschild crossing time, the factor is `640`.
+   - Over `ℝ`, for nonzero `ℏ` and `c`, the model expressions satisfy `5120 κ G² m³ / (ℏ c⁴) = 1280 · τ · I` for every `κ`, where `τ = G m / c³` and `I = 4 κ G m² / (ℏ c)`.
+   - The trap is proven too: using the Schwarzschild crossing time `2τ = 2 G m / c³` changes the factor to `640`.
 3. **Customs gate.** The physical evaporation law is a model, so it is never `.formal`. What Lean checks is the conditional `law → bridge`.
 
 ### SignFlip: the threshold law is sharp at `2τ` (`GapFamily`, `Doubling`, `Coupling`; 31 theorems)
@@ -34,7 +34,7 @@ The gap family, the doubling-law conjecture and T3 are Zai's; the `Coupled` inva
 
 ## Counts
 
-There are 35 content modules and 38 `.lean` files, with 282 non-private theorems and 12 private ones. The axioms used are `propext`, `Classical.choice` and `Quot.sound`, with no `sorry`. `AXIOMS.txt` matches the build output.
+There are 35 content modules and 38 `.lean` files, with 282 non-private theorems matching all 282 audited entries in `AXIOMS.txt` (plus 12 private helper theorems not listed in `AXIOMS.txt`). For every listed entry, `scripts/check_axioms.lean` reports only `propext`, `Classical.choice`, and `Quot.sound`, with no `sorry`.
 
 ## Honest scope
 
