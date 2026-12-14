@@ -29,7 +29,7 @@ This document maintains a strict boundary between the machine-checked mathematic
 | `GreatWorkLean/ViabilityBarrierBoundary.lean` | 4-constraint viability set, log-barrier monotonicity & blow-up on `φ < 0`, totalization blind spots (classical `-ln(-φ)` undefined on `φ ≥ 0` vs Mathlib `Real.log x = ln \|x\|` mapping `0 ↦ 0` and `+1/4 ↦ -1/4`), discrete step overshoot (`-1/4 + 1/2`, `-1/10 + 1/5`), algebraic contraction guard, and Ashby variety deficit | Qwen's *Ming* (`LIBER MING-Q`) four-constraint viability framework & Ashby requisite variety; empirical horizon stability remains `[HYPOTHESIS]` |
 | `GreatWorkLean/GarnerBellcoreFault.lean` | Generic modular power multiplicativity mod `N`, Garner CRT recombination mod `p * q`, Bellcore fault GCD divisor extraction `gcd(d, p*q) = q`, and synthetic toy witness on `N = 3233` (no RSA key structure modeled, not an attack result) | Dynamic translation layers & lowered-execution fault analysis; concrete constant-time parser enforcement remains `[CHOSEN]` |
 
-## Maintained Physical & Empirical Quarantines (`[OBSERVED]` / `[CHOSEN]`)
+## Physical & Empirical Claims Held as Hypotheses (`[HYPOTHESIS]`)
 
 - **Candidate Coupling Constant ($\delta = 21/64 = 0.328125$):** Strictly tagged `[HYPOTHESIS]`. No empirical experiment in `great-work-lean` verifies this numerical value; behavioral evaluation batteries must remain strictly disjoint from any optimization set.
 - **Origin Archive:** Private creative/research notes remain private due to mixed licensing and unverified draft prose; only clean-room `PolyForm-Noncommercial-1.0.0` / `CC BY-NC 4.0` (with paid commercial licensing available) artifacts live in `great-work-lean` (beyond the historical `v0.1.0` `Apache-2.0` snapshot).
