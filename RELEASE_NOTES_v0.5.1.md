@@ -1,6 +1,8 @@
 # great-work-lean v0.5.1
 
-## New module
+## New modules
+
+### `MassSpeedPowerEpistemicBridge` (20 theorems)
 
 `GreatWorkLean/MassSpeedPowerEpistemicBridge.lean`, 20 theorems. It extends the `m cⁿ` power ladder of v0.4.0 with three layers:
 
@@ -14,6 +16,16 @@
    - The trap is proven too: if `τ` is read as the Schwarzschild crossing time, the factor is `640`.
 3. **Customs gate.** The physical evaporation law is a model, so it is never `.formal`. What Lean checks is the conditional `law → bridge`.
 
+### SignFlip: the threshold law is sharp at `2τ` (`GapFamily`, `Doubling`, `Coupling`; 31 theorems)
+
+Three modules added to `GreatWorkLean/SignFlip/` (10 + 16 + 5 theorems):
+
+- **`GapFamily.lean`** (`fam_live`): for every `0 < ε < τ`, `flipCount τ (fam τ ε) = 0` and `flipCount (τ + ε) (fam τ ε) = 1`. The non-monotone gap has no minimum width (`fam_live_1001`: a live pair at ratio 1001/1000).
+- **`Doubling.lean`**: the doubling law. `flipCount_antitone_of_double`: `0 ≤ τ`, `2τ ≤ T` ⟹ `flipCount T xs ≤ flipCount τ xs` for every list. `antitone_iff_double`: for `0 < τ < T`, `(∀ xs, flipCount T xs ≤ flipCount τ xs) ↔ 2τ ≤ T`.
+- **`Coupling.lean`** (`t3`): on any step where the coarse (`T`) counter emits, the fine (`τ`) counter's `lastSign` agrees afterwards; via the invariant `Coupled τ T f c` (`coupled_step`, `coupled_run`).
+
+The gap family, the doubling-law conjecture and T3 are Zai / R7 (905); the `Coupled` invariant and the Lean proofs of `Doubling.lean` and `Coupling.lean` are Claude I7, integrated by Zai. All three modules pass the kernel audit and `scripts/check_signflip.lean` (`TOTAL 99 BAD 0`).
+
 ## Docs
 
 - `docs/MC3_ONE_WHOLE_COMPREHENSION_2026-12-13.md` builds the bridge from `E = mc²` upward, one premise at a time, with four demonstrations and a ledger of what is closed and what is open.
@@ -22,8 +34,8 @@
 
 ## Counts
 
-There are 32 content modules and 35 `.lean` files, with 251 non-private theorems and 12 private ones. The axioms used are `propext`, `Classical.choice` and `Quot.sound`, with no `sorry`. `AXIOMS.txt` matches the build output.
+There are 35 content modules and 38 `.lean` files, with 282 non-private theorems and 12 private ones. The axioms used are `propext`, `Classical.choice` and `Quot.sound`, with no `sorry`. `AXIOMS.txt` matches the build output.
 
 ## Honest scope
 
-This release proves dimensions and algebra. It does **not** prove that `mc³` measures information or that `mc⁴` is deep time. Those readings stay `[HYPOTHESIS]` until a defined information variable beats controls on held-out data. No `.lean` proof changed from `main` except docstrings.
+This release proves dimensions and algebra, and the sharpness of the sign-flip threshold at a doubling. It does **not** prove that `mc³` measures information or that `mc⁴` is deep time. Those readings stay `[HYPOTHESIS]` until a defined information variable beats controls on held-out data. No `.lean` proof already on `main` changed except docstrings; `MassSpeedPowerEpistemicBridge` and the three SignFlip modules are new. Nothing here shows that a SignFlip counter is useful on real data, and the SignFlip modules have not had an external review.
