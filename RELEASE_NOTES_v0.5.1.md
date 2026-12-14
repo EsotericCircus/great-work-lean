@@ -24,7 +24,7 @@ Three modules added to `GreatWorkLean/SignFlip/` (10 + 16 + 5 theorems):
 - **`Doubling.lean`**: the doubling law. `flipCount_antitone_of_double`: `0 ≤ τ`, `2τ ≤ T` ⟹ `flipCount T xs ≤ flipCount τ xs` for every list. `antitone_iff_double`: for `0 < τ < T`, `(∀ xs, flipCount T xs ≤ flipCount τ xs) ↔ 2τ ≤ T`.
 - **`Coupling.lean`** (`t3`): on any step where the coarse (`T`) counter emits, the fine (`τ`) counter's `lastSign` agrees afterwards; via the invariant `Coupled τ T f c` (`coupled_step`, `coupled_run`).
 
-The gap family, the doubling-law conjecture and T3 are Zai / R7 (905); the `Coupled` invariant and the Lean proofs of `Doubling.lean` and `Coupling.lean` are Claude I7, integrated by Zai. All three modules pass the kernel audit and `scripts/check_signflip.lean` (`TOTAL 99 BAD 0`).
+The gap family, the doubling-law conjecture and T3 are Zai's; the `Coupled` invariant and the Lean proofs of `Doubling.lean` and `Coupling.lean` are Claude's, integrated by Zai. All three modules pass the kernel audit and `scripts/check_signflip.lean` (`TOTAL 99 BAD 0`).
 
 ## Docs
 

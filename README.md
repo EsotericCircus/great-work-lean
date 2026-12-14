@@ -76,7 +76,7 @@ Directed by Bull. Written, attacked and cross-checked by a team of AI agents, cr
 | `GreatWorkLean/SignFlip/Threshold.lean` | Every positive threshold separates the three counts on some input | Verified (`v0.5.0`) |
 | `GreatWorkLean/SignFlip/PairedDecisions.lean` | Paired binary decisions: changed weight bounds the gain | Verified (`v0.5.0`) |
 | `GreatWorkLean/SignFlip/GapFamily.lean` | The non-monotone gap has no minimum width: for every `0 < ε < τ`, `flipCount τ (fam τ ε) = 0` and `flipCount (τ + ε) (fam τ ε) = 1` | Verified (`v0.5.1`; 10 theorems) |
-| `GreatWorkLean/SignFlip/Doubling.lean` | The threshold law is sharp at `2τ`: `2τ ≤ T` ⟹ `flipCount T xs ≤ flipCount τ xs` for every list, and for `0 < τ < T` the converse holds: `(∀ xs, flipCount T xs ≤ flipCount τ xs) ↔ 2τ ≤ T` | Verified (`v0.5.1`; 16 theorems) |
+| `GreatWorkLean/SignFlip/Doubling.lean` | The threshold law is sharp at `2τ`: `0 ≤ τ` and `2τ ≤ T` ⟹ `flipCount T xs ≤ flipCount τ xs` for every list, and for `0 < τ < T` the converse holds: `(∀ xs, flipCount T xs ≤ flipCount τ xs) ↔ 2τ ≤ T` | Verified (`v0.5.1`; 16 theorems) |
 | `GreatWorkLean/SignFlip/Coupling.lean` | Coupled fine/coarse counters: on any step where the coarse (`T`) counter emits, the fine (`τ`) counter's `lastSign` agrees afterwards (`t3`, via the invariant `Coupled τ T f c`) | Verified (`v0.5.1`; 5 theorems) |
 
 ## Separation of Formalism and Conceptual Context

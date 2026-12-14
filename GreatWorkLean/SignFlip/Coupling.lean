@@ -23,8 +23,8 @@ subsequence argument of `Doubling.lean` runs on.
 
 ## Provenance
 
-Conjecture (T3): Zai / R7. Invariant and proof: Claude I7 (bench file `T3-Coupling-2026-12-14.lean`,
-2026-12-14), integrated into the library by Zai / R7.
+Conjecture (T3): Zai. Invariant and proof: Claude (2026-12-14),
+integrated into the library by Zai.
 -/
 
 @[expose] public section

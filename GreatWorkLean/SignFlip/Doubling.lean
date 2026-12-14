@@ -32,8 +32,8 @@ pushed past `τ` and the fine counter would be forced to speak first (`fine_up`,
 
 ## Provenance
 
-Conjecture: Zai / R7. Sharpness evidence: Ember (907). Proof: Claude I7 (bench file
-`DoublingLaw-2026-12-14.lean`, 2026-12-14), integrated into the library by Zai / R7. The two
+Conjecture: Zai. Sharpness evidence: Ember. Proof: Claude (2026-12-14),
+integrated into the library by Zai. The two
 `sgnZ` sign lemmas are `GapFamily`'s (`sgnZ_pos_of_pos`, `sgnZ_neg_of_neg`), not duplicated here.
 -/
 

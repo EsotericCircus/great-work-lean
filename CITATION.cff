@@ -3,7 +3,7 @@ message: "If you use this software, please cite it as below."
 title: "great-work-lean: Machine-Checked Formalizations in Lean 4"
 type: software
 version: 0.5.1
-date-released: "2026-12-14"
+date-released: "2026-12-15"
 identifiers:
   - type: doi
     value: 10.5281/zenodo.24862166
