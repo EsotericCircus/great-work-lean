@@ -39,3 +39,4 @@ Every module in `great-work-lean` carries a named boundary or degenerate case so
 | `SignFlip/ReleaseBridge` | The released counter can be strictly lower | `![1,0,-1]` | `released_strictly_lower` | `pinned` |
 | `SignFlip/Threshold` | Needs a strictly positive `τ` | `rawFlipCount = 3`, `flipCount = 1`, deadband `0` | `every_positive` | `pinned` |
 | `SignFlip/PairedDecisions` | Needs nonnegative weights and two-valued truth; bounds the gain, not its direction | gain `=` changed `- 2 ×` spoiled | `gain_and_bound` | `pinned` |
+| `SignFlip/GapFamily` | The non-monotone gap has no minimum width: for every `0 < ε < τ` the count rises from `τ` to `τ + ε` | `ε/τ = 1/1000`, `τ = 1`: `0`; `τ = 1001/1000`: `1` | `fam_live` / `fam_live_1001` | `pinned` |

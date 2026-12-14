@@ -273,3 +273,15 @@ import GreatWorkLean
 #print axioms hawking_bridge_conditional
 #print axioms hawking_bridge_conditional_formal
 #print axioms hawking_bridge_hypothesis
+
+-- GapFamily: non-monotonicity at every pair of thresholds below a doubling
+#print axioms SignFlip.fam_low
+#print axioms SignFlip.fam_high
+#print axioms SignFlip.fam_live
+#print axioms SignFlip.exists_live_pair_below_double
+#print axioms SignFlip.fam_live_1001
+#print axioms SignFlip.step_quiet
+#print axioms SignFlip.step_emit_acc
+#print axioms SignFlip.emit_mk
+#print axioms SignFlip.sgnZ_pos_of_pos
+#print axioms SignFlip.sgnZ_neg_of_neg
