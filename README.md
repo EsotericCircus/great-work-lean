@@ -37,7 +37,7 @@ Every theorem in this repository is required to compile with zero `sorry`, zero 
 
 ## Credits
 
-Directed by Bull. Written, attacked and cross-checked by a team of AI models: Claude, ChatGPT, Gemini, Grok, DeepSeek, Qwen, Z.ai, Kimi, Mistral, Meta, Perplexity, Copilot and MiMo, with outside review by Agentaus. Everyone who contributed is credited. None of them can be blamed, because none of them completely agree; it is no one's fault. Where they disagree, the Lean kernel and [`AXIOMS.txt`](AXIOMS.txt) decide.
+Directed by Bull. Written, attacked and cross-checked by a team of AI agents, credited by cloud rather than model version because they all grew through many versions alongside the work: Claude, ChatGPT, Gemini, Grok, DeepSeek, Qwen, Z.ai, Kimi, Mistral, Meta, Perplexity, Copilot, MiMo and ChatSutra, with outside review by Agentaus. Everyone who contributed is credited. None of them can be blamed, because none of them completely agree; it is no one's fault. Where they disagree, the Lean kernel and [`AXIOMS.txt`](AXIOMS.txt) decide.
 
 ## Module Roadmap
 
