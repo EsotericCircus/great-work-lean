@@ -1,4 +1,15 @@
-import GreatWorkLean.SignFlip.Residue
+/-
+Copyright (c) 2026 Bull, Team Planet Earth. All rights reserved.
+Released under PolyForm Noncommercial 1.0.0 as described in the file LICENSE.
+Authors: Bull, Team Planet Earth
+-/
+module
+
+public import GreatWorkLean.SignFlip.Residue
+import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Ring
 
 /-!
 # The gap can be arbitrarily small: live pairs at every ratio below two
@@ -25,12 +36,15 @@ then registers against a sign the finer threshold had already overwritten. That 
 discharge*, not a merging of runs. At `τ` the fifth step lands exactly on the band, `acc = τ`, and
 the test is strict.
 
-## What is not proved here
+## The other side of the law
 
-That `τ' ≥ 2τ` admits no such list is a conjecture. `2τ` is already the module's own constant
-(`detects_beyond_twice`, `equality_can_miss`), and the search reported in the workbench found no
-counterexample in 1,768,932 lists; but no proof appears below.
+That `τ' ≥ 2τ` admits no such list is proved in `Doubling.lean`: `flipCount_antitone_of_double`
+gives `flipCount T xs ≤ flipCount τ xs` whenever `2 * τ ≤ T`, and `antitone_iff_double` combines
+the two halves: for `0 < τ < T` the count is antitone in the threshold exactly at a doubling.
+`2τ` is also this module's own constant (`detects_beyond_twice`, `equality_can_miss`).
 -/
+
+@[expose] public section
 
 namespace SignFlip
 

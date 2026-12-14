@@ -285,3 +285,28 @@ import GreatWorkLean
 #print axioms SignFlip.emit_mk
 #print axioms SignFlip.sgnZ_pos_of_pos
 #print axioms SignFlip.sgnZ_neg_of_neg
+
+-- Doubling: at twice the threshold, and above, the count never rises
+#print axioms SignFlip.flips_eq
+#print axioms SignFlip.res_bounded
+#print axioms SignFlip.out_sign
+#print axioms SignFlip.emissions_sign
+#print axioms SignFlip.fine_up
+#print axioms SignFlip.fine_down
+#print axioms SignFlip.keep_low
+#print axioms SignFlip.keep_high
+#print axioms SignFlip.coarse_sublist
+#print axioms SignFlip.alt_le_cons
+#print axioms SignFlip.alt_mono
+#print axioms SignFlip.flipCount_antitone_of_double
+#print axioms SignFlip.step_quiet_of_bounds
+#print axioms SignFlip.step_bank
+#print axioms SignFlip.flipCount_below_double
+#print axioms SignFlip.antitone_iff_double
+
+-- Coupling: the invariant behind the doubling law (T3)
+#print axioms SignFlip.step_cases
+#print axioms SignFlip.coupled_step
+#print axioms SignFlip.coupled_speaks
+#print axioms SignFlip.coupled_run
+#print axioms SignFlip.t3
