@@ -106,6 +106,6 @@ All Lean source files in `GreatWorkLean/` exclude project-specific mythic or int
 | `v0.4.0` | 21 content modules (23 `.lean` files), 175 theorems | `PolyForm-Noncommercial-1.0.0` (code) · `CC BY-NC 4.0` (docs) | `10.5281/zenodo.24908795` |
 | `v0.5.0` | 31 content modules (34 `.lean` files), 231 theorems | `PolyForm-Noncommercial-1.0.0` (code) · `CC BY-NC 4.0` (docs) | `10.5281/zenodo.25145888` |
 | `v0.5.1` | 35 content modules (38 `.lean` files), 282 theorems; adds `MassSpeedPowerEpistemicBridge` (the $mc^3$ / $c^4$ bridge) and the SignFlip threshold law (`GapFamily`, `Doubling`, `Coupling`) | `PolyForm-Noncommercial-1.0.0` (code) · `CC BY-NC 4.0` (docs) | `10.5281/zenodo.25199835` |
-| `v0.5.2` | 36 content modules (40 `.lean` files), 295 theorems; adds `FieldResilience` (share-transition burn threshold `b > 1 - s/s'` & diversity vs. monoculture) and full-environment/count-drift CI checks | `PolyForm-Noncommercial-1.0.0` (code) · `CC BY-NC 4.0` (docs) | pending release |
+| `v0.5.2` | 36 content modules (40 `.lean` files), 295 audited theorems (`319` total non-private in env); adds `FieldResilience` (share-transition burn threshold `b > 1 - s/s'` & diversity vs. monoculture) and full-environment/count-drift CI checks | `PolyForm-Noncommercial-1.0.0` (code) · `CC BY-NC 4.0` (docs) | minted on release |
 
 Concept DOI for all versions: `10.5281/zenodo.24862166`.
