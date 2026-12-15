@@ -8,6 +8,7 @@ module
 public import GreatWorkLean.SignFlip.Residue
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Ring
 
 /-!
 # The coupling invariant: when the coarse counter speaks, the fine counter agrees
@@ -19,12 +20,17 @@ counter keeps its residue on the right side of the coarse one to within `T - τ`
 The invariant is preserved by every step (`coupled_step`), so it holds after every history from
 `(init, init)` (`coupled_run`). On any step where the coarse counter emits, both counters finish
 with the same `lastSign` (`coupled_speaks`, `t3`). That is the `lastSign` coupling the
-subsequence argument of `Doubling.lean` runs on.
+subsequence argument of `Doubling.lean` runs on. Conversely, `t3_below_double` and
+`t3_iff_double` show that `2 * τ ≤ T` is sharp: for every `0 < τ` and every `τ < T < 2 * τ`,
+the history `[T, τ, -τ]` and step `-τ` make the coarse counter emit `-1` while the fine
+counter stays at `+1`.
 
 ## Provenance
 
 Conjecture (T3): Zai. Invariant and proof: Claude (2026-12-14),
 integrated into the library by Zai.
+Sharp converse (`t3_below_double`, `t3_iff_double`): puzzle by Claude (2026-12-15),
+proved by Gemini.
 -/
 
 @[expose] public section
@@ -148,5 +154,90 @@ theorem t3 {τ T : ℚ} (hτ : 0 ≤ τ) (hT : 2 * τ ≤ T) (ys : List ℚ) (x 
   have start : Coupled τ T init init := by
     refine ⟨?_, ?_, ?_, fun _ => ?_, fun _ => ?_⟩ <;> simp [init] <;> linarith
   exact coupled_speaks hτ hT (coupled_run hτ hT ys _ _ start) x speaks
+
+/-- Below a doubling (`τ < T < 2 * τ`), `T3` fails at every threshold pair:
+    on `[T, τ, -τ]` followed by `-τ`, the coarse counter emits `-1` while the fine stays `+1`. -/
+theorem t3_below_double {τ T : ℚ} (hτ : 0 < τ) (h1 : τ < T) (h2 : T < 2 * τ) :
+    let ys : List ℚ := [T, τ, -τ]
+    let x : ℚ := -τ
+    (T < |x| ∨ T < |(run T init ys).acc + x|) ∧
+      (step τ (run τ init ys) x).lastSign ≠ (step T (run T init ys) x).lastSign := by
+  have hT : 0 < T := by linarith
+  have pos : ∀ q : ℚ, 0 < q → sgnZ q = 1 := fun q h => by simp [sgnZ, h, h.ne']
+  have neg : ∀ q : ℚ, q < 0 → sgnZ q = -1 := fun q h => by simp [sgnZ, h.ne, not_lt_of_gt h]
+  have aτ : |τ| = τ := abs_of_pos hτ
+  have aT : |T| = T := abs_of_pos hT
+  have amτ : |-τ| = τ := by rw [abs_neg, aτ]
+  have f1 : step τ init T = ⟨0, 1, 0⟩ := by
+    have hlt : τ < |T| := by rw [aT]; exact h1
+    unfold step
+    rw [ite_eq_left hlt]
+    simp [emit, init, pos T hT]
+  have f2 : step τ ⟨0, 1, 0⟩ τ = ⟨τ, 1, 0⟩ := by
+    have h1' : ¬ τ < |τ| := by rw [aτ]; exact lt_irrefl τ
+    have h2' : ¬ τ < |(0 : ℚ) + τ| := by rw [zero_add, aτ]; exact lt_irrefl τ
+    unfold step
+    rw [ite_eq_right h1', ite_eq_right h2', zero_add]
+  have f3 : step τ ⟨τ, 1, 0⟩ (-τ) = ⟨0, 1, 0⟩ := by
+    have h1' : ¬ τ < |-τ| := by rw [amτ]; exact lt_irrefl τ
+    have h2' : ¬ τ < |τ + -τ| := by
+      rw [add_neg_cancel, abs_zero]
+      exact not_lt_of_gt hτ
+    unfold step
+    rw [ite_eq_right h1', ite_eq_right h2', add_neg_cancel]
+  have f4 : step τ ⟨0, 1, 0⟩ (-τ) = ⟨-τ, 1, 0⟩ := by
+    have h1' : ¬ τ < |-τ| := by rw [amτ]; exact lt_irrefl τ
+    have h2' : ¬ τ < |(0 : ℚ) + -τ| := by rw [zero_add, amτ]; exact lt_irrefl τ
+    unfold step
+    rw [ite_eq_right h1', ite_eq_right h2', zero_add]
+  have c1 : step T init T = ⟨T, 0, 0⟩ := by
+    have h1' : ¬ T < |T| := by rw [aT]; exact lt_irrefl T
+    have h2' : ¬ T < |(init : State).acc + T| := by
+      rw [show (init : State).acc = (0 : ℚ) from rfl, zero_add, aT]
+      exact lt_irrefl T
+    unfold step
+    rw [ite_eq_right h1', ite_eq_right h2']
+    simp [init]
+  have c2 : step T ⟨T, 0, 0⟩ τ = ⟨0, 1, 0⟩ := by
+    have h1' : ¬ T < |τ| := by rw [aτ]; exact not_lt_of_gt h1
+    have h2' : T < |T + τ| := by rw [abs_of_pos (by linarith)]; linarith
+    unfold step
+    rw [ite_eq_right h1', ite_eq_left h2']
+    simp [emit, pos (T + τ) (by linarith)]
+  have c3 : step T ⟨0, 1, 0⟩ (-τ) = ⟨-τ, 1, 0⟩ := by
+    have h1' : ¬ T < |-τ| := by rw [amτ]; exact not_lt_of_gt h1
+    have h2' : ¬ T < |(0 : ℚ) + -τ| := by rw [zero_add, amτ]; exact not_lt_of_gt h1
+    unfold step
+    rw [ite_eq_right h1', ite_eq_right h2', zero_add]
+  have hsum : |-τ + -τ| = 2 * τ := by
+    rw [abs_of_neg (by linarith : -τ + -τ < 0)]
+    ring
+  have hspeaks : T < |-τ + -τ| := by rw [hsum]; exact h2
+  have c4 : step T ⟨-τ, 1, 0⟩ (-τ) = ⟨0, -1, 1⟩ := by
+    have h1' : ¬ T < |-τ| := by rw [amτ]; exact not_lt_of_gt h1
+    unfold step
+    rw [ite_eq_right h1', ite_eq_left hspeaks]
+    simp [emit, neg (-τ + -τ) (by linarith)]
+  have rf : run τ init [T, τ, -τ] = ⟨0, 1, 0⟩ := by simp [run, f1, f2, f3]
+  have rc : run T init [T, τ, -τ] = ⟨-τ, 1, 0⟩ := by simp [run, c1, c2, c3]
+  refine ⟨Or.inr ?_, ?_⟩
+  · rw [rc]
+    exact hspeaks
+  · rw [rf, rc, f4, c4]
+    norm_num
+
+/-- For `0 < τ < T`, `T3` holds across all histories and emitting steps iff `2 * τ ≤ T`. -/
+theorem t3_iff_double {τ T : ℚ} (hτ : 0 < τ) (hτT : τ < T) :
+    (∀ (ys : List ℚ) (x : ℚ), (T < |x| ∨ T < |(run T init ys).acc + x|) →
+      (step τ (run τ init ys) x).lastSign = (step T (run T init ys) x).lastSign) ↔
+      2 * τ ≤ T := by
+  constructor
+  · intro h
+    by_contra hlt
+    have h2 : T < 2 * τ := lt_of_not_ge hlt
+    obtain ⟨hspeaks, hne⟩ := t3_below_double hτ hτT h2
+    exact hne (h [T, τ, -τ] (-τ) hspeaks)
+  · intro hT ys x hspeaks
+    exact t3 (le_of_lt hτ) hT ys x hspeaks
 
 end SignFlip
