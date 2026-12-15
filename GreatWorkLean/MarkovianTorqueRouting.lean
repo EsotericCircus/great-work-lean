@@ -36,7 +36,7 @@ public def IsColumnStochastic {n : ℕ} (T : Fin n → Fin n → ℝ) : Prop :=
   (∀ i j, 0 ≤ T i j) ∧ (∀ j, ∑ i : Fin n, T i j = 1)
 
 /-- Matrix-vector application `(T v) i = ∑ j, T i j * v j`. -/
-public def applyMat {n : ℕ} (T : Fin n → Fin n → ℝ) (v : Fin n → ℝ) (i : Fin n) : ℝ :=
+@[expose] public def applyMat {n : ℕ} (T : Fin n → Fin n → ℝ) (v : Fin n → ℝ) (i : Fin n) : ℝ :=
   ∑ j : Fin n, T i j * v j
 
 /-- Matrix multiplication `(A * B) i k = ∑ j, A i j * B j k`. -/
@@ -127,7 +127,7 @@ public theorem singular_of_col_in_other_span {n : ℕ} (T : Fin n → Fin n → 
 
 /-- Explicit 7-channel freeze-routing operator (`R_θ^(3 → 2, 4)` in 0-based `Fin 7` indexing)
 routing `3/5` of frozen channel `3` into channel `2` and `2/5` into channel `4`. -/
-public noncomputable def freezeRouting7 (i j : Fin 7) : ℝ :=
+@[expose] public noncomputable def freezeRouting7 (i j : Fin 7) : ℝ :=
   if j = 3 then
     if i = 2 then 3 / 5 else if i = 4 then 2 / 5 else 0
   else

@@ -381,3 +381,42 @@ import GreatWorkLean
 #print axioms SimplexMarkov3.lazyMix3_contracts_variance
 #print axioms SimplexMarkov3.giniSimplex3_nonneg_and_vertices
 #print axioms SimplexMarkov3.giniSimplex3_max_iff
+
+-- SimplexRouting7: exact image, 1D kernel iff, explicit recovery & zero-scalar impossibility
+#print axioms SimplexRouting7.freeze7_explicit
+#print axioms SimplexRouting7.freeze7_unchanged_coords
+#print axioms SimplexRouting7.freeze7_three_not_preserved
+#print axioms SimplexRouting7.kVec_ne_zero
+#print axioms SimplexRouting7.freeze7_ker_iff
+#print axioms SimplexRouting7.freeze7_eq_iff
+#print axioms SimplexRouting7.freeze7_recover_left_inv
+#print axioms SimplexRouting7.freeze7_recover_right_inv
+#print axioms SimplexRouting7.freeze7_no_zero_dec
+
+-- CostBridge: parameterized volumetric cost morphisms, dimensional wall & customs-gate lift
+#print axioms CostBridge.costModel_pullback_eq
+#print axioms CostBridge.iso_bridge_eq
+#print axioms CostBridge.cubic_scaling_profile
+#print axioms CostBridge.quadratic_scaling_profile
+#print axioms CostBridge.volumetricCost_step
+#print axioms CostBridge.volumetricCost_nonneg
+#print axioms CostBridge.bridge_comp_cost
+#print axioms CostBridge.bridge_symm_cost
+#print axioms CostBridge.cubic_quad_dim_distinct
+#print axioms CostBridge.cubic_quad_unit_iff
+#print axioms CostBridge.cubic_quad_scale_unique
+#print axioms CostBridge.scalingBridge_formal_cond
+#print axioms CostBridge.bridge_hypothesis_lift
+
+-- BayesSurprise: Bayesian belief updating, Shannon surprise shifts & sequential commutativity
+#print axioms BayesSurprise.surprise_nonneg_of_unit
+#print axioms BayesSurprise.surprise_anti
+#print axioms BayesSurprise.surprise_strictAnti
+#print axioms BayesSurprise.bayesUpdate_nonneg
+#print axioms BayesSurprise.bayesUpdate_sum_one
+#print axioms BayesSurprise.bayesUpdate_gt_iff
+#print axioms BayesSurprise.surprise_shift_eq
+#print axioms BayesSurprise.surprise_drop_iff
+#print axioms BayesSurprise.bayesUpdate_tradeoff
+#print axioms BayesSurprise.bayesUpdate_flat_fixed
+#print axioms BayesSurprise.bayesUpdate_seq_comm
