@@ -20,6 +20,7 @@ import GreatWorkLean.CircuitBreakerTelemetry
 import GreatWorkLean.DissipativeSurplusRentBounds
 import GreatWorkLean.ViabilityBarrierBoundary
 import GreatWorkLean.GarnerBellcoreFault
+import GreatWorkLean.FieldResilience
 import GreatWorkLean.SignFlip.Basic
 import GreatWorkLean.SignFlip.ZeroGap
 import GreatWorkLean.SignFlip.Residue
