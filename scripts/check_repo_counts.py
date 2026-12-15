@@ -36,7 +36,7 @@ def main() -> int:
             f"GreatWorkLean/ module count ({n_modules}) != GreatWorkLean.lean imports ({n_imports})"
         )
 
-    expected_snippet = f"{n_axioms} theorems across the {n_modules} content modules"
+    expected_snippet = f"{n_axioms} user theorems across the {n_modules} content modules"
     if expected_snippet not in readme:
         errors.append(f"README.md missing headline snippet: {expected_snippet!r}")
 

@@ -14,8 +14,8 @@ import Mathlib.Tactic.Ring
 # Field Resilience, Aggressor Share Transitions, and Diversity vs. Monoculture
 
 Formalizes finite-state and rational models of conflict vs. cooperative coupling:
-1. Aggregate coupled-field attrition and irreversible threshold crossing
-   (`conflictValue < capacity`).
+1. Aggregate coupled-field attrition and below-capacity loss when attrition plus damage exceeds
+   cooperative coupling (`conflictValue < capacity`).
 2. Individual node share transitions (`s → s'`) under burnt substrate fraction `b`:
    an aggressor strictly loses on the substrate pie iff `b > 1 - s / s'` (`0 < C`, `0 < s'`).
    Includes explicit boundary witnesses showing a small aggressor (`1/8 → 1/2`) profits at
@@ -26,11 +26,17 @@ Formalizes finite-state and rational models of conflict vs. cooperative coupling
 4. Comparative diversity vs. monoculture theorem under any single-vulnerability shock:
    a monoculture with uniform vulnerability loses all modes, whereas a system with at least
    two distinct vulnerability profiles always retains a surviving mode.
+
+## Provenance
+
+Module formalized by Gemini; share-transition (`s → s'`), burn-threshold (`b > 1 - s/s'`),
+and comparative monoculture-vs-diversity framing from Claude's review (2026-12-15).
 -/
 
 namespace FieldResilience
 
-/-- Aggregate coupled-field budget with cooperative coupling dividend and conflict attrition. -/
+/-- Aggregate coupled-field budget with positive baseline coupling gain (`0 < couplingGain`)
+    and non-negative conflict attrition. -/
 public structure CoupledField where
   capacity : ℤ
   couplingGain : ℤ
@@ -55,7 +61,7 @@ public theorem attrition_erodes_field_value (F : CoupledField) (damage : ℤ)
 
 /-- If attrition plus damage exceeds the cooperative coupling dividend, the field drops strictly
     below its baseline capacity. -/
-public theorem irreversible_basin_loss (F : CoupledField) (damage : ℤ)
+public theorem below_capacity_when_loss_exceeds_gain (F : CoupledField) (damage : ℤ)
     (h_over : F.couplingGain < F.attritionCost + damage) :
     conflictValue F damage < F.capacity := by
   unfold conflictValue
@@ -144,9 +150,9 @@ public theorem multi_node_aggressor_net_loss (C s s' b E β κ : ℚ)
   rw [multi_node_tipping_iff]
   linarith
 
-/-- Even when substrate capture alone is profitable (`b ≤ 1 - s / s'`), coupling severance plus
-    self-attrition forces an aggressor net loss whenever
-    `2 * β * E + κ > (s' * (1 - b) - s) * C`. -/
+/-- Direct restatement of `multi_node_tipping_iff.mpr`: whenever coupling severance plus
+    self-attrition exceeds any substrate capture delta (`(s' * (1 - b) - s) * C < 2 * β * E + κ`),
+    the aggressor suffers a strict net loss. -/
 public theorem coupled_multi_node_tipping_net_loss (C s s' b E β κ : ℚ)
     (h_tip : (s' * (1 - b) - s) * C < 2 * β * E + κ) :
     s' * (1 - b) * C + (1 - β) * (2 * E) - κ < s * C + 2 * E :=

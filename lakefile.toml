@@ -1,5 +1,5 @@
 name = "great-work-lean"
-version = "0.5.2"
+version = "0.5.3"
 keywords = ["math"]
 defaultTargets = ["GreatWorkLean"]
 

@@ -310,10 +310,12 @@ import GreatWorkLean
 #print axioms SignFlip.coupled_speaks
 #print axioms SignFlip.coupled_run
 #print axioms SignFlip.t3
+#print axioms SignFlip.t3_below_double
+#print axioms SignFlip.t3_iff_double
 
 -- FieldResilience: share transitions, coupled tipping, diversity vs. monoculture
 #print axioms FieldResilience.attrition_erodes_field_value
-#print axioms FieldResilience.irreversible_basin_loss
+#print axioms FieldResilience.below_capacity_when_loss_exceeds_gain
 #print axioms FieldResilience.aggressor_share_net_loss_iff
 #print axioms FieldResilience.aggressor_share_gain_iff
 #print axioms FieldResilience.small_aggressor_profit_witness
