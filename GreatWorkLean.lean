@@ -41,6 +41,9 @@ import GreatWorkLean.DiscretePinskerAndDPI
 import GreatWorkLean.KraftBitCost
 import GreatWorkLean.ChebyshevSamplingMargin
 import GreatWorkLean.MomentumDelayMonotonicity
+import GreatWorkLean.TailRatioAndSeamGuard
+import GreatWorkLean.ProvenanceGateAndBellBounds
+import GreatWorkLean.MatchedPairLiftControl
 import GreatWorkLean.BoolAgencyCensus
 import GreatWorkLean.SourceCodingLowerBound
 import GreatWorkLean.LogSumExpCalibration

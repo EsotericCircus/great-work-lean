@@ -613,3 +613,54 @@ import GreatWorkLean
 #print axioms MomDelayMono.momDelayEdge_lt_one_sub_m
 #print axioms MomDelayMono.momDelayEdge_upper_bound
 #print axioms MomDelayMono.momDelayEdge_char_poly_zero
+
+-- TailSeamGuard: pointwise tail-ratio gate, clamped seam-flux singularity & epoch quenching
+#print axioms TailSeamGuard.tailRatioGate_iff_mul
+#print axioms TailSeamGuard.tailRatio_rejects_cosine
+#print axioms TailSeamGuard.tailRatio_lower_bound_one
+#print axioms TailSeamGuard.tailRatioGate_excess_bound
+#print axioms TailSeamGuard.rawClampedFlux_nonpos
+#print axioms TailSeamGuard.rawClampedFlux_unbounded
+#print axioms TailSeamGuard.guardedFlux_zero_of_nonpos
+#print axioms TailSeamGuard.guardedFlux_le_of_mul_le
+#print axioms TailSeamGuard.guardedFlux_monotone_num
+#print axioms TailSeamGuard.disjoint_nonempty_card_le
+#print axioms TailSeamGuard.tailRatio_rejection_formal
+#print axioms TailSeamGuard.guardedFlux_ceiling_hyp
+
+-- ProvBell: typed provenance gate, zero-silent-failure verdicts & Bell(9) partition-null bounds
+#print axioms ProvBell.no_metaphor_to_obs_no_emp
+#print axioms ProvBell.no_unknown_to_obs_no_emp
+#print axioms ProvBell.no_metaphor_to_form_no_pf
+#print axioms ProvBell.no_unknown_to_form_no_pf
+#print axioms ProvBell.promo_obs_implies_emp
+#print axioms ProvBell.promotion_to_formal_implies_proof
+#print axioms ProvBell.fail_requires_reason
+#print axioms ProvBell.tombstoned_requires_reason
+#print axioms ProvBell.empty_reason_forces_pass
+#print axioms ProvBell.synthetic_mode_locks_weight_zero
+#print axioms ProvBell.stirling2_of_lt
+#print axioms ProvBell.stirling2_self
+#print axioms ProvBell.stirling2_one
+#print axioms ProvBell.bellNumber_nine
+#print axioms ProvBell.bonferroni_bell_nine_exact
+#print axioms ProvBell.bonferroni_bell9_bound
+#print axioms ProvBell.bell_nine_formal
+#print axioms ProvBell.partition_null_bound_hypothesis
+
+-- PredLift: matched-pair predictive lift algebra, clone rejection & permutation invariance
+#print axioms PredLift.totalLift_self_zero
+#print axioms PredLift.meanLift_self_zero
+#print axioms PredLift.totalLift_antisymm
+#print axioms PredLift.totalLift_trans
+#print axioms PredLift.paired_sign_flip_cancels
+#print axioms PredLift.totalLift_nonneg_of_pointwise
+#print axioms PredLift.meanLift_pos_of_strict_dominance
+#print axioms PredLift.totalLift_shift_invariant
+#print axioms PredLift.meanLift_shift_invariant
+#print axioms PredLift.totalLift_perm_invariant
+#print axioms PredLift.clone_fails_positive_gate
+#print axioms PredLift.gate_monotone_threshold
+#print axioms PredLift.meanLift_le_max_margin
+#print axioms PredLift.clone_rejection_formal
+#print axioms PredLift.empirical_lift_ceiling_hypothesis
