@@ -14,7 +14,7 @@ A grab-bag of clean, well-scoped Lean 4 (`v4.36.0`) formalization targets and ve
 
 3. **Discrete Pinsker Inequality ($L_1$ vs. KL Divergence)** *(extends [`CrossEntropyCalibration.lean`](GreatWorkLean/CrossEntropyCalibration.lean))*
    - `CrossEntropyCalibration` certifies `crossEntropy p q - shannonEntropy p = klDiv p q` and strict baseline uniqueness (`p = q`).
-   - **Open Lean 4 targets:** Formalize elementary 2-state Pinsker (`2 * (p - q)^2 ≤ kl(p, q) + kl(1-p, 1-q)`) and finite-alphabet Pinsker (`(∑ |p a - q a|)^2 ≤ 2 * klDiv p q`) without measure-theory bloat, linking `MarkovianTorqueRouting`'s `L1` contraction directly to `BayesSurprise`.
+   - **Open Lean 4 targets:** Formalize elementary 2-state Pinsker (`2 * (p - q)^2 ≤ kl(p, q) + kl(1-p, 1-q)`) and **normalized** finite-alphabet Pinsker (`(∑ |p a - q a|)^2 ≤ 2 * klDiv p q`, assuming `∑ p = 1` and `∑ q = 1` — `klDiv` alone without normalization admits positive counterexamples such as `p = (2,2), q = (1,1)`), linking `MarkovianTorqueRouting`'s `L1` contraction directly to `BayesSurprise`.
 
 4. **Multi-Step Erasure Ledger Composition** *(extends [`IsometricCostBridge.lean`](GreatWorkLean/IsometricCostBridge.lean) & [`MassSpeedPowerLadder.lean`](GreatWorkLean/MassSpeedPowerLadder.lean))*
    - **Open Lean 4 targets:** Instantiate `CostBridge.CostModel` over trace lists (`List (StateTransition V)`), prove additive sequential bit-cost composition along transition paths, and certify unit-consistency under `BridgeMorph` composition.

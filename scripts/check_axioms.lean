@@ -453,3 +453,15 @@ import GreatWorkLean
 #print axioms CrossEnt.crossEntropy_eq_entropy_iff
 #print axioms CrossEnt.jeffreysDiv_nonneg
 #print axioms CrossEnt.jeffreysDiv_eq_zero_iff
+
+-- CoupledNode: two-node coupled dynamics, independence factorization & non-collapse agency
+#print axioms CoupledNode.indep_not_interdep
+#print axioms CoupledNode.interdep_not_indep
+#print axioms CoupledNode.auto_not_memoryless
+#print axioms CoupledNode.agency_not_indep
+#print axioms CoupledNode.agency_not_memoryless
+#print axioms CoupledNode.indep_iff_factors
+#print axioms CoupledNode.evolveCoupled_append
+#print axioms CoupledNode.isolated_witness
+#print axioms CoupledNode.collapsed_witness
+#print axioms CoupledNode.xor_coupled_agency
