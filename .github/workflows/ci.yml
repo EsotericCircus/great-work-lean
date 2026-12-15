@@ -32,3 +32,13 @@ jobs:
             exit 1
           fi
           tr -d '\r' < AXIOMS.txt | diff -u - AXIOMS.ci.txt
+
+      - name: Full-environment & SignFlip axiom walks
+        run: |
+          lake env lean scripts/check_signflip.lean | tee SIGNFLIP.ci.txt
+          grep -q "BAD 0" SIGNFLIP.ci.txt
+          lake env lean scripts/check_all_env_axioms.lean | tee ALL_ENV_AXIOMS.ci.txt
+          grep -q "BAD 0" ALL_ENV_AXIOMS.ci.txt
+
+      - name: Check README, module tree, and AXIOMS.txt counts
+        run: python3 scripts/check_repo_counts.py
