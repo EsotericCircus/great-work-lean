@@ -43,6 +43,8 @@ import GreatWorkLean.ChebyshevSamplingMargin
 import GreatWorkLean.BoolAgencyCensus
 import GreatWorkLean.SourceCodingLowerBound
 import GreatWorkLean.LogSumExpCalibration
+import GreatWorkLean.CostTraceComposition
+import GreatWorkLean.ValuationProjectionBounds
 import GreatWorkLean.SignFlip.Basic
 import GreatWorkLean.SignFlip.ZeroGap
 import GreatWorkLean.SignFlip.Residue

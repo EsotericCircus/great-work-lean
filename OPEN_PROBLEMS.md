@@ -22,6 +22,8 @@ A grab-bag of clean, well-scoped Lean 4 (`v4.36.0`) formalization targets and ve
 5. **Non-Vacuous Parity & Regression Fixtures Across Lean vs. Python Reference Code**
    - **Open verification targets:** Audit scalar trajectory accumulators, step counters (`SignFlip`), and routing operators against Lean theorems with adversarial boundary fixtures (`x = τ`, non-monotone peaks, zero-denominator inputs).
 
+*(Completed in `v0.5.6`: `CostTraceComposition` fulfills the multi-step `CostModel` trace erasure-ledger target above.)*
+
 ## Contributor PR Checklist
 
 Before opening a PR against `main`:
