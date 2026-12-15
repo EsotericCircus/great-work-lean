@@ -360,3 +360,24 @@ import GreatWorkLean
 #print axioms ScaleLiftAndFixedPointEscape.explicitEuler_energy_identity
 #print axioms ScaleLiftAndFixedPointEscape.explicitEuler_strict_growth
 #print axioms ScaleLiftAndFixedPointEscape.so2_rotation_conserves_norm
+
+-- GeneralMidy: general Midy's theorem, cyclic block rotation, mod-9 doubling orbits
+#print axioms GeneralMidy.midy_general
+#print axioms GeneralMidy.cyclic_shift_multiple
+#print axioms GeneralMidy.lantern_seven_witness
+#print axioms GeneralMidy.mod9_vortex_orbits_closed
+
+-- WaveNodes: counter-propagating wave decomposition & standing-node exactness
+#print axioms WaveNodes.counterWave_decomp
+#print axioms WaveNodes.traveling_plus_standing
+#print axioms WaveNodes.standing_wave_equal_amp
+#print axioms WaveNodes.counterWave_half_pi
+#print axioms WaveNodes.standing_node_iff_equal_amp
+
+-- SimplexMarkov3: 3-state doubly-stochastic Markov & 2-simplex quadratic Gini impurity
+#print axioms SimplexMarkov3.rowStochastic3_preserves_uniform
+#print axioms SimplexMarkov3.cycle3_period_three_witness
+#print axioms SimplexMarkov3.centered_l2_sq_identity
+#print axioms SimplexMarkov3.lazyMix3_contracts_variance
+#print axioms SimplexMarkov3.giniSimplex3_nonneg_and_vertices
+#print axioms SimplexMarkov3.giniSimplex3_max_iff
