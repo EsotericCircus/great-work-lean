@@ -577,3 +577,22 @@ import GreatWorkLean
 #print axioms LogSumExp.lse_lipschitz_sup
 #print axioms LogSumExp.kl_sum_eq_iff
 #print axioms LogSumExp.softmax_crossEntropy_eq
+
+-- CostTrace: additive volumetric trace cost, homomorphic bridge scaling & Landauer trace sum
+#print axioms CostTrace.traceCost_nil
+#print axioms CostTrace.traceCost_cons
+#print axioms CostTrace.traceCost_append
+#print axioms CostTrace.traceCost_nonneg
+#print axioms CostTrace.traceCost_bridge_scale
+#print axioms CostTrace.traceCost_bridge_unit
+#print axioms CostTrace.traceLandauer_eq_div
+#print axioms CostTrace.traceLandauer_append
+
+-- ValProj: Cauchy-Schwarz projection envelope, orthogonal blind spot & weighted flux
+#print axioms ValProj.projVal_zero_disp
+#print axioms ValProj.projVal_cauchy_schwarz
+#print axioms ValProj.projVal_orthogonal_blind
+#print axioms ValProj.fluxCost_nonneg
+#print axioms ValProj.fluxCost_zero_prediction
+#print axioms ValProj.fluxCost_monotone
+#print axioms ValProj.fluxCost_scale_distinct
