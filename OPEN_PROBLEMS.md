@@ -4,13 +4,13 @@ A grab-bag of clean, well-scoped Lean 4 (`v4.36.0`) formalization targets and ve
 
 ## Ready to Formalize (`[FORMAL]` Targets)
 
-1. **Prefix-Free Kraft Inequality (remaining part of Issue #14)** *(extends [`SimplexRoutingRecovery.lean`](GreatWorkLean/SimplexRoutingRecovery.lean) & [`SimplexRoutingQuantization.lean`](GreatWorkLean/SimplexRoutingQuantization.lean))*
-   - `SimplexRoutingQuantization` now proves exact dyadic quantization error bounds (`L∞ ≤ 2^{-(b+1)}`, `L₁ ≤ 2^{-b}`, midpoint sharpness) plus `2^b < card α` injective bitcode impossibility (`finite_bitcode_lower_bound`).
-   - **Remaining Lean 4 target:** Formalize Kraft's inequality (`∑ 2^(-ℓ_i) ≤ 1`) for variable-length prefix-free binary codes.
+1. **Equivalence-Class Compression & Rate-Distortion Extensions** *(extends [`SimplexRoutingQuantization.lean`](GreatWorkLean/SimplexRoutingQuantization.lean) & [`KraftBitCost.lean`](GreatWorkLean/KraftBitCost.lean))*
+   - `SimplexRoutingQuantization` proves dyadic quantization error bounds & `finite_bitcode_lower_bound`; `KraftBitCost` now proves the finite prefix-free Kraft inequality (`kraft_sum_le_one`) and uniform `2^b` ceiling (`uniform_prefixFree_card_le`), completing **Issue #14**.
+   - **Open Lean 4 target:** Huffman / expected-length entropy lower bound (`shannonEntropy p / log 2 ≤ ∑ p w * w.length` for dyadic prefix-free lengths).
 
-2. **General $d$-Step Momentum-Delay Monotonicity (remaining part of Issue #16)** *(extends [`DelayControlBoundary.lean`](GreatWorkLean/DelayControlBoundary.lean) & [`MomentumDelayEnvelope.lean`](GreatWorkLean/MomentumDelayEnvelope.lean))*
-   - `MomentumDelayEnvelope` now proves `d = 1` multiplicative `momForm`, `m > -1` counterexample, `d = 2` radical Jury boundary + factorization + golden period-10 cycle, and the `d = 3, m = 0, g = 1` divergence witness (`-22` at step 16).
-   - **Remaining Lean 4 target:** General `$d$`-step stability cutoff (`2 sin(π / (2(2d + 1)))` for `m = 0`) and proving monotonic decay `g*_d(m)` in `$d$` for all `m ∈ [0, 1)`.
+2. **General $d$-Step Momentum-Delay Monotonicity (remaining part of Issue #16)** *(extends [`MomentumDelayEnvelope.lean`](GreatWorkLean/MomentumDelayEnvelope.lean) & [`ChebyshevSamplingMargin.lean`](GreatWorkLean/ChebyshevSamplingMargin.lean))*
+   - `ChebyshevSamplingMargin` now proves strict monotonicity of `delayEdge d = 2 sin(π / (2(2d + 1)))` (`delayEdge_strictAnti`), universal `r = 2, 3` separation (`r2_universal_inj`, `r3_universal_inj`), and `r = 4, 5, 6` folding obstructions.
+   - **Remaining Lean 4 target:** Proving the general `$d$`-step `g*_d(m)` monotonicity conjecture for all nonzero `m ∈ (0, 1)` (outside `m = 0`), plus Niven's theorem for rational `cos(jπ/N)` inside Lean.
 
 3. **Softmax / Log-Sum-Exp Calibration Extensions** *(extends [`DiscretePinskerAndDPI.lean`](GreatWorkLean/DiscretePinskerAndDPI.lean))*
    - `DiscretePinskerAndDPI` now formalizes 2-state Pinsker, discrete Log-Sum inequality, normalized finite-alphabet Pinsker (`pinsker_finite`), the unnormalized `(2,2)` vs `(1,1)` counterexample (`pinsker_unnorm_counterex`), KL data-processing contraction, and the Markov Pinsker radius bridge.

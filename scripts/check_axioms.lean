@@ -518,3 +518,40 @@ import GreatWorkLean
 #print axioms PinskerDPI.klDiv_markov_contract
 #print axioms PinskerDPI.markov_pinsker_radius
 #print axioms PinskerDPI.pinsker_sharp_two_point
+
+-- KraftCode: prefix-free binary Kraft inequality & fixed-length codebook cardinality bound
+#print axioms KraftCode.kraft_empty
+#print axioms KraftCode.kraft_singleton_nil
+#print axioms KraftCode.kraft_sum_le_one
+#print axioms KraftCode.no_prefixFree_of_sum_gt_one
+#print axioms KraftCode.uniform_prefixFree_card_le
+
+-- ChebSample: Chebyshev sampling universality (r=2,3), folding (r=1,4,5,6) & delayEdge monotonicity
+#print axioms ChebSample.chebU_zero
+#print axioms ChebSample.chebU_one
+#print axioms ChebSample.chebU_two
+#print axioms ChebSample.chebU_three
+#print axioms ChebSample.chebU_four
+#print axioms ChebSample.chebU_five
+#print axioms ChebSample.chebU_cos_mul_sin
+#print axioms ChebSample.r1_constant_one
+#print axioms ChebSample.r2_universal_inj
+#print axioms ChebSample.r3_universal_inj
+#print axioms ChebSample.r4_folding_witness
+#print axioms ChebSample.r5_folding_witness
+#print axioms ChebSample.r6_folding_witness
+#print axioms ChebSample.cheb_r2_gap_trig
+#print axioms ChebSample.delayEdge_strictAnti
+#print axioms ChebSample.zero_crossing_recovers_c
+
+-- BoolCensus: 10/16 Boolean coupled-agency census, xor 2-step collapse & boundary fibers
+#print axioms BoolCensus.census_indep_count
+#print axioms BoolCensus.census_interdep_count
+#print axioms BoolCensus.census_memoryless_count
+#print axioms BoolCensus.census_autonomous_count
+#print axioms BoolCensus.census_agency_count
+#print axioms BoolCensus.boolDyn_indep_iff
+#print axioms BoolCensus.boolDyn_agency_iff
+#print axioms BoolCensus.xor_two_step_collapse
+#print axioms BoolCensus.fiber_card_sum_eq
+#print axioms BoolCensus.inj_iff_fiber_le_one
