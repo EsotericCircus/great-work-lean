@@ -327,3 +327,36 @@ import GreatWorkLean
 #print axioms FieldResilience.monoculture_collapses_on_matched_shock
 #print axioms FieldResilience.diverse_survives_any_single_shock
 #print axioms FieldResilience.diverse_vs_monoculture_shock
+
+-- ConsensusAperiodicity: two-cycle counterexample, lazy symmetric averaging, Dobrushin contraction
+#print axioms ConsensusAperiodicity.swapStep_iterate_parity
+#print axioms ConsensusAperiodicity.two_cycle_never_reaches_consensus
+#print axioms ConsensusAperiodicity.lazyAvg_sum_invariant
+#print axioms ConsensusAperiodicity.lazyAvg_gap_scale
+#print axioms ConsensusAperiodicity.lazyAvg_iterate_gap
+#print axioms ConsensusAperiodicity.abs_one_sub_two_mul_lt_one
+#print axioms ConsensusAperiodicity.lazyAvg_strict_gap_contraction
+#print axioms ConsensusAperiodicity.dobrushin_span_contraction
+
+-- ConstraintConeAndNormBounds: capacity cones, Cauchy-Schwarz/norm blind spots, hinge non-idempotence, zero-denom traps
+#print axioms ConstraintConeAndNormBounds.inCapacityCone_scale
+#print axioms ConstraintConeAndNormBounds.inCapacityCone_convex
+#print axioms ConstraintConeAndNormBounds.coord_sq_le_sum_sq
+#print axioms ConstraintConeAndNormBounds.sum_sq_le_card_mul_sum_sq
+#print axioms ConstraintConeAndNormBounds.l2_norm_blind_spot_witness
+#print axioms ConstraintConeAndNormBounds.thresholdGate_monotone
+#print axioms ConstraintConeAndNormBounds.thresholdGate_one_lipschitz
+#print axioms ConstraintConeAndNormBounds.thresholdGate_zero_idempotent
+#print axioms ConstraintConeAndNormBounds.thresholdGate_not_idempotent
+#print axioms ConstraintConeAndNormBounds.division_zero_collapse_trap
+#print axioms ConstraintConeAndNormBounds.harmonic_sum_ne_sum_inv
+
+-- ScaleLiftAndFixedPointEscape: finite-codebook error, fixed-point trap, diagonalization/ULift, Euler vs SO(2)
+#print axioms ScaleLiftAndFixedPointEscape.finite_codebook_nonzero_error
+#print axioms ScaleLiftAndFixedPointEscape.deterministic_fixed_point_trapped
+#print axioms ScaleLiftAndFixedPointEscape.exogenous_shift_ne
+#print axioms ScaleLiftAndFixedPointEscape.no_self_indexing_bool_surjection
+#print axioms ScaleLiftAndFixedPointEscape.ulift_stratification_injective
+#print axioms ScaleLiftAndFixedPointEscape.explicitEuler_energy_identity
+#print axioms ScaleLiftAndFixedPointEscape.explicitEuler_strict_growth
+#print axioms ScaleLiftAndFixedPointEscape.so2_rotation_conserves_norm
