@@ -38,6 +38,9 @@ import GreatWorkLean.BoundaryObservability
 import GreatWorkLean.SimplexRoutingQuantization
 import GreatWorkLean.MomentumDelayEnvelope
 import GreatWorkLean.DiscretePinskerAndDPI
+import GreatWorkLean.KraftBitCost
+import GreatWorkLean.ChebyshevSamplingMargin
+import GreatWorkLean.BoolAgencyCensus
 import GreatWorkLean.SignFlip.Basic
 import GreatWorkLean.SignFlip.ZeroGap
 import GreatWorkLean.SignFlip.Residue
