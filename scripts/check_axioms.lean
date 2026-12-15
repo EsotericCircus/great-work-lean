@@ -555,3 +555,25 @@ import GreatWorkLean
 #print axioms BoolCensus.xor_two_step_collapse
 #print axioms BoolCensus.fiber_card_sum_eq
 #print axioms BoolCensus.inj_iff_fiber_le_one
+
+-- SourceCode: Shannon noiseless source-coding lower bound & dyadic tightness characterization
+#print axioms SourceCode.kraftWeight_pos
+#print axioms SourceCode.kraftWeight_sum_one
+#print axioms SourceCode.sourceCoding_gap_eq
+#print axioms SourceCode.sourceCoding_lower_bound
+#print axioms SourceCode.sourceCoding_tight_iff
+#print axioms SourceCode.sourceCoding_bits_pos
+#print axioms SourceCode.uniform_entropy_le
+
+-- LogSumExp: softmax normalization, shift-invariance, 1-Lipschitz sup bound & Log-Sum equality iff
+#print axioms LogSumExp.softmax_pos
+#print axioms LogSumExp.softmax_sum_one
+#print axioms LogSumExp.softmax_lt_one
+#print axioms LogSumExp.lse_shift_invariance
+#print axioms LogSumExp.softmax_shift_invariant
+#print axioms LogSumExp.lse_ge_coord
+#print axioms LogSumExp.lse_le_max_add_log_card
+#print axioms LogSumExp.lse_monotone
+#print axioms LogSumExp.lse_lipschitz_sup
+#print axioms LogSumExp.kl_sum_eq_iff
+#print axioms LogSumExp.softmax_crossEntropy_eq

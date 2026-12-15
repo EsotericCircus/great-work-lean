@@ -4,17 +4,17 @@ A grab-bag of clean, well-scoped Lean 4 (`v4.36.0`) formalization targets and ve
 
 ## Ready to Formalize (`[FORMAL]` Targets)
 
-1. **Equivalence-Class Compression & Rate-Distortion Extensions** *(extends [`SimplexRoutingQuantization.lean`](GreatWorkLean/SimplexRoutingQuantization.lean) & [`KraftBitCost.lean`](GreatWorkLean/KraftBitCost.lean))*
-   - `SimplexRoutingQuantization` proves dyadic quantization error bounds & `finite_bitcode_lower_bound`; `KraftBitCost` now proves the finite prefix-free Kraft inequality (`kraft_sum_le_one`) and uniform `2^b` ceiling (`uniform_prefixFree_card_le`), completing **Issue #14**.
-   - **Open Lean 4 target:** Huffman / expected-length entropy lower bound (`shannonEntropy p / log 2 ≤ ∑ p w * w.length` for dyadic prefix-free lengths).
+1. **Equivalence-Class Compression & Huffman Optimality Extensions** *(extends [`KraftBitCost.lean`](GreatWorkLean/KraftBitCost.lean) & [`SourceCodingLowerBound.lean`](GreatWorkLean/SourceCodingLowerBound.lean))*
+   - `KraftBitCost` (`kraft_sum_le_one`) and `SourceCodingLowerBound` (`sourceCoding_lower_bound`, `sourceCoding_tight_iff`) now complete **Issue #14** and Shannon's noiseless coding lower bound with exact dyadic saturation.
+   - **Remaining Lean 4 target:** Constructive Huffman merge optimality (minimum expected length over all prefix-free trees for a given probability multiset).
 
 2. **General $d$-Step Momentum-Delay Monotonicity (remaining part of Issue #16)** *(extends [`MomentumDelayEnvelope.lean`](GreatWorkLean/MomentumDelayEnvelope.lean) & [`ChebyshevSamplingMargin.lean`](GreatWorkLean/ChebyshevSamplingMargin.lean))*
    - `ChebyshevSamplingMargin` now proves strict monotonicity of `delayEdge d = 2 sin(π / (2(2d + 1)))` (`delayEdge_strictAnti`), universal `r = 2, 3` separation (`r2_universal_inj`, `r3_universal_inj`), and `r = 4, 5, 6` folding obstructions.
    - **Remaining Lean 4 target:** Proving the general `$d$`-step `g*_d(m)` monotonicity conjecture for all nonzero `m ∈ (0, 1)` (outside `m = 0`), plus Niven's theorem for rational `cos(jπ/N)` inside Lean.
 
-3. **Softmax / Log-Sum-Exp Calibration Extensions** *(extends [`DiscretePinskerAndDPI.lean`](GreatWorkLean/DiscretePinskerAndDPI.lean))*
-   - `DiscretePinskerAndDPI` now formalizes 2-state Pinsker, discrete Log-Sum inequality, normalized finite-alphabet Pinsker (`pinsker_finite`), the unnormalized `(2,2)` vs `(1,1)` counterexample (`pinsker_unnorm_counterex`), KL data-processing contraction, and the Markov Pinsker radius bridge.
-   - **Remaining Lean 4 target:** Log-Sum-Exp / softmax Lipschitz & convex duality bounds, plus equality characterization in `kl_sum_le` / `klDiv_markov_contract`.
+3. **KL Data-Processing Equality Characterization** *(extends [`DiscretePinskerAndDPI.lean`](GreatWorkLean/DiscretePinskerAndDPI.lean) & [`LogSumExpCalibration.lean`](GreatWorkLean/LogSumExpCalibration.lean))*
+   - `DiscretePinskerAndDPI` and `LogSumExpCalibration` now complete **Issue #15** (`pinsker_two_state`, `pinsker_finite`, `pinsker_unnorm_counterex`, `klDiv_markov_contract`, `markov_pinsker_radius`, `lse_lipschitz_sup`, `softmax_crossEntropy_eq`, and Log-Sum proportionality `kl_sum_eq_iff`).
+   - **Remaining Lean 4 target:** Necessary-and-sufficient equality characterization in `klDiv_markov_contract` for strictly positive column-stochastic matrices.
 
 4. **Multi-Step Erasure Ledger Composition** *(extends [`IsometricCostBridge.lean`](GreatWorkLean/IsometricCostBridge.lean) & [`MassSpeedPowerLadder.lean`](GreatWorkLean/MassSpeedPowerLadder.lean))*
    - **Open Lean 4 targets:** Instantiate `CostBridge.CostModel` over trace lists (`List (StateTransition V)`), prove additive sequential bit-cost composition along transition paths, and certify unit-consistency under `BridgeMorph` composition.
