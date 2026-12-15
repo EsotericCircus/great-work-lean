@@ -465,3 +465,17 @@ import GreatWorkLean
 #print axioms CoupledNode.isolated_witness
 #print axioms CoupledNode.collapsed_witness
 #print axioms CoupledNode.xor_coupled_agency
+
+-- BoundaryObs: observational equivalence, pigeonhole hidden differences, masked coupling & routing lift
+#print axioms BoundaryObs.obsEquiv_refl
+#print axioms BoundaryObs.obsEquiv_symm
+#print axioms BoundaryObs.obsEquiv_trans
+#print axioms BoundaryObs.hiddenDiff_iff_not_inj
+#print axioms BoundaryObs.inj_no_hiddenDiff
+#print axioms BoundaryObs.comp_inj
+#print axioms BoundaryObs.hiddenDiff_comp_left
+#print axioms BoundaryObs.pigeonhole_hiddenDiff
+#print axioms BoundaryObs.masked_interdep_witness
+#print axioms BoundaryObs.routing_has_hiddenDiff
+#print axioms BoundaryObs.augmented_info_preserving
+#print axioms BoundaryObs.augmented_no_hiddenDiff

@@ -407,3 +407,15 @@
 'CoupledNode.isolated_witness' does not depend on any axioms
 'CoupledNode.collapsed_witness' does not depend on any axioms
 'CoupledNode.xor_coupled_agency' does not depend on any axioms
+'BoundaryObs.obsEquiv_refl' does not depend on any axioms
+'BoundaryObs.obsEquiv_symm' does not depend on any axioms
+'BoundaryObs.obsEquiv_trans' does not depend on any axioms
+'BoundaryObs.hiddenDiff_iff_not_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryObs.inj_no_hiddenDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryObs.comp_inj' does not depend on any axioms
+'BoundaryObs.hiddenDiff_comp_left' does not depend on any axioms
+'BoundaryObs.pigeonhole_hiddenDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryObs.masked_interdep_witness' does not depend on any axioms
+'BoundaryObs.routing_has_hiddenDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryObs.augmented_info_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryObs.augmented_no_hiddenDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
