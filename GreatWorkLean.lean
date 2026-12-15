@@ -27,6 +27,9 @@ import GreatWorkLean.ScaleLiftAndFixedPointEscape
 import GreatWorkLean.GeneralMidyAndCyclicReptend
 import GreatWorkLean.WaveInterferenceAndStandingNodes
 import GreatWorkLean.SimplexImpurityAndThreeStateMarkov
+import GreatWorkLean.SimplexRoutingRecovery
+import GreatWorkLean.IsometricCostBridge
+import GreatWorkLean.BayesianSurpriseUpdate
 import GreatWorkLean.SignFlip.Basic
 import GreatWorkLean.SignFlip.ZeroGap
 import GreatWorkLean.SignFlip.Residue
