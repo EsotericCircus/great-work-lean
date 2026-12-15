@@ -40,6 +40,7 @@ import GreatWorkLean.MomentumDelayEnvelope
 import GreatWorkLean.DiscretePinskerAndDPI
 import GreatWorkLean.KraftBitCost
 import GreatWorkLean.ChebyshevSamplingMargin
+import GreatWorkLean.MomentumDelayMonotonicity
 import GreatWorkLean.BoolAgencyCensus
 import GreatWorkLean.SourceCodingLowerBound
 import GreatWorkLean.LogSumExpCalibration

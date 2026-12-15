@@ -596,3 +596,20 @@ import GreatWorkLean
 #print axioms ValProj.fluxCost_zero_prediction
 #print axioms ValProj.fluxCost_monotone
 #print axioms ValProj.fluxCost_scale_distinct
+
+-- MomDelayMono: general d-step momentum-delay monotonicity for all d >= 1 and 0 <= m < 1
+#print axioms MomDelayMono.momDelayPhase_strictAnti
+#print axioms MomDelayMono.momDelayPhase_zero
+#print axioms MomDelayMono.momDelayPhase_unique_root
+#print axioms MomDelayMono.momDelayTheta_spec
+#print axioms MomDelayMono.momDelayTheta_eq_of_root
+#print axioms MomDelayMono.momDelayTheta_lt_bound
+#print axioms MomDelayMono.momDelayTheta_m0
+#print axioms MomDelayMono.momDelayTheta_strictAnti
+#print axioms MomDelayMono.momDelayGain_strictMono
+#print axioms MomDelayMono.momDelayEdge_strictAnti
+#print axioms MomDelayMono.momDelayEdge_m0
+#print axioms MomDelayMono.momDelayEdge_d1
+#print axioms MomDelayMono.momDelayEdge_lt_one_sub_m
+#print axioms MomDelayMono.momDelayEdge_upper_bound
+#print axioms MomDelayMono.momDelayEdge_char_poly_zero

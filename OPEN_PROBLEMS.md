@@ -8,9 +8,9 @@ A grab-bag of clean, well-scoped Lean 4 (`v4.36.0`) formalization targets and ve
    - `KraftBitCost` (`kraft_sum_le_one`) and `SourceCodingLowerBound` (`sourceCoding_lower_bound`, `sourceCoding_tight_iff`) now complete **Issue #14** and Shannon's noiseless coding lower bound with exact dyadic saturation.
    - **Remaining Lean 4 target:** Constructive Huffman merge optimality (minimum expected length over all prefix-free trees for a given probability multiset).
 
-2. **General $d$-Step Momentum-Delay Monotonicity (remaining part of Issue #16)** *(extends [`MomentumDelayEnvelope.lean`](GreatWorkLean/MomentumDelayEnvelope.lean) & [`ChebyshevSamplingMargin.lean`](GreatWorkLean/ChebyshevSamplingMargin.lean))*
-   - `ChebyshevSamplingMargin` now proves strict monotonicity of `delayEdge d = 2 sin(π / (2(2d + 1)))` (`delayEdge_strictAnti`), universal `r = 2, 3` separation (`r2_universal_inj`, `r3_universal_inj`), and `r = 4, 5, 6` folding obstructions.
-   - **Remaining Lean 4 target:** Proving the general `$d$`-step `g*_d(m)` monotonicity conjecture for all nonzero `m ∈ (0, 1)` (outside `m = 0`), plus Niven's theorem for rational `cos(jπ/N)` inside Lean.
+2. **General $d$-Step Momentum-Delay Monotonicity & Niven's Theorem (Issue #16)** *(extends [`MomentumDelayEnvelope.lean`](GreatWorkLean/MomentumDelayEnvelope.lean), [`ChebyshevSamplingMargin.lean`](GreatWorkLean/ChebyshevSamplingMargin.lean), & [`MomentumDelayMonotonicity.lean`](GreatWorkLean/MomentumDelayMonotonicity.lean))*
+   - `ChebyshevSamplingMargin` proves `delayEdge_strictAnti` (`m = 0`), `r = 2, 3` separation, and `r = 4, 5, 6` folding obstructions; `MomentumDelayMonotonicity` now proves the general `$d$`-step `momDelayEdge_strictAnti` theorem for **all** `1 ≤ d₁ < d₂` and **all** `0 ≤ m < 1` (plus `m = 0`, `d = 1`, `< 1 - m` for `d ≥ 2`, `O(1/d)` decay, and complex characteristic root `P_d(e^{i θ}) = 0`).
+   - **Remaining Lean 4 target:** Formalize Niven's theorem for rational `cos(jπ/N)` inside Lean.
 
 3. **KL Data-Processing Equality Characterization** *(extends [`DiscretePinskerAndDPI.lean`](GreatWorkLean/DiscretePinskerAndDPI.lean) & [`LogSumExpCalibration.lean`](GreatWorkLean/LogSumExpCalibration.lean))*
    - `DiscretePinskerAndDPI` and `LogSumExpCalibration` now complete **Issue #15** (`pinsker_two_state`, `pinsker_finite`, `pinsker_unnorm_counterex`, `klDiv_markov_contract`, `markov_pinsker_radius`, `lse_lipschitz_sup`, `softmax_crossEntropy_eq`, and Log-Sum proportionality `kl_sum_eq_iff`).
