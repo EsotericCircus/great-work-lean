@@ -397,3 +397,13 @@
 'CrossEnt.crossEntropy_eq_entropy_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CrossEnt.jeffreysDiv_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CrossEnt.jeffreysDiv_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledNode.indep_not_interdep' does not depend on any axioms
+'CoupledNode.interdep_not_indep' does not depend on any axioms
+'CoupledNode.auto_not_memoryless' does not depend on any axioms
+'CoupledNode.agency_not_indep' does not depend on any axioms
+'CoupledNode.agency_not_memoryless' does not depend on any axioms
+'CoupledNode.indep_iff_factors' does not depend on any axioms
+'CoupledNode.evolveCoupled_append' depends on axioms: [propext, Quot.sound]
+'CoupledNode.isolated_witness' does not depend on any axioms
+'CoupledNode.collapsed_witness' does not depend on any axioms
+'CoupledNode.xor_coupled_agency' does not depend on any axioms
