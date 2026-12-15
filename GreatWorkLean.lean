@@ -30,6 +30,9 @@ import GreatWorkLean.SimplexImpurityAndThreeStateMarkov
 import GreatWorkLean.SimplexRoutingRecovery
 import GreatWorkLean.IsometricCostBridge
 import GreatWorkLean.BayesianSurpriseUpdate
+import GreatWorkLean.AccumulatorResetDrift
+import GreatWorkLean.DelayControlBoundary
+import GreatWorkLean.CrossEntropyCalibration
 import GreatWorkLean.SignFlip.Basic
 import GreatWorkLean.SignFlip.ZeroGap
 import GreatWorkLean.SignFlip.Residue
