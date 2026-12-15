@@ -479,3 +479,42 @@ import GreatWorkLean
 #print axioms BoundaryObs.routing_has_hiddenDiff
 #print axioms BoundaryObs.augmented_info_preserving
 #print axioms BoundaryObs.augmented_no_hiddenDiff
+
+-- QuantRoute: side-scalar quantization error bounds & finite-bit codebook lower bound
+#print axioms QuantRoute.quantErr_eq
+#print axioms QuantRoute.kVec_linf_le_one
+#print axioms QuantRoute.kVec_l1_eq_two
+#print axioms QuantRoute.kVec_l2_sq_eq
+#print axioms QuantRoute.quantErr_linf_le
+#print axioms QuantRoute.quantErr_l1_le
+#print axioms QuantRoute.quantErr_l2_sq_eq
+#print axioms QuantRoute.quantErr_midpoint_sharp
+#print axioms QuantRoute.quantErr_zero_scalar_worst
+#print axioms QuantRoute.bit_budget_l1_bound
+#print axioms QuantRoute.finite_bitcode_lower_bound
+
+-- MomDelay: d = 1, 2, 3 momentum-delay Jury/Lyapunov stability & d = 3 refutation witness
+#print axioms MomDelay.mom_pv_equiv
+#print axioms MomDelay.momForm_step_scale
+#print axioms MomDelay.momForm_iterate
+#print axioms MomDelay.momForm_sq_identity
+#print axioms MomDelay.momForm_pos
+#print axioms MomDelay.d1_jury_band_iff
+#print axioms MomDelay.d1_complex_contract
+#print axioms MomDelay.d1_critical_conserved
+#print axioms MomDelay.d1_neg2_counterexample
+#print axioms MomDelay.d2_jury_iff_sqrt
+#print axioms MomDelay.d2_boundary_factor
+#print axioms MomDelay.d2_golden_boundary
+#print axioms MomDelay.d2_plane_period10
+#print axioms MomDelay.d3_unit_diverges_witness
+#print axioms MomDelay.d3_char_poly_diff
+
+-- PinskerDPI: 2-state & normalized finite Pinsker, Log-Sum, KL DPI & Markov radius bridge
+#print axioms PinskerDPI.pinsker_two_state
+#print axioms PinskerDPI.kl_sum_le
+#print axioms PinskerDPI.pinsker_finite
+#print axioms PinskerDPI.pinsker_unnorm_counterex
+#print axioms PinskerDPI.klDiv_markov_contract
+#print axioms PinskerDPI.markov_pinsker_radius
+#print axioms PinskerDPI.pinsker_sharp_two_point

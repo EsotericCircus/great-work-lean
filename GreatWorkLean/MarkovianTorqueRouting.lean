@@ -32,7 +32,7 @@ Formalizes discrete column-stochastic routing operators on `Fin n → ℝ`:
 
 /-- A matrix `T : Fin n → Fin n → ℝ` is column-stochastic if all entries are non-negative and
 every column sums to `1`. -/
-public def IsColumnStochastic {n : ℕ} (T : Fin n → Fin n → ℝ) : Prop :=
+@[expose] public def IsColumnStochastic {n : ℕ} (T : Fin n → Fin n → ℝ) : Prop :=
   (∀ i j, 0 ≤ T i j) ∧ (∀ j, ∑ i : Fin n, T i j = 1)
 
 /-- Matrix-vector application `(T v) i = ∑ j, T i j * v j`. -/
