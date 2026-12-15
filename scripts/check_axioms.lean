@@ -664,3 +664,42 @@ import GreatWorkLean
 #print axioms PredLift.meanLift_le_max_margin
 #print axioms PredLift.clone_rejection_formal
 #print axioms PredLift.empirical_lift_ceiling_hypothesis
+
+-- ConfEik: conformal metric scaling, radial Eikonal turning barriers & refractive contrast
+#print axioms ConfEik.conformalMetric_pos
+#print axioms ConfEik.conformalMetric_one
+#print axioms ConfEik.conformalMetric_comp
+#print axioms ConfEik.conformalMetric_inv_cancel
+#print axioms ConfEik.conformalMetric_ratio_invariant
+#print axioms ConfEik.radiallyAllowed_iff
+#print axioms ConfEik.turning_point_saturation
+#print axioms ConfEik.radiallyAllowed_mono_index
+#print axioms ConfEik.refractiveContrast_self
+#print axioms ConfEik.refractiveContrast_pos_of_lt
+#print axioms ConfEik.conformal_ratio_formal
+#print axioms ConfEik.refractive_contrast_hypothesis
+
+-- SpecConc: spectral energy concentration & leakage exchange bounds
+#print axioms SpecConc.concRatio_nonneg
+#print axioms SpecConc.concRatio_le_one
+#print axioms SpecConc.concRatio_add_leakRatio
+#print axioms SpecConc.concRatio_zero_leak
+#print axioms SpecConc.concRatio_zero_in
+#print axioms SpecConc.concRatio_ge_four_fifths_iff
+#print axioms SpecConc.leakRatio_le_one_fifth_of_conc
+#print axioms SpecConc.concRatio_mono_transfer
+#print axioms SpecConc.concRatio_scale_invariant
+#print axioms SpecConc.four_fifths_floor_formal
+#print axioms SpecConc.empirical_leakage_cap_hypothesis
+
+-- GaugeRatio: closed-loop gauge invariance, dimensionless ratio splits & subcritical Froude bounds
+#print axioms GaugeRatio.sum_gauge_coboundary_zero
+#print axioms GaugeRatio.loop_holonomy_gauge_invariant
+#print axioms GaugeRatio.loop_holonomy_zero_gauge
+#print axioms GaugeRatio.scale_ratio_invariant
+#print axioms GaugeRatio.invariant_split_ratio_two
+#print axioms GaugeRatio.froudeSq_nonneg
+#print axioms GaugeRatio.subcritical_iff
+#print axioms GaugeRatio.protocol_froude_subcritical
+#print axioms GaugeRatio.holonomy_gauge_formal
+#print axioms GaugeRatio.empirical_subcritical_hypothesis

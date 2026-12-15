@@ -44,6 +44,9 @@ import GreatWorkLean.MomentumDelayMonotonicity
 import GreatWorkLean.TailRatioAndSeamGuard
 import GreatWorkLean.ProvenanceGateAndBellBounds
 import GreatWorkLean.MatchedPairLiftControl
+import GreatWorkLean.ConformalEikonalInvariants
+import GreatWorkLean.SpectralConcentrationBounds
+import GreatWorkLean.GaugeInvariantRatioAndSubcriticality
 import GreatWorkLean.BoolAgencyCensus
 import GreatWorkLean.SourceCodingLowerBound
 import GreatWorkLean.LogSumExpCalibration
