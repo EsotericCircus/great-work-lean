@@ -4,17 +4,17 @@ A grab-bag of clean, well-scoped Lean 4 (`v4.36.0`) formalization targets and ve
 
 ## Ready to Formalize (`[FORMAL]` Targets)
 
-1. **Finite-Alphabet Quantization & Minimum Bit-Cost Lower Bounds** *(extends [`SimplexRoutingRecovery.lean`](GreatWorkLean/SimplexRoutingRecovery.lean))*
-   - `SimplexRoutingRecovery` proves 1-scalar coordinate-count minimality on `freezeRouting7` (`freeze7_no_zero_dec` vs. `freeze7_recover_left_inv`), which is explicitly **not** a bit-cost bound.
-   - **Open Lean 4 targets:** Formalize Kraft's inequality / injective finite-codebook pigeonhole lower bounds (`∑ 2^(-ℓ_i) ≤ 1` and `card α > 2^b → no injective b-bit code`), plus finite-precision grid quantization bounds for simplex recovery.
+1. **Prefix-Free Kraft Inequality (remaining part of Issue #14)** *(extends [`SimplexRoutingRecovery.lean`](GreatWorkLean/SimplexRoutingRecovery.lean) & [`SimplexRoutingQuantization.lean`](GreatWorkLean/SimplexRoutingQuantization.lean))*
+   - `SimplexRoutingQuantization` now proves exact dyadic quantization error bounds (`L∞ ≤ 2^{-(b+1)}`, `L₁ ≤ 2^{-b}`, midpoint sharpness) plus `2^b < card α` injective bitcode impossibility (`finite_bitcode_lower_bound`).
+   - **Remaining Lean 4 target:** Formalize Kraft's inequality (`∑ 2^(-ℓ_i) ≤ 1`) for variable-length prefix-free binary codes.
 
-2. **Multi-Step Delay Control & Gain-Phase Stability Envelope** *(extends [`DelayControlBoundary.lean`](GreatWorkLean/DelayControlBoundary.lean))*
-   - `DelayControlBoundary` nails exact undelayed `k ∈ (0, 2)` and 1-step delay Schur-Cohn `α ∈ (0, 1)`.
-   - **Open Lean 4 targets:** Formalize 2-step or general `$d$`-step delayed feedback stability envelopes (e.g., Nyquist / Chebyshev cosine stability criterion `$k \cdot \omega$` phase-delay cutoff at `$\pi / (2d + 1)$` or explicit complex root modulus `< 1` bounds).
+2. **General $d$-Step Momentum-Delay Monotonicity (remaining part of Issue #16)** *(extends [`DelayControlBoundary.lean`](GreatWorkLean/DelayControlBoundary.lean) & [`MomentumDelayEnvelope.lean`](GreatWorkLean/MomentumDelayEnvelope.lean))*
+   - `MomentumDelayEnvelope` now proves `d = 1` multiplicative `momForm`, `m > -1` counterexample, `d = 2` radical Jury boundary + factorization + golden period-10 cycle, and the `d = 3, m = 0, g = 1` divergence witness (`-22` at step 16).
+   - **Remaining Lean 4 target:** General `$d$`-step stability cutoff (`2 sin(π / (2(2d + 1)))` for `m = 0`) and proving monotonic decay `g*_d(m)` in `$d$` for all `m ∈ [0, 1)`.
 
-3. **Discrete Pinsker Inequality ($L_1$ vs. KL Divergence)** *(extends [`CrossEntropyCalibration.lean`](GreatWorkLean/CrossEntropyCalibration.lean))*
-   - `CrossEntropyCalibration` certifies `crossEntropy p q - shannonEntropy p = klDiv p q` and strict baseline uniqueness (`p = q`).
-   - **Open Lean 4 targets:** Formalize elementary 2-state Pinsker (`2 * (p - q)^2 ≤ kl(p, q) + kl(1-p, 1-q)`) and **normalized** finite-alphabet Pinsker (`(∑ |p a - q a|)^2 ≤ 2 * klDiv p q`, assuming `∑ p = 1` and `∑ q = 1` — `klDiv` alone without normalization admits positive counterexamples such as `p = (2,2), q = (1,1)`), linking `MarkovianTorqueRouting`'s `L1` contraction directly to `BayesSurprise`.
+3. **Softmax / Log-Sum-Exp Calibration Extensions** *(extends [`DiscretePinskerAndDPI.lean`](GreatWorkLean/DiscretePinskerAndDPI.lean))*
+   - `DiscretePinskerAndDPI` now formalizes 2-state Pinsker, discrete Log-Sum inequality, normalized finite-alphabet Pinsker (`pinsker_finite`), the unnormalized `(2,2)` vs `(1,1)` counterexample (`pinsker_unnorm_counterex`), KL data-processing contraction, and the Markov Pinsker radius bridge.
+   - **Remaining Lean 4 target:** Log-Sum-Exp / softmax Lipschitz & convex duality bounds, plus equality characterization in `kl_sum_le` / `klDiv_markov_contract`.
 
 4. **Multi-Step Erasure Ledger Composition** *(extends [`IsometricCostBridge.lean`](GreatWorkLean/IsometricCostBridge.lean) & [`MassSpeedPowerLadder.lean`](GreatWorkLean/MassSpeedPowerLadder.lean))*
    - **Open Lean 4 targets:** Instantiate `CostBridge.CostModel` over trace lists (`List (StateTransition V)`), prove additive sequential bit-cost composition along transition paths, and certify unit-consistency under `BridgeMorph` composition.
