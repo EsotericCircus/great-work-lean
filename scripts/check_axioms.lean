@@ -420,3 +420,36 @@ import GreatWorkLean
 #print axioms BayesSurprise.bayesUpdate_tradeoff
 #print axioms BayesSurprise.bayesUpdate_flat_fixed
 #print axioms BayesSurprise.bayesUpdate_seq_comm
+
+-- AccDrift: cumulative runningMax vs resetPeak drift & strict/non-strict threshold gate separation
+#print axioms AccDrift.runningMax_ge_init
+#print axioms AccDrift.runningMax_ge_mem
+#print axioms AccDrift.runningMax_append
+#print axioms AccDrift.resetPeak_mem
+#print axioms AccDrift.resetPeak_le_runningMax
+#print axioms AccDrift.resetPeak_blind_spot
+#print axioms AccDrift.gate_eq_iff_ne
+#print axioms AccDrift.gateStrict_antitone
+#print axioms AccDrift.gate_boundary_witness
+
+-- DelayCtrl: proportional contraction/flip/blow-up, 1-step Schur-Cohn Lyapunov & period-6
+#print axioms DelayCtrl.propStep_iterate
+#print axioms DelayCtrl.propStep_contraction_iff
+#print axioms DelayCtrl.propStep_alternating
+#print axioms DelayCtrl.propStep_overcontrol_blowup
+#print axioms DelayCtrl.schurLyap_sq_identity
+#print axioms DelayCtrl.schurLyap_pos
+#print axioms DelayCtrl.schurLyap_step_sub
+#print axioms DelayCtrl.delayStep_strict_descent
+#print axioms DelayCtrl.delayStep_overcontrol_grow
+#print axioms DelayCtrl.delayStep_unit_conserved
+#print axioms DelayCtrl.delayStep_unit_period6
+
+-- CrossEnt: finite-state Gibbs source-coding inequality & symmetrized Jeffreys divergence
+#print axioms CrossEnt.klDiv_nonneg
+#print axioms CrossEnt.klDiv_eq_zero_iff
+#print axioms CrossEnt.crossEntropy_sub_entropy
+#print axioms CrossEnt.crossEntropy_ge_entropy
+#print axioms CrossEnt.crossEntropy_eq_entropy_iff
+#print axioms CrossEnt.jeffreysDiv_nonneg
+#print axioms CrossEnt.jeffreysDiv_eq_zero_iff

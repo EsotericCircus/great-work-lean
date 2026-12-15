@@ -29,7 +29,7 @@ probability distributions `P : α × β → ℝ`:
 -/
 
 /-- Non-negative Bregman/KL generator `p * log (p / q) - (p - q)`. -/
-public noncomputable def klPointwise (p q : ℝ) : ℝ :=
+@[expose] public noncomputable def klPointwise (p q : ℝ) : ℝ :=
   p * Real.log (p / q) - (p - q)
 
 /-- Gibbs pointwise non-negativity: `0 ≤ p * log (p / q) - (p - q)` for `p, q > 0`. -/
