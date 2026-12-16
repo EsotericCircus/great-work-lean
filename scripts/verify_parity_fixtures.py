@@ -325,6 +325,24 @@ class TestParityFixtures(unittest.TestCase):
                     hits.add(q)
         self.assertEqual(hits, {Fraction(-1), Fraction(0), Fraction(1)})
 
+    def test_multi_key_cusum_dilution_vs_aggregate_l1(self) -> None:
+        # MultiKeyCusumDilution.lean: 4-key trace [1, 1, 1, 1] x 3 keeps every per-key
+        # CUSUM at 0 while aggregate L1 CUSUM hits 9 > 8.
+        k = Fraction(1)
+        tr = [(Fraction(1), Fraction(1), Fraction(1), Fraction(1))] * 3
+        for idx in range(4):
+            col = [v[idx] for v in tr]
+            self.assertEqual(cusum(k, Fraction(0), col), Fraction(0))
+        agg_stream = [sum(v) for v in tr]
+        self.assertEqual(cusum(k, Fraction(0), agg_stream), Fraction(9))
+        self.assertGreater(cusum(k, Fraction(0), agg_stream), Fraction(8))
+
+    def test_cardinal_poles_pythagorean_345_nonpole(self) -> None:
+        # NivenCardinalPoles.lean: (3/5, 4/5) lies on S^1, yet tan = 4/3 is outside {-1, 0, 1}.
+        p, q = Fraction(3, 5), Fraction(4, 5)
+        self.assertEqual(p * p + q * q, Fraction(1))
+        self.assertNotIn(q / p, {Fraction(-1), Fraction(0), Fraction(1)})
+
 
 def main() -> int:
     suite = unittest.defaultTestLoader.loadTestsFromTestCase(TestParityFixtures)
