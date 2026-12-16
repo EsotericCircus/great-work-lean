@@ -50,6 +50,7 @@ import GreatWorkLean.GaugeInvariantRatioAndSubcriticality
 import GreatWorkLean.BoolAgencyCensus
 import GreatWorkLean.SourceCodingLowerBound
 import GreatWorkLean.LogSumExpCalibration
+import GreatWorkLean.KlDataProcessingEquality
 import GreatWorkLean.CostTraceComposition
 import GreatWorkLean.ValuationProjectionBounds
 import GreatWorkLean.SignFlip.Basic

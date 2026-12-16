@@ -703,3 +703,14 @@ import GreatWorkLean
 #print axioms GaugeRatio.protocol_froude_subcritical
 #print axioms GaugeRatio.holonomy_gauge_formal
 #print axioms GaugeRatio.empirical_subcritical_hypothesis
+
+-- KlDpiEq: KL data-processing equality characterization & posterior chain-rule deficit
+#print axioms KlDpiEq.klDiv_markov_gap_eq
+#print axioms KlDpiEq.klDiv_markov_eq_iff_rowwise
+#print axioms KlDpiEq.klDiv_markov_eq_iff_prop
+#print axioms KlDpiEq.klDiv_markov_eq_iff_norm
+#print axioms KlDpiEq.klDiv_markov_strict_of_ne
+#print axioms KlDpiEq.identity2_preserves_kl
+#print axioms KlDpiEq.uniform2_collapses_kl
+#print axioms KlDpiEq.kl_dpi_eq_formal
+#print axioms KlDpiEq.empirical_kl_strict_hyp
