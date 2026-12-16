@@ -35,11 +35,11 @@ public theorem niven_via_mathlib (j : ℤ) (n : ℕ) (hn : 0 < n) (q : ℚ)
   rw [hq] at h
   simp only [Set.mem_insert_iff, Set.mem_singleton_iff] at h
   rcases h with h | h | h | h | h
-  · left; exact_mod_cast h
-  · right; left; exact_mod_cast h
-  · right; right; left; exact_mod_cast h
-  · right; right; right; left; exact_mod_cast h
-  · right; right; right; right; exact_mod_cast h
+  · left; exact Rat.cast_injective (α := ℝ) (by rw [h]; norm_num)
+  · right; left; exact Rat.cast_injective (α := ℝ) (by rw [h]; norm_num)
+  · right; right; left; exact Rat.cast_injective (α := ℝ) (by rw [h]; norm_num)
+  · right; right; right; left; exact Rat.cast_injective (α := ℝ) (by rw [h]; norm_num)
+  · right; right; right; right; exact Rat.cast_injective (α := ℝ) (by rw [h]; norm_num)
 
 /-- Mathlib's form of Niven's theorem, re-derived from the repo's `niven_cosine_thm`. -/
 public theorem mathlib_niven_via_repo {θ : ℝ} (hθ : ∃ r : ℚ, θ = r * Real.pi)
