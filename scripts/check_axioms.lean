@@ -725,3 +725,20 @@ import GreatWorkLean
 #print axioms NegMomFlip.d2_jury_insufficient
 #print axioms NegMomFlip.neg_mom_flip_formal
 #print axioms NegMomFlip.empirical_flip_hyp
+
+-- NivenCos: Niven's theorem for rational cos(jπ/n), cos(π/5) & cos(π/7) irrationality
+#print axioms NivenCos.scaledTwiceCos_eq
+#print axioms NivenCos.scaledTwiceCos_mod
+#print axioms NivenCos.niven_twice_cos_int
+#print axioms NivenCos.niven_cosine_thm
+#print axioms NivenCos.niven_cos_pi_fifth_irrat
+#print axioms NivenCos.niven_cos_pi_seventh_irrat
+#print axioms NivenCos.niven_cos_witness_table
+#print axioms NivenCos.niven_cosine_formal
+#print axioms NivenCos.empirical_rational_angle_hyp
+
+-- NivenX: repo Niven proof cross-checked against Mathlib's `niven`, both directions
+#print axioms NivenX.niven_via_mathlib
+#print axioms NivenX.mathlib_niven_via_repo
+#print axioms NivenX.cos_pi_fifth_irrational
+#print axioms NivenX.cos_pi_seventh_irrational
