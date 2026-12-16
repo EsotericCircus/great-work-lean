@@ -56,6 +56,7 @@ import GreatWorkLean.CostTraceComposition
 import GreatWorkLean.ValuationProjectionBounds
 import GreatWorkLean.NivenCosineTheorem
 import GreatWorkLean.NivenMathlibCrossCheck
+import GreatWorkLean.VarianceMinimizationAndStack
 import GreatWorkLean.SignFlip.Basic
 import GreatWorkLean.SignFlip.ZeroGap
 import GreatWorkLean.SignFlip.Residue
