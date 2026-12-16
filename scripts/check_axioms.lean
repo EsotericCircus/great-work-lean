@@ -714,3 +714,14 @@ import GreatWorkLean
 #print axioms KlDpiEq.uniform2_collapses_kl
 #print axioms KlDpiEq.kl_dpi_eq_formal
 #print axioms KlDpiEq.empirical_kl_strict_hyp
+
+-- NegMomFlip: negative-momentum even-delay parity flip bifurcation & d = 2 Jury sharpness
+#print axioms NegMomFlip.charPoly_even_neg_one
+#print axioms NegMomFlip.charPoly_even_flip_root
+#print axioms NegMomFlip.charPoly_odd_neg_one
+#print axioms NegMomFlip.charPoly_odd_neg_one_pos
+#print axioms NegMomFlip.flip_below_d1_iff
+#print axioms NegMomFlip.even_flip_unstable_root
+#print axioms NegMomFlip.d2_jury_insufficient
+#print axioms NegMomFlip.neg_mom_flip_formal
+#print axioms NegMomFlip.empirical_flip_hyp
