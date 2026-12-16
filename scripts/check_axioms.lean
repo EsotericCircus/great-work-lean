@@ -818,3 +818,24 @@ import GreatWorkLean
 #print axioms NivenTan.tan_pi_sixth_irrational
 #print axioms NivenTan.niven_tan_witness_table
 #print axioms NivenTan.niven_tan_formal_gate
+
+-- NivenPoles: joint rational angle+circle cardinal poles {(±1,0), (0,±1)}, prime square
+-- obstruction q^2 != p, (3/5, 4/5) non-rational angle witness, and ledger gate
+#print axioms NivenPoles.rat_sq_ne_prime
+#print axioms NivenPoles.two_mul_rat_sq_ne_one
+#print axioms NivenPoles.niven_cardinal_poles
+#print axioms NivenPoles.niven_cardinal_poles_iff
+#print axioms NivenPoles.nonpole_circle_angle_irrat
+#print axioms NivenPoles.pythagorean_345_angle_irrat
+#print axioms NivenPoles.niven_poles_formal_gate
+
+-- MultiCusum: multi-key CUSUM dilution blind spot vs. aggregate L1 flux accounting,
+-- single-hot dominance, 4D witness, and ledger gates
+#print axioms MultiCusum.perKeyStep_zero_of_le
+#print axioms MultiCusum.perKeyFold_zero_of_le
+#print axioms MultiCusum.aggFold_const_drift
+#print axioms MultiCusum.dilution_escapes_per_key
+#print axioms MultiCusum.agg_catches_single_hot
+#print axioms MultiCusum.dilution_witness_4d
+#print axioms MultiCusum.multi_cusum_formal_gate
+#print axioms MultiCusum.multi_cusum_hyp_gate
