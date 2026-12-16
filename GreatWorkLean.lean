@@ -58,6 +58,9 @@ import GreatWorkLean.NivenCosineTheorem
 import GreatWorkLean.NivenMathlibCrossCheck
 import GreatWorkLean.VarianceMinimizationAndStack
 import GreatWorkLean.HuffmanOptimality
+import GreatWorkLean.SlowDripAndCusumBounds
+import GreatWorkLean.NivenSineTheorem
+import GreatWorkLean.NivenTangentTheorem
 import GreatWorkLean.SignFlip.Basic
 import GreatWorkLean.SignFlip.ZeroGap
 import GreatWorkLean.SignFlip.Residue

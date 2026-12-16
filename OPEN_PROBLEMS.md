@@ -10,7 +10,7 @@ A grab-bag of clean, well-scoped Lean 4 (`v4.36.0`) formalization targets and ve
 
 2. **General $d$-Step Momentum-Delay Monotonicity & Niven's Theorem (Issue #16)** *(extends [`MomentumDelayEnvelope.lean`](GreatWorkLean/MomentumDelayEnvelope.lean), [`ChebyshevSamplingMargin.lean`](GreatWorkLean/ChebyshevSamplingMargin.lean), [`MomentumDelayMonotonicity.lean`](GreatWorkLean/MomentumDelayMonotonicity.lean), [`NegativeMomentumFlip.lean`](GreatWorkLean/NegativeMomentumFlip.lean), & [`NivenCosineTheorem.lean`](GreatWorkLean/NivenCosineTheorem.lean))*
    - `ChebyshevSamplingMargin` proves `delayEdge_strictAnti` (`m = 0`), `r = 2, 3` separation, and `r = 4, 5, 6` folding obstructions; `MomentumDelayMonotonicity` proves general `$d$`-step `momDelayEdge_strictAnti` for all `1 ≤ d₁ < d₂` and `0 ≤ m < 1`; `NegativeMomentumFlip` proves exact sharpness of `0 ≤ m` via the even-`d` `z = -1` bifurcation (`g = 2(1+m)`), universal unstable real root `z < -1`, and `(d = 2, m = -9/10, g = 3/10)` Jury insufficiency witness; `NivenCosineTheorem` proves Niven's theorem (`cos(jπ/N) ∈ ℚ → cos(jπ/N) ∈ {-1, -1/2, 0, 1/2, 1}`) and irrationality of `cos(π/5)` and `cos(π/7)`.
-   - **Status:** Core formalization complete (`[FORMAL]`). Any future extensions (e.g., `sin(jπ/N)` or general Chebyshev cyclotomic classification) are optional.
+   - **Status:** Core formalization complete (`[FORMAL]`), extended to `sin(jπ/n)` in [`NivenSineTheorem.lean`](GreatWorkLean/NivenSineTheorem.lean) (`{-1, -1/2, 0, 1/2, 1}`) and `tan(jπ/n)` in [`NivenTangentTheorem.lean`](GreatWorkLean/NivenTangentTheorem.lean) (`{-1, 0, 1}`). General Chebyshev cyclotomic classification remains optional.
 
 3. **KL Data-Processing Equality Characterization** *(extends [`DiscretePinskerAndDPI.lean`](GreatWorkLean/DiscretePinskerAndDPI.lean) & [`LogSumExpCalibration.lean`](GreatWorkLean/LogSumExpCalibration.lean))*
    - `DiscretePinskerAndDPI` and `LogSumExpCalibration` now complete **Issue #15** (`pinsker_two_state`, `pinsker_finite`, `pinsker_unnorm_counterex`, `klDiv_markov_contract`, `markov_pinsker_radius`, `lse_lipschitz_sup`, `softmax_crossEntropy_eq`, and Log-Sum proportionality `kl_sum_eq_iff`).
@@ -20,7 +20,7 @@ A grab-bag of clean, well-scoped Lean 4 (`v4.36.0`) formalization targets and ve
    - **Open Lean 4 targets:** Instantiate `CostBridge.CostModel` over trace lists (`List (StateTransition V)`), prove additive sequential bit-cost composition along transition paths, and certify unit-consistency under `BridgeMorph` composition.
 
 5. **Non-Vacuous Parity & Regression Fixtures Across Lean vs. Python Reference Code**
-   - **Open verification targets:** Audit scalar trajectory accumulators, step counters (`SignFlip`), and routing operators against Lean theorems with adversarial boundary fixtures (`x = τ`, non-monotone peaks, zero-denominator inputs).
+   - **Completed in [`scripts/verify_parity_fixtures.py`](scripts/verify_parity_fixtures.py) & [`SlowDripAndCusumBounds.lean`](GreatWorkLean/SlowDripAndCusumBounds.lean):** Exact `Fraction`-arithmetic regression suite covering scalar extrema (`AccDrift`), `SignFlip` (`GapFamily`, `2τ ≤ T` doubling, `t3` coupling), `SimplexRouting7`, `CusumBounds` slow-drip accumulators, zero-denominator guards, and Niven rational tangent grids.
 
 *(Completed in `v0.5.6`: `CostTraceComposition` fulfills the multi-step `CostModel` trace erasure-ledger target above.)*
 

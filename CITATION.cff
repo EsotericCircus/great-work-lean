@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "great-work-lean: Machine-Checked Formalizations in Lean 4"
 type: software
-version: 0.5.7
-date-released: "2026-12-16"
+version: 0.5.8
+date-released: "2026-12-17"
 identifiers:
   - type: doi
     value: 10.5281/zenodo.24862166

@@ -1,0 +1,347 @@
+#!/usr/bin/env python3
+"""Exact-rational parity and adversarial boundary fixtures for great-work-lean.
+
+Implements OPEN_PROBLEMS.md Item #5 without external dependencies using
+``fractions.Fraction`` to mirror Lean 4's exact rational semantics across:
+  1. Scalar trajectory accumulators & strict/non-strict gates (AccumulatorResetDrift.lean)
+  2. Residue SignFlip counters, gap families, and 2*tau doubling/coupling (SignFlip/*.lean)
+  3. 7-channel simplex freeze routing & 1-scalar recovery (SimplexRoutingRecovery.lean)
+  4. Threshold hinge non-idempotence & zero-denominator guardrails (ConstraintConeAndNormBounds.lean)
+"""
+
+from __future__ import annotations
+
+from dataclasses import dataclass
+from fractions import Fraction
+import hashlib
+import json
+import unittest
+
+
+# ---------------------------------------------------------------------------
+# 1. AccumulatorResetDrift.lean parity reference
+# ---------------------------------------------------------------------------
+
+def running_max(acc: Fraction, xs: list[Fraction]) -> Fraction:
+    cur = acc
+    for x in xs:
+        if x > cur:
+            cur = x
+    return cur
+
+
+def reset_peak(acc: Fraction, xs: list[Fraction]) -> Fraction:
+    return xs[-1] if xs else acc
+
+
+def gate_strict(tau: Fraction, x: Fraction) -> bool:
+    return tau < x
+
+
+def gate_nonstrict(tau: Fraction, x: Fraction) -> bool:
+    return tau <= x
+
+
+# ---------------------------------------------------------------------------
+# 2. SignFlip/*.lean parity reference
+# ---------------------------------------------------------------------------
+
+def sgn_z(x: Fraction) -> int:
+    if x > 0:
+        return 1
+    if x < 0:
+        return -1
+    return 0
+
+
+@dataclass(frozen=True)
+class SignFlipState:
+    acc: Fraction = Fraction(0)
+    last_sign: int = 0
+    flips: int = 0
+
+
+def emit(st: SignFlipState, e: Fraction) -> SignFlipState:
+    s = sgn_z(e)
+    flip = 1 if st.last_sign * s < 0 else 0
+    return SignFlipState(acc=Fraction(0), last_sign=s, flips=st.flips + flip)
+
+
+def signflip_step(tau: Fraction, st: SignFlipState, x: Fraction) -> SignFlipState:
+    if abs(x) > tau:
+        return emit(st, x)
+    if abs(st.acc + x) > tau:
+        return emit(st, st.acc + x)
+    return SignFlipState(acc=st.acc + x, last_sign=st.last_sign, flips=st.flips)
+
+
+def signflip_run(tau: Fraction, xs: list[Fraction], st: SignFlipState | None = None) -> SignFlipState:
+    cur = st if st is not None else SignFlipState()
+    for x in xs:
+        cur = signflip_step(tau, cur, x)
+    return cur
+
+
+def flip_count(tau: Fraction, xs: list[Fraction]) -> int:
+    return signflip_run(tau, xs).flips
+
+
+def gap_family(tau: Fraction, eps: Fraction) -> list[Fraction]:
+    """Exact SignFlip.fam from GreatWorkLean/SignFlip/GapFamily.lean."""
+    return [
+        -((tau + eps / 2) / 2),
+        -((tau + eps / 2) / 2),
+        -((tau + eps) / 2),
+        (3 * tau + eps) / 4,
+        (3 * tau + eps) / 4,
+    ]
+
+
+# ---------------------------------------------------------------------------
+# 3. SimplexRoutingRecovery.lean parity reference
+# ---------------------------------------------------------------------------
+
+K_VEC: tuple[Fraction, ...] = (
+    Fraction(0),
+    Fraction(0),
+    Fraction(-3, 5),
+    Fraction(1),
+    Fraction(-2, 5),
+    Fraction(0),
+    Fraction(0),
+)
+
+
+def route7(x: tuple[Fraction, ...]) -> tuple[Fraction, ...]:
+    if len(x) != 7:
+        raise ValueError(f"Expected 7 channels, got {len(x)}")
+    return (
+        x[0],
+        x[1],
+        x[2] + Fraction(3, 5) * x[3],
+        Fraction(0),
+        x[4] + Fraction(2, 5) * x[3],
+        x[5],
+        x[6],
+    )
+
+
+def recover7(y: tuple[Fraction, ...], s: Fraction) -> tuple[Fraction, ...]:
+    if len(y) != 7:
+        raise ValueError(f"Expected 7 channels, got {len(y)}")
+    return (
+        y[0],
+        y[1],
+        y[2] - Fraction(3, 5) * s,
+        s,
+        y[4] - Fraction(2, 5) * s,
+        y[5],
+        y[6],
+    )
+
+
+# ---------------------------------------------------------------------------
+# 4. ConstraintConeAndNormBounds.lean hinge & denominator guard
+# ---------------------------------------------------------------------------
+
+def hinge(theta: Fraction, x: Fraction) -> Fraction:
+    return max(Fraction(0), x - theta)
+
+
+def guarded_ratio(num: Fraction, factors: list[Fraction]) -> Fraction:
+    """Explicitly reject zero-denominator inputs instead of totalized 0 collapse."""
+    denom = Fraction(1)
+    for f in factors:
+        if f == 0:
+            raise ZeroDivisionError("Zero factor in denominator rejected by guard")
+        denom *= f
+    return num / denom
+
+
+# ---------------------------------------------------------------------------
+# 5. SlowDripAndCusumBounds.lean parity reference
+# ---------------------------------------------------------------------------
+
+def cusum_step(k: Fraction, acc: Fraction, x: Fraction) -> Fraction:
+    return max(Fraction(0), acc + x - k)
+
+
+def cusum(k: Fraction, acc: Fraction, xs: list[Fraction]) -> Fraction:
+    cur = acc
+    for x in xs:
+        cur = cusum_step(k, cur, x)
+    return cur
+
+
+# ---------------------------------------------------------------------------
+# Parity & Adversarial Boundary Fixture Suite
+# ---------------------------------------------------------------------------
+
+class TestParityFixtures(unittest.TestCase):
+
+    def test_accumulator_reset_and_threshold_boundary(self) -> None:
+        xs = [Fraction(1), Fraction(3), Fraction(1)]
+        self.assertEqual(reset_peak(Fraction(0), xs), Fraction(1))
+        self.assertEqual(running_max(Fraction(0), xs), Fraction(3))
+        self.assertLess(reset_peak(Fraction(0), xs), running_max(Fraction(0), xs))
+
+        ys = [Fraction(-2), Fraction(5, 2), Fraction(2)]
+        self.assertEqual(
+            running_max(Fraction(0), xs + ys),
+            running_max(running_max(Fraction(0), xs), ys),
+        )
+
+        # Boundary separation precisely at x == tau
+        for tau in (Fraction(0), Fraction(1, 2), Fraction(3, 7), Fraction(4)):
+            self.assertFalse(gate_strict(tau, tau))
+            self.assertTrue(gate_nonstrict(tau, tau))
+            self.assertNotEqual(gate_strict(tau, tau), gate_nonstrict(tau, tau))
+            for delta in (Fraction(-1, 1000), Fraction(1, 1000)):
+                x = tau + delta
+                self.assertEqual(gate_strict(tau, x), gate_nonstrict(tau, x))
+
+    def test_signflip_zero_invariance_and_gap_family(self) -> None:
+        base = [Fraction(2), Fraction(-3, 2), Fraction(-2), Fraction(5, 2)]
+        tau = Fraction(2)
+        self.assertEqual(
+            flip_count(tau, base[:2] + [Fraction(0), Fraction(0)] + base[2:]),
+            flip_count(tau, base),
+        )
+
+        # GapFamily.lean: for every 0 < eps < tau, fam(tau, eps) flips 0 at tau and 1 at tau+eps
+        cases = [
+            (Fraction(2), Fraction(1)),
+            (Fraction(5), Fraction(1)),
+            (Fraction(1), Fraction(1, 10)),
+            (Fraction(3, 4), Fraction(1, 100)),
+        ]
+        for t, eps in cases:
+            xs = gap_family(t, eps)
+            self.assertTrue(all(abs(v) <= t for v in xs))
+            self.assertEqual(flip_count(t, xs), 0)
+            self.assertEqual(flip_count(t + eps, xs), 1)
+
+    def test_signflip_doubling_and_t3_coupling(self) -> None:
+        # Doubling.lean & Coupling.lean: at T >= 2*tau, count is antitone and T3 holds
+        trajectories = [
+            [Fraction(1), Fraction(-3), Fraction(4), Fraction(-1), Fraction(5)],
+            [Fraction(3, 5), Fraction(3, 5), Fraction(-2), Fraction(1, 2), Fraction(3, 2)],
+            gap_family(Fraction(2), Fraction(1)),
+            gap_family(Fraction(1), Fraction(1, 8)),
+        ]
+        for tau in (Fraction(1, 2), Fraction(1), Fraction(2)):
+            coarse = 2 * tau
+            for xs in trajectories:
+                self.assertLessEqual(flip_count(coarse, xs), flip_count(tau, xs))
+
+                # Step-by-step T3: whenever coarse emits, fine.last_sign == coarse.last_sign
+                st_f = SignFlipState()
+                st_c = SignFlipState()
+                for x in xs:
+                    prev_acc_c = st_c.acc
+                    st_f = signflip_step(tau, st_f, x)
+                    st_c = signflip_step(coarse, st_c, x)
+                    emitted_coarse = abs(x) > coarse or abs(prev_acc_c + x) > coarse
+                    if emitted_coarse:
+                        self.assertEqual(st_f.last_sign, st_c.last_sign)
+
+        # Below 2*tau, T3 can fail: (tau=1, T=3/2, gap_family(1, 1/2))
+        xs_fail = gap_family(Fraction(1), Fraction(1, 2))
+        self.assertGreater(flip_count(Fraction(3, 2), xs_fail), flip_count(Fraction(1), xs_fail))
+
+    def test_simplex_routing_kernel_recovery_and_collision(self) -> None:
+        x = (
+            Fraction(1, 7),
+            Fraction(1, 7),
+            Fraction(2, 7),
+            Fraction(1, 7),
+            Fraction(1, 7),
+            Fraction(1, 14),
+            Fraction(1, 14),
+        )
+        y = route7(x)
+        self.assertEqual(y[3], Fraction(0))
+        for idx in (0, 1, 5, 6):
+            self.assertEqual(y[idx], x[idx])
+        self.assertEqual(recover7(y, x[3]), x)
+
+        # Kernel collapse & distinct-vector fiber collision
+        t = Fraction(1, 10)
+        ker_scaled = tuple(t * k for k in K_VEC)
+        self.assertEqual(route7(ker_scaled), (Fraction(0),) * 7)
+        x_shifted = tuple(a + b for a, b in zip(x, ker_scaled))
+        self.assertNotEqual(x, x_shifted)
+        self.assertEqual(route7(x), route7(x_shifted))
+        self.assertEqual(recover7(route7(x_shifted), x_shifted[3]), x_shifted)
+
+    def test_hinge_and_zero_denominator_guard(self) -> None:
+        # Hinge idempotence at theta = 0 vs strict shrinkage for 0 < theta < x
+        self.assertEqual(hinge(Fraction(0), hinge(Fraction(0), Fraction(3))), hinge(Fraction(0), Fraction(3)))
+        theta = Fraction(1, 2)
+        x = Fraction(2)
+        self.assertLess(hinge(theta, hinge(theta, x)), hinge(theta, x))
+
+        # Zero-denominator input must fail explicitly instead of collapsing to 0
+        self.assertEqual(guarded_ratio(Fraction(3), [Fraction(2), Fraction(5)]), Fraction(3, 10))
+        with self.assertRaises(ZeroDivisionError):
+            guarded_ratio(Fraction(3), [Fraction(2), Fraction(0), Fraction(5)])
+
+    def test_cusum_slow_drip_and_benign_slack(self) -> None:
+        # Benign slack invariance: all samples <= k keep CUSUM at 0
+        k = Fraction(1)
+        self.assertEqual(
+            cusum(k, Fraction(0), [Fraction(1), Fraction(1, 2), Fraction(-3), Fraction(1)]),
+            Fraction(0),
+        )
+
+        # Constant drift witness from SlowDripAndCusumBounds.lean: step cap 2, slack 1, 4 steps -> 4 > 3
+        xs = [Fraction(2), Fraction(2), Fraction(2), Fraction(2)]
+        self.assertTrue(all(x <= Fraction(2) for x in xs))
+        self.assertEqual(cusum(Fraction(1), Fraction(0), xs), Fraction(4))
+        self.assertGreater(cusum(Fraction(1), Fraction(0), xs), Fraction(3))
+
+        # Append composition
+        ys = [Fraction(3, 2), Fraction(1, 2)]
+        self.assertEqual(
+            cusum(k, Fraction(0), xs + ys),
+            cusum(k, cusum(k, Fraction(0), xs), ys),
+        )
+
+    def test_niven_tangent_rational_double_angle(self) -> None:
+        # (1 - q^2) / (1 + q^2) lands in {-1, -1/2, 0, 1/2, 1} iff q in {-1, 0, 1}
+        niven_cos_rationals = {
+            Fraction(-1),
+            Fraction(-1, 2),
+            Fraction(0),
+            Fraction(1, 2),
+            Fraction(1),
+        }
+        hits: set[Fraction] = set()
+        for num in range(-8, 9):
+            for den in range(1, 9):
+                q = Fraction(num, den)
+                cos2 = (1 - q * q) / (1 + q * q)
+                if cos2 in niven_cos_rationals:
+                    hits.add(q)
+        self.assertEqual(hits, {Fraction(-1), Fraction(0), Fraction(1)})
+
+
+def main() -> int:
+    suite = unittest.defaultTestLoader.loadTestsFromTestCase(TestParityFixtures)
+    result = unittest.TextTestRunner(verbosity=2).run(suite)
+    payload = {
+        "tests_run": result.testsRun,
+        "failures": len(result.failures),
+        "errors": len(result.errors),
+        "ok": result.wasSuccessful(),
+    }
+    digest = hashlib.sha256(
+        json.dumps(payload, sort_keys=True).encode("utf-8")
+    ).hexdigest()
+    print(f"PARITY_SUMMARY={json.dumps(payload, sort_keys=True)}")
+    print(f"PARITY_SHA256={digest}")
+    return 0 if result.wasSuccessful() else 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
