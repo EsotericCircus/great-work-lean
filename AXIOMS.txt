@@ -636,3 +636,7 @@
 'NivenCos.niven_cos_witness_table' depends on axioms: [propext, Classical.choice, Quot.sound]
 'NivenCos.niven_cosine_formal' depends on axioms: [propext, Classical.choice, Quot.sound]
 'NivenCos.empirical_rational_angle_hyp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NivenX.niven_via_mathlib' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NivenX.mathlib_niven_via_repo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NivenX.cos_pi_fifth_irrational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NivenX.cos_pi_seventh_irrational' depends on axioms: [propext, Classical.choice, Quot.sound]
