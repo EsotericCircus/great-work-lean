@@ -8,7 +8,8 @@ private def isBoilerplateThm (env : Environment) (n : Name) : Bool :=
   env.isProjectionFn n ||
     let s := n.toString
     s.endsWith ".inj" || s.endsWith ".injEq" || s.endsWith ".sizeOf_spec" ||
-      s.endsWith ".brecOn" || s.endsWith ".ofNat_ctorIdx"
+      s.endsWith ".brecOn" || s.endsWith ".brecOn.eq" || s.endsWith ".eq_def" ||
+      s.endsWith ".ofNat_ctorIdx"
 
 run_cmd liftTermElabM do
   let env ← getEnv
