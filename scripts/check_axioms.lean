@@ -780,3 +780,41 @@ import GreatWorkLean
 #print axioms HuffOpt.dyadic_witness_cost
 #print axioms HuffOpt.huff_opt_formal
 #print axioms HuffOpt.huff_stationary_hyp
+
+-- CusumBounds: nonnegative CUSUM accumulator, benign slack zeroing, constant drift,
+-- finite slow-drip alarm existence vs. per-step caps, and ledger gates
+#print axioms CusumBounds.cusum_step_nonneg
+#print axioms CusumBounds.cusum_nonneg
+#print axioms CusumBounds.cusum_append
+#print axioms CusumBounds.cusum_step_mono
+#print axioms CusumBounds.cusum_monotone_acc
+#print axioms CusumBounds.cusum_zero_of_le_slack
+#print axioms CusumBounds.cusum_const_add
+#print axioms CusumBounds.cusum_const_drift
+#print axioms CusumBounds.slow_drip_alarm_exists
+#print axioms CusumBounds.per_step_vs_cusum_witness
+#print axioms CusumBounds.cusum_formal_gate
+#print axioms CusumBounds.cusum_hyp_gate
+
+-- NivenSin: sine angle-shift reduction to NivenCos, rational sine classification,
+-- irrationality of sin(π/5) & sin(π/12), five-value table, and ledger gate
+#print axioms NivenSin.sin_eq_cos_shifted
+#print axioms NivenSin.niven_sine_thm
+#print axioms NivenSin.niven_sin_pi_fifth_irrat
+#print axioms NivenSin.niven_sin_pi_twelfth_irrat
+#print axioms NivenSin.sin_pi_fifth_irrational
+#print axioms NivenSin.sin_pi_twelfth_irrational
+#print axioms NivenSin.niven_sin_witness_table
+#print axioms NivenSin.niven_sin_formal_gate
+
+-- NivenTan: rational tangent classification {-1, 0, 1}, q^2 != 3 obstruction,
+-- irrationality of tan(π/6) & tan(π/5), three-value table, and ledger gate
+#print axioms NivenTan.rat_sq_ne_three
+#print axioms NivenTan.three_mul_rat_sq_ne_one
+#print axioms NivenTan.cos_two_mul_eq_tan
+#print axioms NivenTan.niven_tangent_thm
+#print axioms NivenTan.niven_tan_pi_sixth_irrat
+#print axioms NivenTan.niven_tan_pi_fifth_irrat
+#print axioms NivenTan.tan_pi_sixth_irrational
+#print axioms NivenTan.niven_tan_witness_table
+#print axioms NivenTan.niven_tan_formal_gate
