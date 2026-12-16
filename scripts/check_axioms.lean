@@ -766,3 +766,17 @@ import GreatWorkLean
 #print axioms StackBounds.hinge_not_idempotent
 #print axioms StackBounds.variance_min_formal
 #print axioms StackBounds.empirical_stack_hyp
+
+-- HuffOpt: constructive Huffman merge optimality, prefix-free codewords, partial-tree contraction,
+-- permutation invariance, and dyadic Shannon-matching witness
+#print axioms HuffOpt.expected_len_eq_cost
+#print axioms HuffOpt.codewords_prefixFree
+#print axioms HuffOpt.contract_cost_le
+#print axioms HuffOpt.huffBuild_leaves
+#print axioms HuffOpt.huffman_merge_optimal
+#print axioms HuffOpt.partial_tree_optimal
+#print axioms HuffOpt.huffBuild_cost_perm
+#print axioms HuffOpt.huffBuild_prefixFree
+#print axioms HuffOpt.dyadic_witness_cost
+#print axioms HuffOpt.huff_opt_formal
+#print axioms HuffOpt.huff_stationary_hyp
