@@ -14,7 +14,7 @@ A grab-bag of clean, well-scoped Lean 4 (`v4.36.0`) formalization targets and ve
 
 3. **KL Data-Processing Equality Characterization** *(extends [`DiscretePinskerAndDPI.lean`](GreatWorkLean/DiscretePinskerAndDPI.lean) & [`LogSumExpCalibration.lean`](GreatWorkLean/LogSumExpCalibration.lean))*
    - `DiscretePinskerAndDPI` and `LogSumExpCalibration` now complete **Issue #15** (`pinsker_two_state`, `pinsker_finite`, `pinsker_unnorm_counterex`, `klDiv_markov_contract`, `markov_pinsker_radius`, `lse_lipschitz_sup`, `softmax_crossEntropy_eq`, and Log-Sum proportionality `kl_sum_eq_iff`).
-   - **Remaining Lean 4 target:** Necessary-and-sufficient equality characterization in `klDiv_markov_contract` for strictly positive column-stochastic matrices.
+   - **Completed in [`KlDataProcessingEquality.lean`](GreatWorkLean/KlDataProcessingEquality.lean):** Proves the exact posterior KL chain-rule gap (`klDiv_markov_gap_eq`), necessary-and-sufficient proportionality equality characterization (`klDiv_markov_eq_iff_prop`), normalized strict contraction (`klDiv_markov_eq_iff_norm`, `klDiv_markov_strict_of_ne`), and boundary witnesses (`identity2_preserves_kl`, `uniform2_collapses_kl`).
 
 4. **Multi-Step Erasure Ledger Composition** *(extends [`IsometricCostBridge.lean`](GreatWorkLean/IsometricCostBridge.lean) & [`MassSpeedPowerLadder.lean`](GreatWorkLean/MassSpeedPowerLadder.lean))*
    - **Open Lean 4 targets:** Instantiate `CostBridge.CostModel` over trace lists (`List (StateTransition V)`), prove additive sequential bit-cost composition along transition paths, and certify unit-consistency under `BridgeMorph` composition.
