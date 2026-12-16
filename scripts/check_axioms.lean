@@ -596,3 +596,110 @@ import GreatWorkLean
 #print axioms ValProj.fluxCost_zero_prediction
 #print axioms ValProj.fluxCost_monotone
 #print axioms ValProj.fluxCost_scale_distinct
+
+-- MomDelayMono: general d-step momentum-delay monotonicity for all d >= 1 and 0 <= m < 1
+#print axioms MomDelayMono.momDelayPhase_strictAnti
+#print axioms MomDelayMono.momDelayPhase_zero
+#print axioms MomDelayMono.momDelayPhase_unique_root
+#print axioms MomDelayMono.momDelayTheta_spec
+#print axioms MomDelayMono.momDelayTheta_eq_of_root
+#print axioms MomDelayMono.momDelayTheta_lt_bound
+#print axioms MomDelayMono.momDelayTheta_m0
+#print axioms MomDelayMono.momDelayTheta_strictAnti
+#print axioms MomDelayMono.momDelayGain_strictMono
+#print axioms MomDelayMono.momDelayEdge_strictAnti
+#print axioms MomDelayMono.momDelayEdge_m0
+#print axioms MomDelayMono.momDelayEdge_d1
+#print axioms MomDelayMono.momDelayEdge_lt_one_sub_m
+#print axioms MomDelayMono.momDelayEdge_upper_bound
+#print axioms MomDelayMono.momDelayEdge_char_poly_zero
+
+-- TailSeamGuard: pointwise tail-ratio gate, clamped seam-flux singularity & epoch quenching
+#print axioms TailSeamGuard.tailRatioGate_iff_mul
+#print axioms TailSeamGuard.tailRatio_rejects_cosine
+#print axioms TailSeamGuard.tailRatio_lower_bound_one
+#print axioms TailSeamGuard.tailRatioGate_excess_bound
+#print axioms TailSeamGuard.rawClampedFlux_nonpos
+#print axioms TailSeamGuard.rawClampedFlux_unbounded
+#print axioms TailSeamGuard.guardedFlux_zero_of_nonpos
+#print axioms TailSeamGuard.guardedFlux_le_of_mul_le
+#print axioms TailSeamGuard.guardedFlux_monotone_num
+#print axioms TailSeamGuard.disjoint_nonempty_card_le
+#print axioms TailSeamGuard.tailRatio_rejection_formal
+#print axioms TailSeamGuard.guardedFlux_ceiling_hyp
+
+-- ProvBell: typed provenance gate, zero-silent-failure verdicts & Bell(9) partition-null bounds
+#print axioms ProvBell.no_metaphor_to_obs_no_emp
+#print axioms ProvBell.no_unknown_to_obs_no_emp
+#print axioms ProvBell.no_metaphor_to_form_no_pf
+#print axioms ProvBell.no_unknown_to_form_no_pf
+#print axioms ProvBell.promo_obs_implies_emp
+#print axioms ProvBell.promotion_to_formal_implies_proof
+#print axioms ProvBell.fail_requires_reason
+#print axioms ProvBell.tombstoned_requires_reason
+#print axioms ProvBell.empty_reason_forces_pass
+#print axioms ProvBell.synthetic_mode_locks_weight_zero
+#print axioms ProvBell.stirling2_of_lt
+#print axioms ProvBell.stirling2_self
+#print axioms ProvBell.stirling2_one
+#print axioms ProvBell.bellNumber_nine
+#print axioms ProvBell.bonferroni_bell_nine_exact
+#print axioms ProvBell.bonferroni_bell9_bound
+#print axioms ProvBell.bell_nine_formal
+#print axioms ProvBell.partition_null_bound_hypothesis
+
+-- PredLift: matched-pair predictive lift algebra, clone rejection & permutation invariance
+#print axioms PredLift.totalLift_self_zero
+#print axioms PredLift.meanLift_self_zero
+#print axioms PredLift.totalLift_antisymm
+#print axioms PredLift.totalLift_trans
+#print axioms PredLift.paired_sign_flip_cancels
+#print axioms PredLift.totalLift_nonneg_of_pointwise
+#print axioms PredLift.meanLift_pos_of_strict_dominance
+#print axioms PredLift.totalLift_shift_invariant
+#print axioms PredLift.meanLift_shift_invariant
+#print axioms PredLift.totalLift_perm_invariant
+#print axioms PredLift.clone_fails_positive_gate
+#print axioms PredLift.gate_monotone_threshold
+#print axioms PredLift.meanLift_le_max_margin
+#print axioms PredLift.clone_rejection_formal
+#print axioms PredLift.empirical_lift_ceiling_hypothesis
+
+-- ConfEik: conformal metric scaling, radial Eikonal turning barriers & refractive contrast
+#print axioms ConfEik.conformalMetric_pos
+#print axioms ConfEik.conformalMetric_one
+#print axioms ConfEik.conformalMetric_comp
+#print axioms ConfEik.conformalMetric_inv_cancel
+#print axioms ConfEik.conformalMetric_ratio_invariant
+#print axioms ConfEik.radiallyAllowed_iff
+#print axioms ConfEik.turning_point_saturation
+#print axioms ConfEik.radiallyAllowed_mono_index
+#print axioms ConfEik.refractiveContrast_self
+#print axioms ConfEik.refractiveContrast_pos_of_lt
+#print axioms ConfEik.conformal_ratio_formal
+#print axioms ConfEik.refractive_contrast_hypothesis
+
+-- SpecConc: spectral energy concentration & leakage exchange bounds
+#print axioms SpecConc.concRatio_nonneg
+#print axioms SpecConc.concRatio_le_one
+#print axioms SpecConc.concRatio_add_leakRatio
+#print axioms SpecConc.concRatio_zero_leak
+#print axioms SpecConc.concRatio_zero_in
+#print axioms SpecConc.concRatio_ge_four_fifths_iff
+#print axioms SpecConc.leakRatio_le_one_fifth_of_conc
+#print axioms SpecConc.concRatio_mono_transfer
+#print axioms SpecConc.concRatio_scale_invariant
+#print axioms SpecConc.four_fifths_floor_formal
+#print axioms SpecConc.empirical_leakage_cap_hypothesis
+
+-- GaugeRatio: closed-loop gauge invariance, dimensionless ratio splits & subcritical Froude bounds
+#print axioms GaugeRatio.sum_gauge_coboundary_zero
+#print axioms GaugeRatio.loop_holonomy_gauge_invariant
+#print axioms GaugeRatio.loop_holonomy_zero_gauge
+#print axioms GaugeRatio.scale_ratio_invariant
+#print axioms GaugeRatio.invariant_split_ratio_two
+#print axioms GaugeRatio.froudeSq_nonneg
+#print axioms GaugeRatio.subcritical_iff
+#print axioms GaugeRatio.protocol_froude_subcritical
+#print axioms GaugeRatio.holonomy_gauge_formal
+#print axioms GaugeRatio.empirical_subcritical_hypothesis
