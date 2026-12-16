@@ -742,3 +742,27 @@ import GreatWorkLean
 #print axioms NivenX.mathlib_niven_via_repo
 #print axioms NivenX.cos_pi_fifth_irrational
 #print axioms NivenX.cos_pi_seventh_irrational
+
+-- StackBounds: open-system entropy balance, sublinear log growth, geometric wall,
+-- unique variance-minimizing mean, skew-symmetric zero-sum, SO(3) non-commutativity,
+-- and finite Kuratowski closure idempotence vs. threshold hinge non-idempotence
+#print axioms StackBounds.export_entropy_pos
+#print axioms StackBounds.scalar_norm_contract
+#print axioms StackBounds.prod_nonzero_iff
+#print axioms StackBounds.log_div_tendsto_zero
+#print axioms StackBounds.sublinear_cost_zero
+#print axioms StackBounds.geom_partial_sum_eq
+#print axioms StackBounds.geom_series_converges
+#print axioms StackBounds.unit_series_diverges
+#print axioms StackBounds.sqDev_parallel_axis
+#print axioms StackBounds.mean_minimizes_sqDev
+#print axioms StackBounds.mean_unique_minimizer
+#print axioms StackBounds.skew_bilinear_zero
+#print axioms StackBounds.rotX90_norm_sq
+#print axioms StackBounds.rotZ90_norm_sq
+#print axioms StackBounds.rot3d_noncomm
+#print axioms StackBounds.closure_idempotent
+#print axioms StackBounds.closure_union_sub
+#print axioms StackBounds.hinge_not_idempotent
+#print axioms StackBounds.variance_min_formal
+#print axioms StackBounds.empirical_stack_hyp
