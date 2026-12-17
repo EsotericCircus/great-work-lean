@@ -94,3 +94,5 @@ Every module in `great-work-lean` carries a named boundary or degenerate case so
 | `Ladder/SeventhRung` | Five moments fail for six packets | Raw threshold ticks 64 and 65 in the five-packet example | `six_collision`, `ppm_transition` | `pinned` |
 | `Ladder/EighthRung` | Sixth sums coincide for seven packets | Seventh sums differ | `seven_collision` | `pinned` |
 | `Ladder/NinthRung` | Seven moments fail for eight packets | Eighth sums differ by 9686476800 | `eight_collision` | `pinned` |
+| `MidyBlockSum` | `1/21` split in halves gives `047 + 619 = 666` (fails); split in thirds gives `04 + 76 + 19 = 99` (passes, with `gcd 21 99 = 3`) | `999 ∤ 666` vs `99 ∣ 99` | `halves_21_fails` / `thirds_21_passes` | `exact` |
+| `MidyBlockSum` | `1/4 = 0.(02)` in base 3: the criterion holds although `ν₂ 4 > ν₂ 2`, so the valuation test needs a `p = 2` term | `4 ∣ 1 + 3` and `¬ ν₂ 4 ≤ ν₂ 2` | `naive_valuation_fails` / `valuation_iff` | `exact` |

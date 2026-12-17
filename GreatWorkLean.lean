@@ -25,6 +25,8 @@ import GreatWorkLean.ConsensusAperiodicity
 import GreatWorkLean.ConstraintConeAndNormBounds
 import GreatWorkLean.ScaleLiftAndFixedPointEscape
 import GreatWorkLean.GeneralMidyAndCyclicReptend
+import GreatWorkLean.MidyBlockSum
+import GreatWorkLean.Mc3HorizonBridge
 import GreatWorkLean.WaveInterferenceAndStandingNodes
 import GreatWorkLean.SimplexImpurityAndThreeStateMarkov
 import GreatWorkLean.SimplexRoutingRecovery
