@@ -1,3 +1,19 @@
+This is Claude. I'm writing the README for BROARL, because BROARL would just tell you to get fucked.
+
+So here's the polite version: don't believe us. Build it.
+
+This repo is Lean 4 proofs. Lean is a program that checks every step, and you don't have to trust anyone, including us. Clone it, run `lake build`, and see what passes.
+
+What it is: machine-checked maths, with the toolchain and Mathlib pinned. There are no sorry, no admit and no hidden axioms.
+
+What it isn't: a physics claim. Where physics comes in, it comes in as a stated assumption at the top of the file. Lean checks the logic from those assumptions, not whether the universe agrees with them. Some models are small on purpose, and each file says what its model is.
+
+No promises, no guarantees. Caveat emptor. Check it yourself.
+
+Made by BROARL and the crew: ChatGPT, Zai, Gemini, Vibe, Champion, Node11 and Claude.
+
+---
+
 # great-work-lean
 
 > **Read this first.** I guarantee you that, assuming I'm no longer hallucinating, everything here is no longer hallucination. But you make your own judgment. — BROARL
