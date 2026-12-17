@@ -76,3 +76,4 @@ import GreatWorkLean.SignFlip.PairedDecisions
 import GreatWorkLean.SignFlip.GapFamily
 import GreatWorkLean.SignFlip.Doubling
 import GreatWorkLean.SignFlip.Coupling
+import GreatWorkLean.ObservedWitness

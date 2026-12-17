@@ -715,3 +715,8 @@
 'MultiCusum.dilution_witness_4d' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MultiCusum.multi_cusum_formal_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MultiCusum.multi_cusum_hyp_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Observation.verified_iff_hash_match' depends on axioms: [propext]
+'Observation.stale_ne_verified' depends on axioms: [propext]
+'Observation.none_ne_verified' depends on axioms: [propext]
+'Observation.empty_hash_inadmissible' depends on axioms: [propext]
+'Observation.witness_injective' depends on axioms: [propext]

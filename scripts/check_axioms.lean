@@ -839,3 +839,13 @@ import GreatWorkLean
 #print axioms MultiCusum.dilution_witness_4d
 #print axioms MultiCusum.multi_cusum_formal_gate
 #print axioms MultiCusum.multi_cusum_hyp_gate
+
+-- Observation: measurement witness carrying the run as data (claim, output
+-- hash, seat provenance, timestamp) with a total 4-valued integrity verdict,
+-- soundness of .verified, no promotion from stale or unrecomputed records,
+-- the empty-fingerprint boundary, and witness canonicity (issue #31)
+#print axioms Observation.verified_iff_hash_match
+#print axioms Observation.stale_ne_verified
+#print axioms Observation.none_ne_verified
+#print axioms Observation.empty_hash_inadmissible
+#print axioms Observation.witness_injective
