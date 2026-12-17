@@ -839,3 +839,21 @@ import GreatWorkLean
 #print axioms MultiCusum.dilution_witness_4d
 #print axioms MultiCusum.multi_cusum_formal_gate
 #print axioms MultiCusum.multi_cusum_hyp_gate
+
+#print axioms MidyBlock.block_sum_iff
+#print axioms MidyBlock.block_sum_of_coprime
+#print axioms MidyBlock.valuation_iff
+#print axioms MidyBlock.halves_21_sum
+#print axioms MidyBlock.halves_21_fails
+#print axioms MidyBlock.thirds_21_sum
+#print axioms MidyBlock.thirds_21_passes
+#print axioms MidyBlock.base3_4_sum
+#print axioms MidyBlock.naive_valuation_fails
+#print axioms MidyBlock.sixths_7_sum
+#print axioms MidyBlock.quarters_73_sum
+#print axioms Mc3Horizon.power_scale
+#print axioms Mc3Horizon.entropy_per_crossing
+#print axioms Mc3Horizon.rate_ratio
+#print axioms Mc3Horizon.bekenstein_at_horizon
+#print axioms Mc3Horizon.capacity_length_cancels
+#print axioms Mc3Horizon.flux_le_density_mul_c

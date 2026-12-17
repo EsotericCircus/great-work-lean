@@ -24,6 +24,8 @@ A grab-bag of clean, well-scoped Lean 4 (`v4.36.0`) formalization targets and ve
 
 *(Completed in `v0.5.6`: `CostTraceComposition` fulfills the multi-step `CostModel` trace erasure-ledger target above.)*
 
+*(Completed on branch `toybox-midy-mc3`: `MidyBlockSum` formalizes the Midy block-sum criterion (`block_sum_iff`) and its valuation form including the `p = 2` case (`valuation_iff`). Known results, see `BRIDGE.md` for credits.)*
+
 ## Contributor PR Checklist
 
 Before opening a PR against `main`:
