@@ -839,3 +839,26 @@ import GreatWorkLean
 #print axioms MultiCusum.dilution_witness_4d
 #print axioms MultiCusum.multi_cusum_formal_gate
 #print axioms MultiCusum.multi_cusum_hyp_gate
+
+-- NivenCheb: monic Lucas-Chebyshev polynomials C_m(2 cos θ) = 2 cos(m θ) & algebraic-integer root
+#print axioms NivenCheb.twiceCheb_zero
+#print axioms NivenCheb.twiceCheb_one
+#print axioms NivenCheb.twiceCheb_three_eq
+#print axioms NivenCheb.twiceCheb_four_eq
+#print axioms NivenCheb.twiceCheb_natDegree
+#print axioms NivenCheb.twiceCheb_monic
+#print axioms NivenCheb.twiceCheb_eval_two_cos
+#print axioms NivenCheb.twiceCos_isIntegral_root
+#print axioms NivenCheb.cheb_bridge_formal_gate
+
+-- AuditLedger: polymorphic arbitrary-index hash-chain tamper detection, length-tagged
+-- truncation defense, and global replay/revocation uniqueness across arbitrary traces
+#print axioms AuditLedger.chainFold_append
+#print axioms AuditLedger.chainFold_inj_init
+#print axioms AuditLedger.chainFold_tamper_at
+#print axioms AuditLedger.taggedChain_len_eq
+#print axioms AuditLedger.taggedChain_tamper
+#print axioms AuditLedger.accept_strict_mono_card
+#print axioms AuditLedger.accept_unique_trace_idx
+#print axioms AuditLedger.revoke_blocks_trace
+#print axioms AuditLedger.audit_ledger_formal_gate
