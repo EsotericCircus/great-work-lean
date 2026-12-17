@@ -852,3 +852,8 @@
 'Mc3Horizon.bekenstein_at_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Mc3Horizon.capacity_length_cancels' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Mc3Horizon.flux_le_density_mul_c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Observation.verified_iff_hash_match' depends on axioms: [propext]
+'Observation.stale_ne_verified' depends on axioms: [propext]
+'Observation.none_ne_verified' depends on axioms: [propext]
+'Observation.empty_hash_inadmissible' depends on axioms: [propext]
+'Observation.witness_injective' depends on axioms: [propext]

@@ -982,3 +982,12 @@ import GreatWorkLean
 #print axioms Mc3Horizon.bekenstein_at_horizon
 #print axioms Mc3Horizon.capacity_length_cancels
 #print axioms Mc3Horizon.flux_le_density_mul_c
+-- Observation: measurement witness carrying the run as data (claim, output
+-- hash, seat provenance, timestamp) with a total 4-valued integrity verdict,
+-- soundness of .verified, no promotion from stale or unrecomputed records,
+-- the empty-fingerprint boundary, and witness canonicity (issue #31)
+#print axioms Observation.verified_iff_hash_match
+#print axioms Observation.stale_ne_verified
+#print axioms Observation.none_ne_verified
+#print axioms Observation.empty_hash_inadmissible
+#print axioms Observation.witness_injective
