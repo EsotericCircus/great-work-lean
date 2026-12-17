@@ -343,6 +343,43 @@ class TestParityFixtures(unittest.TestCase):
         self.assertEqual(p * p + q * q, Fraction(1))
         self.assertNotIn(q / p, {Fraction(-1), Fraction(0), Fraction(1)})
 
+    def test_twice_chebyshev_recurrence_identities(self) -> None:
+        # NivenChebyshevBridge.lean: C_0 = 2, C_1 = x, C_{m+2} = x * C_{m+1} - C_m
+        def twice_cheb(m: int, x: Fraction) -> Fraction:
+            if m == 0:
+                return Fraction(2)
+            if m == 1:
+                return x
+            c0, c1 = Fraction(2), x
+            for _ in range(2, m + 1):
+                c0, c1 = c1, x * c1 - c0
+            return c1
+
+        for num in range(-4, 5):
+            x = Fraction(num, 3)
+            self.assertEqual(twice_cheb(3, x), x**3 - 3 * x)
+            self.assertEqual(twice_cheb(4, x), x**4 - 4 * x**2 + 2)
+        # 2 * cos(pi/3) = 1 solves C_3(x) = -2
+        self.assertEqual(twice_cheb(3, Fraction(1)), Fraction(-2))
+
+    def test_tagged_chain_tamper_and_truncation(self) -> None:
+        # AuditChainAndNonceSoundness.lean: injective SHA-256 taggedChain detects any edit or drop
+        def step_hash(prev: str, payload: str) -> str:
+            return hashlib.sha256(f"{prev}|{payload}".encode("utf-8")).hexdigest()
+
+        def tagged_chain(init: str, xs: list[str]) -> tuple[int, str]:
+            acc = init
+            for item in xs:
+                acc = step_hash(acc, item)
+            return len(xs), acc
+
+        init = "0" * 64
+        base = ["ev0", "ev1", "ev2", "ev3"]
+        edited = ["ev0", "ev1_tampered", "ev2", "ev3"]
+        dropped = ["ev0", "ev2", "ev3"]
+        self.assertNotEqual(tagged_chain(init, base), tagged_chain(init, edited))
+        self.assertNotEqual(tagged_chain(init, base), tagged_chain(init, dropped))
+
 
 def main() -> int:
     suite = unittest.defaultTestLoader.loadTestsFromTestCase(TestParityFixtures)

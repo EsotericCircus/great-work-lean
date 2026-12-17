@@ -85,5 +85,14 @@ Every module in `great-work-lean` carries a named boundary or degenerate case so
 | `NivenSineTheorem` | All five Niven sine rationals `{-1, -1/2, 0, 1/2, 1}` are attained (`-π/2, -π/6, 0, π/6, π/2`), while `sin (π/5), sin (π/12) ∉ ℚ` | `sin(π/5) ∉ ℚ ∧ sin(π/12) ∉ ℚ` | `niven_sin_witness_table` / `niven_sin_pi_fifth_irrat` | `exact` |
 | `NivenTangentTheorem` | All three Niven tangent rationals `{-1, 0, 1}` are attained (`-π/4, 0, π/4`), while `tan (π/6), tan (π/5) ∉ ℚ` (`q² ≠ 3` & `3q² ≠ 1`) | `tan(π/6) ∉ ℚ ∧ tan(π/5) ∉ ℚ` | `niven_tan_witness_table` / `niven_tan_pi_sixth_irrat` | `exact` |
 | `NivenCardinalPoles` | Only the 4 cardinal poles `{(±1,0), (0,±1)}` have both rational circle coords and rational angle; `(3/5, 4/5)` cannot occur at any `jπ/n` | `(3/5)² + (4/5)² = 1` yet `θ/π ∉ ℚ` | `pythagorean_345_angle_irrat` / `niven_cardinal_poles_iff` | `exact` |
+| `NivenChebyshevBridge` | `twiceCheb 3 = X³ - 3X` and `twiceCheb 4 = X⁴ - 4X² + 2` are monic in `ℤ[X]`, and `2 cos(jπ/n)` annihilates `twiceCheb n - (±2)` | `P.Monic ∧ aeval (2 cos(jπ/n)) P = 0` | `twiceCheb_three_eq` / `twiceCos_isIntegral_root` | `exact` |
+| `AuditChainAndNonceSoundness` | Differing equal-length lists at any index `k` or unequal lengths (`taggedChain`) change final digest; accepted nonce increments `used.card` and never repeats in `Trace` | `taggedChain_tamper`; `accept_unique_trace_idx` | `chainFold_tamper_at` / `accept_unique_trace_idx` | `exact` |
+| `Ladder/InterfaceTest` | Same marginal counts, distinct independence | A shared reading cannot decide independence | `shared_reading_insufficient` | `pinned` |
+| `Ladder/DeepTime` | Matching curves, oldest ages 4 and 5 | No decoder for the oldest age from those curves | `no_oldest_from_curves` | `pinned` |
+| `Ladder/FifthRung` | Five flashes with identical pair counts | Three-point counts separate them | `pairs_blind_five`, `triple_reads_five` | `pinned` |
+| `Ladder/SixthRung` | Same fourth sum, exchanged halves | Split at age 10 | `split_distinguishes` | `pinned` |
+| `Ladder/SeventhRung` | Five moments fail for six packets | Raw threshold ticks 64 and 65 in the five-packet example | `six_collision`, `ppm_transition` | `pinned` |
+| `Ladder/EighthRung` | Sixth sums coincide for seven packets | Seventh sums differ | `seven_collision` | `pinned` |
+| `Ladder/NinthRung` | Seven moments fail for eight packets | Eighth sums differ by 9686476800 | `eight_collision` | `pinned` |
 | `MidyBlockSum` | `1/21` split in halves gives `047 + 619 = 666` (fails); split in thirds gives `04 + 76 + 19 = 99` (passes, with `gcd 21 99 = 3`) | `999 ∤ 666` vs `99 ∣ 99` | `halves_21_fails` / `thirds_21_passes` | `exact` |
 | `MidyBlockSum` | `1/4 = 0.(02)` in base 3: the criterion holds although `ν₂ 4 > ν₂ 2`, so the valuation test needs a `p = 2` term | `4 ∣ 1 + 3` and `¬ ν₂ 4 ≤ ν₂ 2` | `naive_valuation_fails` / `valuation_iff` | `exact` |
