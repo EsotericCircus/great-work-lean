@@ -380,6 +380,65 @@ class TestParityFixtures(unittest.TestCase):
         self.assertNotEqual(tagged_chain(init, base), tagged_chain(init, edited))
         self.assertNotEqual(tagged_chain(init, base), tagged_chain(init, dropped))
 
+    def test_observed_witness_integrity_verdicts(self) -> None:
+        # ObservedWitness.lean: 4-valued non-vacuous integrity verdict
+        def verify_obs(output_hash: str, seat: str, run_at: str, recomputed: str | None) -> str:
+            if output_hash == "":
+                return "inadmissible"
+            if seat == "" or run_at == "":
+                return "unprovenanced"
+            if recomputed is None:
+                return "inadmissible"
+            return "verified" if recomputed == output_hash else "stale"
+
+        self.assertEqual(verify_obs("", "Node11", "2026-12-17", ""), "inadmissible")
+        self.assertEqual(verify_obs("abc", "", "2026-12-17", "abc"), "unprovenanced")
+        self.assertEqual(verify_obs("abc", "Node11", "2026-12-17", None), "inadmissible")
+        self.assertEqual(verify_obs("abc", "Node11", "2026-12-17", "def"), "stale")
+        self.assertEqual(verify_obs("abc", "Node11", "2026-12-17", "abc"), "verified")
+
+    def test_ladder_seventh_ninth_rung_and_pte_collisions(self) -> None:
+        # Ladder/SeventhRung, EighthRung, NinthRung, DeepTime exact rational parity
+        a_cen = [-51, -33, -24, 7, 13, 38, 50]
+        b_cen = [-50, -38, -13, -7, 24, 33, 51]
+        for k in range(1, 7):
+            self.assertEqual(sum(x**k for x in a_cen), sum(x**k for x in b_cen))
+        p7_a = sum(x**7 for x in a_cen)
+        p7_b = sum(x**7 for x in b_cen)
+        self.assertEqual(p7_a, -48886437600)
+        self.assertEqual(p7_b, 48886437600)
+
+        # 14th-moment variance gap: equal mixture vs K=0 cancels through order 13, splits at 14
+        k_a = Fraction(p7_a, 7)
+        a_mom14 = Fraction(sum(x**14 for x in a_cen), 7)
+        b_mom14 = Fraction(sum(x**14 for x in b_cen), 7)
+        self.assertEqual(a_mom14, b_mom14)
+
+        # Polynomial H(x) = x^7 - 4214 x^5 + 4716649 x^3 - 1218798036 x = K
+        for x in a_cen:
+            self.assertEqual(x**7 - 4214 * x**5 + 4716649 * x**3 - 1218798036 * x, k_a)
+        self.assertEqual(k_a * k_a, 48773138392218240000)
+
+        # NinthRung.lean 10^-6 receiver crossover between t=113 and t=114
+        def midpoint(s: int) -> int:
+            return 7 * s**7 + 21 * 8428 * s**5 + 35 * 16648996 * s**3 + 7 * 37719739588 * s
+
+        def disjoint(t: int) -> bool:
+            m = midpoint(52 + t)
+            return 1000001 * (m - 48886437600) < 999999 * (m + 48886437600)
+
+        self.assertTrue(disjoint(113))
+        self.assertFalse(disjoint(114))
+        self.assertEqual(sum((52 + 113 + x) ** 7 for x in a_cen), midpoint(52 + 113) - 48886437600)
+        self.assertEqual(sum((52 + 113 + x) ** 7 for x in b_cen), midpoint(52 + 113) + 48886437600)
+
+        # EighthRung / NinthRung 8-flash PTE collision (mean 26): matches 1..7, splits at 8
+        a10 = [x - 26 for x in (2, 3, 12, 21, 31, 40, 49, 50)]
+        b10 = [x - 26 for x in (1, 5, 10, 24, 28, 42, 47, 51)]
+        for k in range(1, 8):
+            self.assertEqual(sum(x**k for x in a10), sum(x**k for x in b10))
+        self.assertEqual(sum(x**8 for x in b10) - sum(x**8 for x in a10), 9686476800)
+
 
 def main() -> int:
     suite = unittest.defaultTestLoader.loadTestsFromTestCase(TestParityFixtures)
