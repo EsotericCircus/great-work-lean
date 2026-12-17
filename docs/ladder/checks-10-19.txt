@@ -1,0 +1,748 @@
+=== Tenth rung ===
+
+Python output
+SymPy 1.14.0
+Raw sums [208, 8060, 347464, 15713636, 730337608, 34538543780, 1652662609624, 79740174454916] [208, 8060, 347464, 15713636, 730337608, 34538543780, 1652662609624, 79749860931716]
+Factors (1, 2, 3, 5, 7, 8, 11, 13) product 240240
+Centered sums [0, 2652, 0, 1301316, 0, 693368052, 0, 379724958276] K 1493049600
+Centered sums [0, 2652, 0, 1301316, 0, 693368052, 0, 389411435076] K 282240000
+1 ppm crossover 31.791702032614000454497289019058051808716096344732
+Critical y, H 95.005051255192508 -2968940385.8694976
+Critical y, H 345.70491378471368 533592983.49127612
+Critical y, H 553.79003496009381 -1597218125.5592785
+All integral magnitude tuples [(2, 16, 21, 25), (5, 14, 23, 24)]
+Blend minus midpoint [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 366514971863040000]
+Next histories (2, 18, 42, 66, 113, 116, 169, 175, 199) (1, 25, 31, 84, 87, 134, 158, 182, 198)
+Next differences [0, 0, 0, 0, 0, 0, 0, 0, 30396825300441600]
+Blind periods [1, 2, 3, 4, 5, 7, 8, 11, 13]
+Period 2 [(0, 4), (1, 4)] [(0, 4), (1, 4)]
+Period 7 [(0, 2), (1, 1), (2, 1), (3, 2), (5, 2)] [(0, 2), (1, 1), (2, 1), (3, 2), (5, 2)]
+Period 14 [(2, 1), (3, 2), (7, 2), (8, 1), (12, 2)] [(0, 2), (1, 1), (5, 2), (9, 1), (10, 2)]
+Decoder, swapping, independent draws and random offsets passed
+swirl raw, R2, R4, R6, total 0 8/3 -4 7/3 1
+z times swirl raw, R2, R4, R6, total -66/5 8 -28 171/5 1
+curl of swirl raw, R2, R4, R6, total 18/5 -8/3 76/15 -5 1
+outward raw, R2, R4, R6, total 762/41 -856/369 3668/369 -9301/369 1
+reversed raw, R2, R4, R6, total 762/41 -856/369 3668/369 -9301/369 1
+All checks passed
+
+=== Eleventh rung ===
+
+Python output
+SymPy 1.14.0
+(2, 18, 42, 66, 113, 116, 169, 175, 199) centered sums [9, 0, 41460, 0, 300563268, 0, 2456860981380, 0, 21423999539892228, 15198412650220800] raw ninth 762638838114473226000
+Odd triple moments [0, 0, 0, 0, 861243383512512000]
+(1, 25, 31, 84, 87, 134, 158, 182, 198) centered sums [9, 0, 41460, 0, 300563268, 0, 2456860981380, 0, 21423999539892228, -15198412650220800] raw ninth 762608441289172784400
+Odd triple moments [0, 0, 0, 0, -861243383512512000]
+1 ppm crossover 73.10522985009552689570710982244956746245
+Extremum 14.50780645730044 1712643606067034.9707
+Extremum 46.62749636729630 -3684515949942084.9631
+Extremum 72.12131737391787 1978836872523068.1000
+Extremum 92.39723506631153 -8601664449530353.1576
+Blend gap at order 18 2851749964029526438596157440000
+Next histories [6, 7, 134, 183, 243, 385, 445, 494, 621, 622] [1, 13, 126, 214, 215, 413, 414, 502, 615, 627]
+Period 14 [(0, 1), (1, 2), (2, 1), (3, 1), (4, 2), (7, 1), (10, 1)] [(0, 2), (1, 1), (2, 1), (3, 2), (4, 1), (8, 1), (11, 1)] accuracy and bits (13/18, 0.27669166618589586)
+Three draws without origin, accuracy and bits (97/162, 0.06603151112107086)
+All 14 offsets checked. T(1,4), T(3,4) 6 2
+All 14 offsets checked. T(1,4), T(3,4) 2 6
+Period 63 [(2, 1), (3, 1), (10, 1), (18, 1), (42, 1), (43, 1), (49, 1), (50, 1), (53, 1)] [(1, 1), (8, 1), (9, 1), (21, 1), (24, 1), (25, 1), (31, 1), (32, 1), (56, 1)] accuracy and bits (1, 1.0)
+Three draws without origin, accuracy and bits (343/486, 0.36803117271486185)
+All 63 offsets checked. T(1,4), T(3,4) 1 0
+All 63 offsets checked. T(1,4), T(3,4) 0 1
+Ray at half radial speed 59123/65536
+Outward raw, four corrections and F in units of pi: [-24, -16/3, 24, -320/9, 392/9, 8/3]
+Reversed raw, four corrections and F in units of pi: [24, 16/3, -24, 320/9, -392/9, -8/3]
+Pure electric raw, four corrections and F in units of pi: [0, 0, 0, 0, 0, 0]
+Balanced raw, four corrections and F in units of pi: [-16/3, -8/3, 32/3, -88/9, 64/9, 0]
+All tests passed
+
+=== Twelfth rung ===
+
+Python output
+SymPy 1.14.0
+Ages (6, 7, 134, 183, 243, 385, 445, 494, 621, 622) raw tenth 18439376104421385936284941950 centered sums [10, 0, 487430, 0, 38503448198, 0, 3460188595985990, 0, 322160072270221644038, 0, 30313074827182575330110150]
+Ages (1, 13, 126, 214, 215, 413, 414, 502, 615, 627) raw tenth 18439432977148422016376077950 centered sums [10, 0, 487430, 0, 38503448198, 0, 3460188595985990, 0, 322160072270221644038, 0, 30369947554218655421246150]
+1 ppm crossover 26.90984138913588422319407218094383576404
+Critical squared age and H 9900.1879051478095955 30749144718496970028244.851
+Critical squared age and H 25366.118819961789614 19444485621526992399456.420
+Critical squared age and H 65147.293746654952446 106743084988586461038629.56
+Critical squared age and H 94558.399528235448345 25019361764243432260981.964
+Integer keys 25060081721896298246400 30747354425504307360000
+Blend gap at 20 8086267701301188369818671800955164426240000
+Relative timestamps (1, -1) means of tenth powers 706952658505042287558853420 706964033050449503577080620 gap 11374545407216018227200
+Relative timestamps (2, -1, -1) means of tenth powers 241847398574339822370616090428 241853233716133724187966644028 gap 5835141793901817350553600
+Joint period 14 [(1, 1), (4, 1), (5, 2), (6, 2), (7, 2), (8, 1), (11, 1)] [(0, 1), (1, 1), (4, 1), (5, 1), (7, 1), (8, 1), (11, 1), (12, 1), (13, 2)]
+Calibrated single, unknown phase pairs and triples [(7/10, 0.32451124978365314), (29/50, 0.027557693444200847), (313/500, 0.09385678737456703)]
+Maximum shared distinct events and shifts 8 [7]
+Joint period 63 [(4, 1), (6, 1), (7, 2), (8, 1), (53, 1), (54, 2), (55, 1), (57, 1)] [(0, 1), (1, 1), (13, 1), (25, 1), (26, 1), (35, 1), (36, 1), (48, 1), (60, 1), (61, 1)]
+Calibrated single, unknown phase pairs and triples [(1, 1.0), (19/25, 0.37083059424114667), (221/250, 0.6627383922701156)]
+Maximum shared distinct events and shifts 4 [6, 7, 56, 57]
+Without replacement 2 (71/90, 0.43157205004364996)
+Without replacement 3 (37/40, 0.7935758338902752)
+Ambiguous at 0 errors: [7, 54, 55, 57]
+Ambiguous at 1 errors: [4, 7, 19, 54, 55, 57]
+Ambiguous at 2 errors: [4, 6, 7, 19, 20, 54, 55, 57]
+Ambiguous at 3 errors: [4, 6, 7, 7, 19, 20, 29, 54, 55, 57]
+Integer successors [6, 7, 134, 183, 203, 243, 328, 416, 417, 494, 616, 621, 622, 704, 817, 829] [1, 13, 126, 208, 209, 214, 336, 413, 414, 502, 587, 627, 647, 696, 823, 824] gap 126371199474169962504192000
+Centered degree eleven x**11 - 11*x**9 + 44*x**7 - 77*x**5 + 55*x**3 - 11*x
+Eleven real ages, raw power sums [[33, 121, 495, 2145, 9603, 43879, 203313, 951665, 4489155, 21305691, 101618264], [33, 121, 495, 2145, 9603, 43879, 203313, 951665, 4489155, 21305691, 101618242]]
+swirl raw, R2, R4, R6, R8, total 11/6 8/3 -4 7/3 -11/6 1
+z times swirl raw, R2, R4, R6, R8, total 143/10 8 -28 171/5 -55/2 1
+curl of swirl raw, R2, R4, R6, R8, total -11/6 -8/3 76/15 -5 163/30 1
+outward raw, R2, R4, R6, R8, total -23617/738 -856/369 3668/369 -9301/369 37333/738 1
+reversed raw, R2, R4, R6, R8, total -23617/738 -856/369 3668/369 -9301/369 37333/738 1
+All checks passed
+
+=== Thirteenth rung ===
+
+Python output
+SymPy 1.14.0
+Integer road (6, 7, 134, 183, 203, 243, 328, 416, 417, 494, 616, 621, 622, 704, 817, 829) (1, 13, 126, 208, 209, 214, 336, 413, 414, 502, 587, 627, 647, 696, 823, 824)
+Centered sums G [16, 0, 1097080, 0, 135553765576, 0, 20118481226800840, 0, 3205981346421683587336, 0, 525122543099426434086627400, 63185599737084981252096000]
+Half-gap ppm at t=0 0.23188230553852351
+Unwrapped triple moment difference 16159717132759483955223552000
+Midpoint constant -2247896357112596853504847504195584 real roots 14. Positive constant replacement has 16 real roots and matches through 15.
+Cycle 14 calibrated (3/4, 0.4056390622295664) overlap 16 [7]
+Triple distinct False accuracy, bits (1/2, 0.0)
+Triple distinct True accuracy, bits (1/2, 0.0)
+Largest ambiguous record [0, 1, 3, 4, 4, 5, 5, 5, 6, 6, 6, 7, 7, 8, 10, 11]
+Cycle 63 calibrated (15/16, 0.875) overlap 8 [34, 52, 56, 57]
+Triple distinct False accuracy, bits (343/512, 0.23457093982660368)
+Triple distinct True accuracy, bits (99/140, 0.2984133350303254)
+Largest ambiguous record [6, 7, 8, 10, 11, 13, 14, 14, 15, 19, 29, 38, 54, 55, 57, 61]
+Cycle 72 calibrated (1, 1.0) overlap 9 [8]
+Triple distinct False accuracy, bits (2753/4096, 0.27769289482924914)
+Triple distinct True accuracy, bits (159/224, 0.35210860864775057)
+Largest ambiguous record [0, 1, 6, 6, 7, 25, 27, 37, 39, 40, 56, 56, 59, 62, 62]
+Cycle 90 calibrated (1, 1.0) overlap 6 [10, 22, 27, 29, 43, 68, 80]
+Triple distinct False accuracy, bits (761/1024, 0.40425533791459906)
+Triple distinct True accuracy, bits (223/280, 0.520701647599476)
+Largest ambiguous record [3, 3, 4, 6, 7, 7, 18, 19, 23, 24, 26, 44, 44, 56, 57, 81]
+Real raw sums [11, 33, 121, 495, 2145, 9603, 43879, 203313, 951665, 4489155, 21305691, 101618242]
+Real raw sums [11, 33, 121, 495, 2145, 9603, 43879, 203313, 951665, 4489155, 21305691, 101618264]
+Real half-gap ppm 0.10824826913723856 mixture normalized gap at order 22 = 1
+Ages plus [1.0361426054745866, 1.1432641339678549, 1.5525319237898596, 1.8398861808576037, 2.5284821289811457, 2.9048361683525155, 3.654135926634843, 4.0, 4.572106189485575, 4.7776708973098465, 4.99094384514617]
+Closest pair sums (4, 9) (6, 6) delta 0.002118826978694069245 0.002118826978694069245 jitter threshold 0.00052970674467351731
+Accuracy for exact triples with replacement 211/242
+Subdivisions 1 calibrated 6/11 unknown integer-bin shift overlap 10
+Subdivisions 2 calibrated 1/2 unknown integer-bin shift overlap 11
+Subdivisions 3 calibrated 17/22 unknown integer-bin shift overlap 10
+Subdivisions 4 calibrated 15/22 unknown integer-bin shift overlap 8
+Subdivisions 10 calibrated 10/11 unknown integer-bin shift overlap 6
+Subdivisions 16 calibrated 1 unknown integer-bin shift overlap 6
+Subdivisions 64 calibrated 1 unknown integer-bin shift overlap 4
+Subdivisions 128 calibrated 1 unknown integer-bin shift overlap 3
+Subdivisions 512 calibrated 1 unknown integer-bin shift overlap 2
+Next twelfth gaps 809283534716112648192000 24
+Half-speed ray 488293/524288
+Outward raw, five corrections and F in units of pi: [152/5, -16/3, 24, -320/9, 392/9, -272/5, 8/3]
+Reversed raw, five corrections and F in units of pi: [-152/5, 16/3, -24, 320/9, -392/9, 272/5, -8/3]
+Pure electric raw, five corrections and F in units of pi: [0, 0, 0, 0, 0, 0, 0]
+Balanced raw, five corrections and F in units of pi: [8/5, -8/3, 32/3, -88/9, 64/9, -104/15, 0]
+All tests passed
+
+=== Fourteenth rung ===
+
+Python output
+SymPy 1.14.0
+Centered sums [12, 0, 140262, 0, 2465942310, 0, 48071042984982, 0, 977438238856173510, 0, 20339203761061001581302, 0, 429961621693438341679699110] [12, 0, 140262, 0, 2465942310, 0, 48071042984982, 0, 977438238856173510, 0, 20339203761061001581302, 0, 429152338158722229031507110]
+integer midpoint real count 12, normalized blend gap at 24 1137048332573967892108781711730137432064000000
+integer (1, -1) normalized contrast 134880589119352108032000
+integer (2, -1, -1) normalized contrast 276370327105552469357568000
+integer raw sums 1248078580118857640979945277350 1248077770835322924867297085350 initial ppm 0.3242118765544298
+continuous midpoint real count 12, normalized blend gap at 24 1
+continuous (1, -1) normalized contrast 4
+continuous (2, -1, -1) normalized contrast 8196
+continuous raw sums 530895144 530895120 initial ppm 0.02260333402341312
+Integer-road midpoint constant 129730782268211465017600 between squares of 360181596237 and 360181596238
+Individually blind periods [2, 3, 4, 5, 6, 7, 8, 9, 11, 13, 17, 19, 23, 29, 31]
+Blind pairs giving overlap <= 2 [(11, 31, 341), (13, 31, 403), (17, 31, 527), (19, 23, 437), (19, 29, 551), (19, 31, 589), (23, 29, 667), (23, 31, 713), (29, 31, 899)]
+Cycle 38 known origin (1, 1.0) B 12
+Distinct False two, three [(1/2, 0.0), (1/2, 0.0)]
+Distinct True two, three [(1/2, 0.0), (1/2, 0.0)]
+Example aligned overlap 19 [1, 10, 12, 13, 15, 16, 22, 23, 25, 26, 28, 37] ambiguous at 0 substitutions [1, 10, 12, 13, 15, 16, 22, 23, 25, 26, 28, 37]
+Cycle 63 known origin (11/12, 0.8333333333333334) B 6
+Distinct False two, three [(11/16, 0.23400662666170094), (467/576, 0.5413733476137279)]
+Distinct True two, three [(31/44, 0.2552799563582192), (93/110, 0.632122940877778)]
+Example aligned overlap 18 [1, 3, 12, 24, 28, 49] ambiguous at 3 substitutions [1, 3, 4, 9, 12, 13, 16, 24, 25, 27, 28, 49]
+Cycle 90 known origin (11/12, 0.8333333333333334) B 4
+Distinct False two, three [(107/144, 0.40394240332092174), (173/192, 0.7558410609803674)]
+Distinct True two, three [(101/132, 0.4542492422931231), (52/55, 0.873752556769012)]
+Example aligned overlap 6 [9, 12, 25, 33] ambiguous at 4 substitutions [1, 1, 9, 10, 12, 13, 21, 22, 25, 33, 33, 34]
+Cycle 119 known origin (1, 1.0) B 3
+Distinct False two, three [(119/144, 0.5986774309595774), (547/576, 0.8805381945304259)]
+Distinct True two, three [(113/132, 0.6531026519559027), (54/55, 0.956773749980332)]
+Example aligned overlap 3 [1, 11, 65] ambiguous at 4 substitutions [0, 1, 7, 9, 11, 12, 25, 34, 38, 41, 65]
+Cycle 341 known origin (1, 1.0) B 2
+Distinct False two, three [(127/144, 0.7376775172859906), (563/576, 0.9483082682103865)]
+Distinct True two, three [(11/12, 0.8047391097665352), (1, 1.0)]
+Example aligned overlap 6 [12, 279] ambiguous at 5 substitutions [1, 10, 12, 25, 37, 64, 66, 91, 111, 123, 130, 279]
+Cycle 437 known origin (1, 1.0) B 2
+Distinct False two, three [(8/9, 0.7672932291366185), (47/48, 0.9557121961730436)]
+Distinct True two, three [(61/66, 0.8370471590581292), (1, 1.0)]
+Example aligned overlap 6 [12, 279] ambiguous at 5 substitutions [1, 10, 12, 25, 37, 64, 66, 91, 111, 123, 130, 279]
+Triple witnesses [(174, 238, 303), (213, 25, 279)]
+Triple witnesses []
+Cross differences 144 minimum spacing 0.001326615656771996529 0.001326615656771996529 (5, 1) (6, 2)
+2 distinct, jitter threshold bracket 0.0003316539141929991322055 0.0003316539141929991322065
+3 distinct, jitter threshold bracket 0.003996234471857039584731 0.003996234471857039584731
+Bins 1 known accuracy 1/2 hidden shift B 12
+Bins 2 known accuracy 3/4 hidden shift B 9
+Bins 3 known accuracy 3/4 hidden shift B 7
+Bins 4 known accuracy 2/3 hidden shift B 8
+Bins 8 known accuracy 5/6 hidden shift B 5
+Bins 10 known accuracy 11/12 hidden shift B 6
+Bins 16 known accuracy 11/12 hidden shift B 4
+Bins 32 known accuracy 1 hidden shift B 3
+Bins 64 known accuracy 1 hidden shift B 2
+Bins 128 known accuracy 1 hidden shift B 2
+Bins 256 known accuracy 1 hidden shift B 1
+Bins 512 known accuracy 1 hidden shift B 2
+Bins 1024 known accuracy 1 hidden shift B 1
+Nested 144 real ages per side, normalized gap at order 144 131719325311867293/1953125000000000000 0.06744029455967605
+Cross differences 20736 minimum spacing 7.149385732999405245e-8 7.149385732999405245e-8 (12, 65) (7, 62)
+Nested two-event jitter bound 1.78734643324985131e-8 1.78734643324985131e-8
+Nested bins 1 known accuracy 1/2 B 144
+Nested bins 2 known accuracy 73/144 B 142
+Nested bins 4 known accuracy 37/72 B 140
+Nested bins 16 known accuracy 25/48 B 138
+Nested bins 32 known accuracy 79/144 B 130
+Nested bins 64 known accuracy 103/144 B 82
+Nested bins 256 known accuracy 43/48 B 44
+Nested bins 512 known accuracy 139/144 B 31
+Nested bins 1024 known accuracy 47/48 B 20
+Nested bins 4096 known accuracy 143/144 B 7
+Nested bins 65536 known accuracy 1 B 3
+Nested bins 1000000 known accuracy 1 B 2
+Nested bins 10000000 known accuracy 1 B 1
+Next integer lists [1, 12, 25, 33, 66, 85, 91, 130, 132, 144, 174, 213, 214, 226, 238, 279, 292, 303, 325, 327] [4, 6, 28, 39, 52, 93, 105, 117, 118, 157, 187, 199, 201, 240, 246, 265, 298, 306, 319, 330] B minus A gap 284058520685355539515392000
+Continuous successor gap 26
+swirl raw, R2, R4, R6, R8, R10, total 13/48 8/3 -4 7/3 -11/6 25/16 1
+z times swirl raw, R2, R4, R6, R8, R10, total -195/16 8 -28 171/5 -55/2 2119/80 1
+curl of swirl raw, R2, R4, R6, R8, R10, total 65/16 -8/3 76/15 -5 163/30 -283/48 1
+outward raw, R2, R4, R6, R8, R10, total 328289/5904 -856/369 3668/369 -9301/369 37333/738 -517225/5904 1
+reversed raw, R2, R4, R6, R8, R10, total 328289/5904 -856/369 3668/369 -9301/369 37333/738 -517225/5904 1
+All checks passed
+
+=== Fifteenth rung ===
+
+Python output
+SymPy 1.14.0
+Integer ages (1, 12, 25, 33, 66, 85, 91, 130, 132, 144, 174, 213, 214, 226, 238, 279, 292, 303, 325, 327) (4, 6, 28, 39, 52, 93, 105, 117, 118, 157, 187, 199, 201, 240, 246, 265, 298, 306, 319, 330)
+Raw 13 sums 1311675990434126284798950347185810 1311676274492646970154489862577810 half-gap ppm 0.10828073853561734
+Degree 20 midpoint real roots 12. Repaired 20 real roots, agreement to 19.
+Triple contrast 116321964220653093431553024000
+Clock 63 calibrated (Fraction(17, 20), 0.6622556248918265) triple replacement, distinct [(Fraction(49, 80), 0.09692808129399194), (Fraction(12, 19), 0.1244406089546516)] B 12
+Clock 90 calibrated (Fraction(19, 20), 0.9) triple replacement, distinct [(Fraction(343, 500), 0.2557790825494603), (Fraction(409, 570), 0.31577818754953724)] B 12
+Clock 119 calibrated (Fraction(1, 1), 1.0) triple replacement, distinct [(Fraction(167, 250), 0.26430643513392005), (Fraction(397, 570), 0.3227649839070267)] B 13
+Clock 341 calibrated (Fraction(1, 1), 1.0) triple replacement, distinct [(Fraction(1573, 2000), 0.5588751843474158), (Fraction(238, 285), 0.6536551863712465)] B 12
+Clock 437 calibrated (Fraction(1, 1), 1.0) triple replacement, distinct [(Fraction(631, 800), 0.5684413499740384), (Fraction(191, 228), 0.6648436841801619)] B 12
+Ambiguous full record with four substitutions [1, 12, 25, 33, 66, 78, 85, 90, 91, 130, 132, 144, 160, 172, 174, 213, 238, 279, 292, 303]
+13: 13 real roots per level. Pure gap 2. Mixture gap at 26 = 1.
+Separated intervals 91 jitter bracket 0.0005460625519068422 0.0005460625519068422 closest (5, 10) (4, 12)
+real13 bins / calibrated overlap / maximum overlap
+real13 1 12 12
+real13 2 13 13
+real13 4 5 8
+real13 8 4 8
+real13 16 2 6
+real13 32 0 4
+real13 64 0 4
+real13 128 0 4
+real13 256 0 4
+real13 512 0 2
+real13 1024 0 2
+real13 4096 0 2
+real13 65536 0 2
+real13 1000000 0 2
+real13 10000000 0 2
+real13 100000000 0 2
+real13 1000000000 0 2
+real13 10000000000 0 2
+real13 100000000000 0 2
+real13 1000000000000 0 2
+Direct nesting 260 ages. Gap at 169 138700449553396259529/976562500000000000000 0.14202926034267777
+Direct formal midpoint real roots 12*13=156; repaired 260 agree to 259.
+Separated intervals 33930 jitter bracket 1.1345496844355418e-10 1.1345496844355418e-10 closest (94, 141) (19, 198)
+direct260 bins / calibrated overlap / maximum overlap
+direct260 1 260 260
+direct260 2 260 260
+direct260 4 252 252
+direct260 8 251 251
+direct260 16 238 238
+direct260 32 219 219
+direct260 64 175 175
+direct260 128 126 136
+direct260 256 72 92
+direct260 512 24 72
+direct260 1024 16 44
+direct260 4096 0 20
+direct260 65536 0 6
+direct260 1000000 0 4
+direct260 10000000 0 4
+direct260 100000000 0 4
+direct260 1000000000 0 4
+direct260 10000000000 0 2
+direct260 100000000000 0 2
+direct260 1000000000000 0 2
+Repaired shared inner. Centered x gap at 260 1.0795210693868056e-52 mixture gap at 520 2.9134143481250807e-105
+Separated intervals 67600 jitter bracket 2.433114193580747e-12 2.433114193580747e-12 closest (12, 12) (0, 0)
+even260 bins / calibrated overlap / maximum overlap
+even260 1 260 260
+even260 2 258 258
+even260 4 258 258
+even260 8 258 258
+even260 16 260 260
+even260 32 260 260
+even260 64 252 252
+even260 128 256 256
+even260 256 244 244
+even260 512 224 224
+even260 1024 198 198
+even260 4096 146 146
+even260 65536 88 88
+even260 1000000 40 40
+even260 10000000 2 12
+even260 100000000 0 9
+even260 1000000000 0 12
+even260 10000000000 0 3
+even260 100000000000 0 1
+even260 1000000000000 0 1
+Next integer pair [1, 12, 30, 33, 63, 66, 76, 85, 91, 129, 130, 132, 141, 142, 144, 174, 181, 211, 213, 214, 223, 225, 226, 264, 270, 279, 289, 292, 322, 325, 343, 354] [4, 6, 36, 39, 49, 57, 90, 93, 105, 109, 115, 118, 154, 156, 157, 168, 187, 198, 199, 201, 237, 240, 246, 250, 262, 265, 298, 306, 316, 319, 349, 351] gap 95443662950279461277171712000
+Next continuous gap 28
+Half-speed ray 7981087/8388608
+Outward raw, six corrections and F in units of pi: [-512/15, -16/3, 24, -320/9, 392/9, -272/5, 968/15, 8/3]
+Reversed raw, six corrections and F in units of pi: [512/15, 16/3, -24, 320/9, -392/9, 272/5, -968/15, -8/3]
+Pure electric raw, six corrections and F in units of pi: [0, 0, 0, 0, 0, 0, 0, 0]
+Balanced raw, six corrections and F in units of pi: [-24/5, -8/3, 32/3, -88/9, 64/9, -104/15, 32/5, 0]
+All tests passed
+
+=== Sixteenth rung ===
+
+Main checks
+SymPy 1.14.0
+p14 U 1173915593938523532311057461920660616
+p14 V 1173915498494860582031596184748948616
+cycle 63 calibrated 25/32 hidden (pairs distinct/repeats, triples distinct/repeats) [Fraction(67, 124), Fraction(69, 128), Fraction(2903, 4960), Fraction(1189, 2048)] max 22
+cycle 90 calibrated 29/32 hidden (pairs distinct/repeats, triples distinct/repeats) [Fraction(285, 496), Fraction(293, 512), Fraction(201, 310), Fraction(5251, 8192)] max 18
+cycle 119 calibrated 31/32 hidden (pairs distinct/repeats, triples distinct/repeats) [Fraction(287, 496), Fraction(295, 512), Fraction(106, 155), Fraction(11009, 16384)] max 17
+cycle 341 calibrated 1 hidden (pairs distinct/repeats, triples distinct/repeats) [Fraction(629, 992), Fraction(645, 1024), Fraction(201, 248), Fraction(26023, 32768)] max 15
+cycle 437 calibrated 1 hidden (pairs distinct/repeats, triples distinct/repeats) [Fraction(637, 992), Fraction(653, 1024), Fraction(511, 620), Fraction(26455, 32768)] max 15
+Shared at +27 [33, 63, 66, 76, 132, 142, 181, 214, 225, 226, 264, 289, 292, 325, 343]
+Nine substitutions can be ambiguous [1, 12, 30, 31, 33, 63, 66, 76, 84, 85, 91, 117, 120, 129, 130, 132, 136, 141, 142, 145, 181, 183, 184, 195, 214, 225, 226, 264, 289, 292, 325, 343]
+cycle 800 calibrated 1 hidden (pairs distinct/repeats, triples distinct/repeats) [Fraction(647, 992), Fraction(663, 1024), Fraction(2061, 2480), Fraction(26689, 32768)] max 15
+Continuous 14 ages per side. Pure gap 2, mixture excess 1 at 28
+Distinct cross differences 196
+ k 2 witness [(4, 10), (1, 8)] threshold*4*N in 31431376569817217831157283877661688824453 31431376569817217831157283877661688824457 about 7.857844142454304e-05
+ k 3 witness [(8, 9), (4, 5), (1, 3)] threshold*4*N in 1484589754943571210771853071841125325102069 1484589754943571210771853071841125325102072 about 0.003711474387358928
+real14 bins / calibrated overlap / maximum overlap
+real14 1 14 14
+real14 2 12 12
+real14 4 6 8
+real14 8 4 8
+real14 16 2 5
+real14 32 0 4
+real14 64 0 2
+real14 128 0 2
+real14 256 0 2
+real14 512 0 1
+real14 1024 0 1
+real14 4096 0 1
+real14 65536 0 1
+real14 1000000 0 1
+real14 10000000 0 1
+real14 100000000 0 1
+real14 1000000000 0 1
+real14 10000000000 0 1
+real14 100000000000 0 1
+real14 1000000000000 0 1
+real14 1000000000000000 0 1
+real14 1000000000000000000 0 1
+real14 100000000000000000000 0 1
+real14 1000000000000000000000000 0 1
+real14 1000000000000000000000000000000 0 1
+real14 1000000000000000000000000000000000 0 1
+Direct nesting 448. First gap at 196 2912709440621321450109/9765625000000000000000 0.2982614467196233 formal midpoint excess at 392 0.05083422319959011
+C196 scores [(Fraction(52171143693807748688933163452567, 163840000000000000000000000000000), 0.31842739070927584), (Fraction(3303988263264664515021246908567, 163840000000000000000000000000000), 0.020165943989652494)]
+Full-record centered error sufficient bound 1.94099754477056e-06
+Distinct cross differences 200704
+ k 2 witness [(158, 288), (193, 351)] threshold*4*N in 165279202056882133604750183314144943 165279202056882133604750183314144947 about 4.1319800514220536e-10
+ k 3 witness [(140, 385), (42, 297), (38, 294)] threshold*4*N in 10712706742620350639793412148965940955 10712706742620350639793412148965940959 about 2.6781766856550877e-08
+direct bins / calibrated overlap / maximum overlap
+direct 1 448 448
+direct 2 444 444
+direct 4 432 432
+direct 8 434 434
+direct 16 414 414
+direct 32 372 372
+direct 64 314 314
+direct 128 190 239
+direct 256 110 190
+direct 512 52 123
+direct 1024 28 94
+direct 4096 4 40
+direct 65536 0 8
+direct 1000000 0 3
+direct 10000000 0 2
+direct 100000000 0 2
+direct 1000000000 0 1
+direct 10000000000 0 1
+direct 100000000000 0 1
+direct 1000000000000 0 1
+direct 1000000000000000 0 1
+direct 1000000000000000000 0 1
+direct 100000000000000000000 0 1
+direct 1000000000000000000000000 0 1
+direct 1000000000000000000000000000000 0 1
+direct 1000000000000000000000000000000000 0 1
+Formal arithmetic midpoint 12 real of 32 and 168 real of 448.
+Alternative equal-weight real lists match mixture through 21 and 307.
+Integer mixture impossible through 27. Square sum and shifted sum 0.9799274246090437 0.0106639618168655
+Direct mixture impossible through 391. Square sum and shifted sum 0.9799368020807077 2.836224259239706e-07
+Reversed order, first gap at 14 2912709440621321450109/9765625000000000000000
+Distinct cross differences 200704
+ k 2 witness [(23, 424), (22, 422)] threshold*4*N in 59261310734307690348727461 59261310734307690348727465 about 1.4815327683576924e-19
+ k 3 witness [(427, 429), (424, 425), (422, 423)] threshold*4*N in 223984014027456545604925655 223984014027456545604925659 about 5.599600350686414e-19
+Shared P inner. First difference 448. Mixture excess order 896.
+Distinct cross differences 200704
+ k 2 witness [(434, 447), (0, 13)] threshold*4*N in 25687796390916 25687796390920 about 6.421949097729e-32
+ k 3 witness [(4, 10), (438, 444), (435, 442)] threshold*4*N in 7514404671005382010981967 7514404671005382010981971 about 1.8786011677513456e-20
+reverse bins / calibrated overlap / maximum overlap
+reverse 1 364 364
+reverse 2 308 336
+reverse 4 336 357
+reverse 8 84 322
+reverse 16 84 266
+reverse 32 56 224
+reverse 64 0 196
+reverse 128 0 140
+reverse 256 0 155
+reverse 512 0 210
+reverse 1024 0 151
+reverse 4096 0 178
+reverse 65536 0 97
+reverse 1000000 0 117
+reverse 10000000 0 104
+reverse 100000000 0 86
+reverse 1000000000 0 50
+reverse 10000000000 0 44
+reverse 100000000000 0 22
+reverse 1000000000000 0 18
+reverse 1000000000000000 0 8
+reverse 1000000000000000000 0 2
+reverse 100000000000000000000 0 1
+reverse 1000000000000000000000000 0 1
+reverse 1000000000000000000000000000000 0 1
+reverse 1000000000000000000000000000000000 0 1
+shared bins / calibrated overlap / maximum overlap
+shared 1 448 448
+shared 2 448 448
+shared 4 448 448
+shared 8 448 448
+shared 16 448 448
+shared 32 448 448
+shared 64 448 448
+shared 128 448 448
+shared 256 444 444
+shared 512 448 448
+shared 1024 448 448
+shared 4096 446 446
+shared 65536 358 358
+shared 1000000 282 282
+shared 10000000 272 272
+shared 100000000 256 256
+shared 1000000000 204 204
+shared 10000000000 140 140
+shared 100000000000 112 112
+shared 1000000000000 108 108
+shared 1000000000000000 48 48
+shared 1000000000000000000 0 4
+shared 100000000000000000000 0 2
+shared 1000000000000000000000000 0 2
+shared 1000000000000000000000000000000 0 2
+shared 1000000000000000000000000000000000 0 1
+Next integer lists [1, 12, 30, 33, 63, 66, 76, 85, 91, 129, 130, 132, 141, 142, 144, 174, 181, 186, 189, 207, 211, 214, 223, 225, 243, 255, 259, 264, 268, 270, 289, 304, 307, 318, 322, 325, 337, 343, 348, 354, 387, 390, 396, 400, 412, 415, 448, 456, 466, 469, 499, 501] [4, 6, 36, 39, 49, 57, 90, 93, 105, 109, 115, 118, 151, 157, 162, 168, 180, 183, 187, 198, 201, 216, 235, 237, 241, 246, 250, 262, 280, 282, 291, 294, 298, 316, 319, 324, 331, 361, 363, 364, 373, 375, 376, 414, 420, 429, 439, 442, 472, 475, 493, 504] gap 214748241638128787873636352000000
+Next continuous gap 30
+swirl raw, R2, R4, R6, R8, R10, R12, total 53/32 8/3 -4 7/3 -11/6 25/16 -133/96 1
+z times swirl raw, R2, R4, R6, R8, R10, R12, total 459/32 8 -28 171/5 -55/2 2119/80 -849/32 1
+curl of swirl raw, R2, R4, R6, R8, R10, R12, total -73/32 -8/3 76/15 -5 163/30 -283/48 203/32 1
+outward raw, R2, R4, R6, R8, R10, R12, total -107657/1312 -856/369 3668/369 -9301/369 37333/738 -517225/5904 1625491/11808 1
+reversed raw, R2, R4, R6, R8, R10, R12, total -107657/1312 -856/369 3668/369 -9301/369 37333/738 -517225/5904 1625491/11808 1
+All tests passed
+
+Independent integer receiver
+Disjoint positive root brackets plus14 14
+Disjoint positive root brackets minus14 14
+Disjoint positive root brackets directU 448
+Disjoint positive root brackets directV 448
+Disjoint positive root brackets Pplus 448
+Disjoint positive root brackets Pminus 448
+Disjoint positive root brackets Qminus 448
+Measured at 1 million bins/tick directU 0.318460782372373 theory 0.31842739070927584
+Measured at 1 million bins/tick directV 0.020172650946998917 theory 0.020165943989652494
+Max overlap at 1 million bins/tick directU directV 3
+Max overlap at 1 million bins/tick Pplus Qminus 117
+Max overlap at 1 million bins/tick Pplus Pminus 282
+Independent receiver passed
+
+=== Seventeenth rung ===
+
+Main checks
+SymPy 1.14.0
+Integer A (1, 12, 30, 33, 63, 66, 76, 85, 91, 129, 130, 132, 141, 142, 144, 174, 181, 186, 189, 207, 211, 214, 223, 225, 243, 255, 259, 264, 268, 270, 289, 304, 307, 318, 322, 325, 337, 343, 348, 354, 387, 390, 396, 400, 412, 415, 448, 456, 466, 469, 499, 501) p15 104497133518642167891027729120470512124600
+Integer B (4, 6, 36, 39, 49, 57, 90, 93, 105, 109, 115, 118, 151, 157, 162, 168, 180, 183, 187, 198, 201, 216, 235, 237, 241, 246, 250, 262, 280, 282, 291, 294, 298, 316, 319, 324, 331, 361, 363, 364, 373, 375, 376, 414, 420, 429, 439, 442, 472, 475, 493, 504) p15 104497133733390409529156516994106864124600
+Blind single-clock periods [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 17, 19, 23, 24, 25, 27, 29, 30, 31, 50, 75, 150]
+Best calibrated disjoint pair of individually blind clocks minimizing worst overlap, then longest period (24, 24, 23, 552)
+Cycle 63 calibrated 21/26 distinct, repeat triples 11927/22100 37783/70304 max 38 shifts [24]
+Cycle 377 calibrated 1 distinct, repeat triples 441/650 5873/8788 max 24 shifts [27, 227, 350]
+Cycle 437 calibrated 1 distinct, repeat triples 3087/4420 48307/70304 max 25 shifts [287]
+Clock overlap at -150 [1, 12, 30, 33, 66, 85, 91, 130, 132, 141, 144, 174, 181, 211, 214, 223, 225, 264, 270, 289, 322, 325, 343, 354, 396]
+Cycle 527 calibrated 1 distinct, repeat triples 7991/11050 12487/17576 max 24 shifts [27, 377]
+Cycle 552 calibrated 1 distinct, repeat triples 3157/4420 49357/70304 max 24 shifts [27, 402]
+Cycle 1024 calibrated 1 distinct, repeat triples 6621/8840 103319/140608 max 24 shifts [27, 874]
+Bispectrum difference nonzero. Cyclotomic remainder degree 395
+Imaginary part, approximation -6.7534728356288e-5
+Imaginary part, approximation 6.7534728356288e-5
+Continuous, 15 real ages each
+Separated windows 120 conflicts 0
+ k 3 witness [(2, 9), (5, 7)] threshold*4*N 3417184978710917449653638111852826219456753414403980 3417184978710917449653638111852826219456753414403985 about 8.542962446777294e-05
+simple grid bins, calibrated overlap, maximum translated overlap, including reversal
+simple 1 13 13 15
+simple 16 2 7 15
+simple 256 0 4 15
+simple 4096 0 2 15
+simple 65536 0 2 15
+simple 1000000 0 2 15
+simple 10000000 0 2 15
+simple 100000000 0 2 15
+simple 10000000000 0 2 15
+simple 1000000000000 0 2 15
+simple 1000000000000000000000000 0 2 15
+simple 1000000000000000000000000000000000000 0 2 15
+simple 10000000000000000000000000000000000000000000000000 0 2 15
+Direct
+Separated windows 304590 conflicts 0
+ k 3 witness [(144, 618), (211, 526)] threshold*4*N 558601118664644419271099214651025909916463861 558601118664644419271099214651025909916463865 about 1.396502796661611e-11
+Direct order 225 562130941736364/59604644775390625 0.009430992229794394 formal midpoint excess at 450 7.708446584664993e-05
+C225 scores [Fraction(-281065470868182, 59604644775390625), Fraction(281065470868182, 59604644775390625)] full centered timing tolerance 4.657280113478713e-08
+direct grid bins, calibrated overlap, maximum translated overlap, including reversal
+direct 1 776 776 780
+direct 16 770 770 780
+direct 256 363 451 780
+direct 4096 28 124 780
+direct 65536 0 20 780
+direct 1000000 0 8 780
+direct 10000000 0 6 780
+direct 100000000 0 4 780
+direct 10000000000 0 4 780
+direct 1000000000000 0 2 780
+direct 1000000000000000000000000 0 2 780
+direct 1000000000000000000000000000000000000 0 2 780
+direct 10000000000000000000000000000000000000000000000000 0 2 780
+Lower bound 26
+Formal midpoint 22 of 52 real, 330 of 780 real. Actual witnesses match through 25 and 389.
+Integer impossible by 33. Certificate 0.9708716417765969 0.011621170137597432
+Direct impossible by 509. Certificate 0.9708786066396459 1.8223956401382853e-07
+Reverse P+ against Q-, order 15
+Separated windows 608400 conflicts 0
+ k 2 witness [(14, 779), (0, 765)] threshold*4*N 111470356 111470360 about 2.7867589e-48
+ k 3 witness [(7, 772), (8, 773), (6, 771)] threshold*4*N 440466566 440466570 about 1.101166415e-47
+Shared P+ against P-, order 780
+Separated windows 608400 conflicts 0
+ k 2 witness [(14, 14), (0, 0)] threshold*4*N 111470356 111470360 about 2.7867589e-48
+ k 3 witness [(7, 5), (9, 7), (5, 2)] threshold*4*N 4344398021355698129377708375 4344398021355698129377708379 about 1.0860995053389245e-28
+reverse grid bins, calibrated overlap, maximum translated overlap, including reversal
+reverse 1 780 780 780
+reverse 16 315 570 780
+reverse 256 0 360 779
+reverse 4096 0 324 776
+reverse 65536 0 209 743
+reverse 1000000 0 228 618
+reverse 10000000 0 202 510
+reverse 100000000 0 171 429
+reverse 10000000000 0 138 317
+reverse 1000000000000 0 120 271
+reverse 1000000000000000000000000 0 13 19
+reverse 1000000000000000000000000000000000000 0 12 12
+reverse 10000000000000000000000000000000000000000000000000 0 1 1
+shared grid bins, calibrated overlap, maximum translated overlap, including reversal
+shared 1 780 780 780
+shared 16 780 780 780
+shared 256 779 779 779
+shared 4096 776 776 776
+shared 65536 743 743 743
+shared 1000000 618 618 618
+shared 10000000 510 510 510
+shared 100000000 429 429 429
+shared 10000000000 317 317 317
+shared 1000000000000 271 271 271
+shared 1000000000000000000000000 16 19 19
+shared 1000000000000000000000000000000000000 0 2 12
+shared 10000000000000000000000000000000000000000000000000 0 1 1
+Next integer pair [1, 12, 30, 33, 48, 50, 63, 66, 76, 80, 83, 85, 91, 101, 130, 132, 134, 137, 141, 142, 144, 149, 153, 159, 181, 189, 195, 206, 207, 211, 212, 214, 223, 224, 227, 231, 242, 243, 245, 259, 260, 264, 268, 270, 279, 281, 285, 289, 290, 304, 306, 307, 318, 322, 325, 326, 335, 337, 338, 342, 343, 354, 360, 368, 390, 396, 400, 405, 407, 408, 412, 415, 417, 419, 448, 458, 464, 466, 469, 473, 483, 486, 499, 501, 516, 519, 537, 548] [4, 6, 36, 39, 45, 49, 56, 57, 74, 77, 90, 105, 107, 109, 110, 115, 118, 120, 135, 151, 157, 168, 173, 176, 180, 183, 185, 187, 188, 198, 216, 218, 230, 233, 235, 237, 241, 246, 250, 251, 258, 262, 267, 269, 280, 282, 287, 291, 298, 299, 303, 308, 312, 314, 316, 319, 331, 333, 351, 361, 362, 364, 366, 369, 373, 376, 381, 392, 398, 414, 429, 431, 434, 439, 440, 442, 444, 459, 472, 475, 492, 493, 500, 504, 510, 513, 543, 545] gap 151182762113242666663039991808000000 continuous gap 32
+Outward raw, seven corrections and F in units of pi: [288/7, -16/3, 24, -320/9, 392/9, -272/5, 968/15, -7904/105, 8/3]
+Reversed raw, seven corrections and F in units of pi: [-288/7, 16/3, -24, 320/9, -392/9, 272/5, -968/15, 7904/105, -8/3]
+Balanced raw, seven corrections and F in units of pi: [32/21, -8/3, 32/3, -88/9, 64/9, -104/15, 32/5, -664/105, 0]
+Pure electric raw, seven corrections and F in units of pi: [0, 0, 0, 0, 0, 0, 0, 0, 0]
+All tests passed
+
+Independent integer receiver
+Disjoint positive root brackets plus 15
+Disjoint positive root brackets minus 15
+Disjoint positive root brackets directA 780
+Disjoint positive root brackets directB 780
+Disjoint positive root brackets Pplus 780
+Disjoint positive root brackets Pminus 780
+Disjoint positive root brackets Qminus 780
+Measured at 100 million bins/tick directA -0.004715528738090929 theory -0.004715496114897197
+Measured at 100 million bins/tick directB 0.004715528738090929 theory 0.004715496114897197
+Max overlap at 100 million bins/tick directA directB 1 4
+Max overlap at 100 million bins/tick directA directB -1 780
+Max overlap at 100 million bins/tick Pplus Qminus 1 171
+Max overlap at 100 million bins/tick Pplus Qminus -1 429
+Max overlap at 100 million bins/tick Pplus Pminus 1 429
+Max overlap at 100 million bins/tick Pplus Pminus -1 171
+Independent receiver passed
+
+=== Eighteenth rung ===
+
+Main checks
+SymPy 1.14.0
+Integer U (1, 12, 30, 33, 48, 50, 63, 66, 76, 80, 83, 85, 91, 101, 130, 132, 134, 137, 141, 142, 144, 149, 153, 159, 181, 189, 195, 206, 207, 211, 212, 214, 223, 224, 227, 231, 242, 243, 245, 259, 260, 264, 268, 270, 279, 281, 285, 289, 290, 304, 306, 307, 318, 322, 325, 326, 335, 337, 338, 342, 343, 354, 360, 368, 390, 396, 400, 405, 407, 408, 412, 415, 417, 419, 448, 458, 464, 466, 469, 473, 483, 486, 499, 501, 516, 519, 537, 548) p16 250081574303047286476934372647685453869681900
+Integer V (4, 6, 36, 39, 45, 49, 56, 57, 74, 77, 90, 105, 107, 109, 110, 115, 118, 120, 135, 151, 157, 168, 173, 176, 180, 183, 185, 187, 188, 198, 216, 218, 230, 233, 235, 237, 241, 246, 250, 251, 258, 262, 267, 269, 280, 282, 287, 291, 298, 299, 303, 308, 312, 314, 316, 319, 331, 333, 351, 361, 362, 364, 366, 369, 373, 376, 381, 392, 398, 414, 429, 431, 434, 439, 440, 442, 444, 459, 472, 475, 492, 493, 500, 504, 510, 513, 543, 545) p16 250081574151864524363691705984645462061681900
+Pair minimizing overlap then longest period (39, 22, 19, 418)
+Minimum with individual ages unique too (39, 24, 23, 552)
+Cycle 418 calibrated 1 pairs, triples, triples with replacement 49/87 1223/1892 27395/42592 max 39 shifts [27, 44, 374, 391]
+Cycle 437 calibrated 43/44 pairs, triples, triples with replacement 2119/3828 69425/109736 107297/170368 max 40 shifts [27, 410]
+Cycle 552 calibrated 1 pairs, triples, triples with replacement 2153/3828 9052/13717 1849/2816 max 39 shifts [27, 525]
+Overlap at +27 [33, 63, 66, 76, 83, 101, 132, 134, 137, 142, 195, 207, 212, 214, 243, 245, 260, 264, 268, 285, 289, 307, 318, 325, 326, 335, 343, 360, 396, 400, 408, 419, 458, 466, 469, 486, 499, 519, 537]
+Continuous 16 positive roots per side
+Separated cross-differences 256
+ k 2 threshold times 4N 157869763681721152593294935130955040974030002976535227141161892909079791455348034563057733603619711184 157869763681721152593294935130955040974030002976535227141161892909079791455348034563057733603619711192 about 0.0003946744092043029 [(2, 4), (9, 11)]
+ k 3 threshold times 4N 1003209673416933842214078097450375153929851112197873341136008624659983529961022911470621325119815740749 1003209673416933842214078097450375153929851112197873341136008624659983529961022911470621325119815740762 about 0.0025080241835423347 [(7, 8), (8, 9), (6, 7)]
+Direct order 256. Gap 38974411960387904/1490116119384765625 0.02615528511729645 formal midpoint excess at 512 0.0009406360419047203
+Separated cross-differences 1982464
+ k 2 threshold times 4N 1340536466625619693599634627147310500758819190348879617599200587466189629667492627485088348006 1340536466625619693599634627147310500758819190348879617599200587466189629667492627485088348012 about 3.3513411665640494e-12 [(262, 1274), (252, 1242)]
+ k 3 threshold times 4N 348270274751609811024745045959878722645175592049938727897881976205050363442950059318682593155283 348270274751609811024745045959878722645175592049938727897881976205050363442950059318682593155292 about 8.706756868790246e-10 [(837, 837), (836, 836), (570, 571)]
+stage 4 distinct 88 mean 0.0
+stage 5 distinct 44 mean -1.093419191919192
+stage 6 distinct 44 mean 0.05617010975308642
+stage 7 distinct 44 mean 0.14680128828743225
+stage 8 distinct 44 mean 0.06986137125430546
+stage 4 distinct 88 mean 0.0
+stage 5 distinct 44 mean -1.093419191919192
+stage 6 distinct 44 mean 0.05617010975308642
+stage 7 distinct 44 mean 0.14680128828743225
+stage 8 distinct 44 mean 0.04370608613700901
+C256 scores [Fraction(300730295706150731993367141645015877249, 4304672100000000000000000000000000000000), Fraction(188140369594179466056674085927639877249, 4304672100000000000000000000000000000000)] sufficient timing tolerance 9.977449461859303e-08
+Formal midpoint 48 of 88 and 768 of 1408 real
+15 squared roots bracketed, plus 29 fixed. Real witnesses match through 31 and 511
+Upper 545.1499783395275 0.9836319031553522 0.004448288030298365 0.9836344747674393 5.974533290359463e-08
+Independent certificate match through 575
+Reversed
+Separated cross-differences 1982464
+ k 2 threshold times 4N 6900589630885886421599261528217833044228453447646946684455072 6900589630885886421599261528217833044228453447646946684455088 about 1.7251474077214716e-44 [(0, 1376), (10, 1377)]
+ k 3 threshold times 4N 193321814942668259681891879942658305223795629955305890040735181 193321814942668259681891879942658305223795629955305890040735197 about 4.833045373566706e-43 [(31, 1388), (30, 1386), (28, 1380)]
+Shared
+Separated cross-differences 1982464
+ k 2 threshold times 4N 6564969665573387180488 6564969665573387180504 about 1.6412424163933468e-83 [(1392, 1407), (0, 15)]
+ k 3 threshold times 4N 430092971520706019888445228315859334242000260427400460860263 430092971520706019888445228315859334242000260427400460860279 about 1.075232428801765e-45 [(2, 4), (9, 11), (1401, 1403)]
+Next integer lists [1, 12, 30, 33, 48, 50, 63, 66, 76, 80, 83, 85, 91, 101, 130, 132, 134, 137, 141, 142, 144, 149, 153, 159, 181, 189, 195, 206, 207, 211, 212, 214, 223, 224, 227, 231, 242, 243, 245, 259, 260, 264, 268, 270, 278, 279, 281, 285, 289, 290, 306, 310, 313, 318, 323, 325, 326, 330, 335, 338, 342, 343, 348, 360, 368, 379, 383, 384, 389, 390, 394, 396, 400, 405, 407, 409, 412, 417, 419, 425, 447, 448, 450, 454, 457, 458, 461, 462, 464, 466, 473, 483, 490, 499, 507, 509, 511, 515, 520, 524, 525, 532, 536, 537, 541, 548, 554, 556, 561, 565, 572, 573, 577, 582, 586, 588, 590, 593, 605, 607, 625, 635, 636, 638, 640, 643, 647, 650, 655, 666, 672, 688, 703, 705, 708, 713, 714, 716, 718, 733, 746, 749, 766, 767, 774, 778, 784, 787, 817, 819] [4, 6, 36, 39, 45, 49, 56, 57, 74, 77, 90, 105, 107, 109, 110, 115, 118, 120, 135, 151, 157, 168, 173, 176, 180, 183, 185, 187, 188, 198, 216, 218, 230, 233, 235, 237, 241, 246, 250, 251, 258, 262, 267, 269, 275, 282, 286, 287, 291, 298, 299, 303, 308, 312, 314, 316, 324, 333, 340, 350, 357, 359, 361, 362, 365, 366, 369, 373, 375, 376, 398, 404, 406, 411, 414, 416, 418, 423, 427, 429, 433, 434, 439, 440, 444, 455, 463, 475, 480, 481, 485, 488, 493, 497, 498, 500, 505, 510, 513, 517, 533, 534, 538, 542, 544, 545, 553, 555, 559, 563, 564, 578, 580, 581, 592, 596, 599, 600, 609, 611, 612, 616, 617, 628, 634, 642, 664, 670, 674, 679, 681, 682, 686, 689, 691, 693, 722, 732, 738, 740, 743, 747, 757, 760, 773, 775, 790, 793, 811, 822] gap 704209305923484341316440281841664000000 continuous gap 34
+direct 256 calibrated overlap 858 translated 923
+direct 65536 calibrated overlap 0 translated 46
+direct 1000000 calibrated overlap 0 translated 10
+direct 100000000 calibrated overlap 0 translated 3
+direct 10000000000 calibrated overlap 0 translated 2
+direct 1000000000000 calibrated overlap 0 translated 1
+reversed 256 calibrated overlap 0 translated 624
+reversed 65536 calibrated overlap 0 translated 504
+reversed 1000000 calibrated overlap 0 translated 450
+reversed 100000000 calibrated overlap 0 translated 370
+reversed 10000000000 calibrated overlap 0 translated 336
+reversed 1000000000000 calibrated overlap 0 translated 304
+shared 256 calibrated overlap 1408 translated 1408
+shared 65536 calibrated overlap 1404 translated 1404
+shared 1000000 calibrated overlap 1310 translated 1310
+shared 100000000 calibrated overlap 940 translated 940
+shared 10000000000 calibrated overlap 864 translated 864
+shared 1000000000000 calibrated overlap 844 translated 844
+swirl raw, R2, R4, R6, R8, R10, R12, R14, total 51/128 8/3 -4 7/3 -11/6 25/16 -133/96 161/128 1
+z times swirl raw, R2, R4, R6, R8, R10, R12, R14, total -1615/128 8 -28 171/5 -55/2 2119/80 -849/32 3451/128 1
+curl of swirl raw, R2, R4, R6, R8, R10, R12, R14, total 2873/640 -8/3 76/15 -5 163/30 -283/48 203/32 -4333/640 1
+outward raw, R2, R4, R6, R8, R10, R12, R14, total 1888615/15744 -856/369 3668/369 -9301/369 37333/738 -517225/5904 1625491/11808 -3180499/15744 1
+reversed raw, R2, R4, R6, R8, R10, R12, R14, total 1888615/15744 -856/369 3668/369 -9301/369 37333/738 -517225/5904 1625491/11808 -3180499/15744 1
+All tests passed
+
+Independent integer receiver
+Disjoint root brackets plus 16
+Disjoint root brackets minus 16
+Disjoint root brackets directU 1408
+Disjoint root brackets directV 1408
+Disjoint root brackets Pplus 1408
+Disjoint root brackets Pminus 1408
+Disjoint root brackets Qminus 1408
+Grid 1000000 directU measured 0.06985501824967125 ideal 0.06986137125430546
+Grid 1000000 directV measured 0.043698941452254336 ideal 0.04370608613700901
+Grid 100000000 directU measured 0.06986150856071983 ideal 0.06986137125430546
+Grid 100000000 directV measured 0.04370598048028888 ideal 0.04370608613700901
+Period 418 distinct U,V 82 86 shared, maximum 0 39
+Period 437 distinct U,V 88 87 shared, maximum 4 40
+Period 552 distinct U,V 88 88 shared, maximum 0 39
+directU four-step recovery at 100000 bins/tick 88 labels each with 16 flashes
+directV four-step recovery at 100000 bins/tick 88 labels each with 16 flashes
+Independent receiver passed
+
+Phase intervals
+Numerical screen: margin, i, j, U, V (0.0025823126466486363, 11, -4, -0.0025823126466486363, 0.0027768665585503594)
+Base [0.000017161451744286021358921080124926, 0.0000171614517442860213589210807107939] selected [-0.00258231264664859537573490857055273, -0.00258231264664859537573490854220304]
+Triplet class pairs 3136 split 8 refined tests 3640
+Four changes flip sign [91, 415, 1, 325] [334, 472, 106, 172] [0.000501597474145552652458865034868935, 0.000501597474145552652458865046541611]
+Base [0.00000553294871873935521252814649053717, 0.00000553294871873935521252814681255266] selected [0.00277686655855024996511859899454146, 0.00277686655855024996511859902580007]
+Triplet class pairs 3136 split 8 refined tests 10912
+Four changes flip sign [308, 398, 218, 56] [89, 89, 227, 503] [-0.000536688202543503859494712367678831, -0.000536688202543503859494712355155665]
+Signed receiver passed
+
+=== Nineteenth rung ===
+
+Main checks
+Direct first 289. Mean gap 523493944859388916571045888/1082440341822803020477294921875 0.0004836238309243334 midpoint excess at 578 5.159382569954298e-07
+Folded means -0.0002418119154621667 0.0002418119154621667 jitter limits 3.844675124951942e-06 1.4476114717386448e-09
+Midpoint real roots 80 direct 1360
+Controls first 17 and 2550. Shared midpoint first excess at 5100.
+19 squared roots bracketed, plus 56 fixed. Real witnesses match through 39 and 679
+Upper 819.0920224411858 0.9978444819494323 0.001031174512257178 0.9978448792532375 8.174689746584204e-09
+blind [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 17, 19, 22, 23, 24, 25, 27, 29, 30, 31, 44, 50, 75, 137, 150, 274] line 72 [-27]
+best pairs {'optimal': (29, 30, 870), 'injective': (29, 30, 870), 'both': (29, 30, 870)}
+joint [(418, (137, 137, 22, 88, [44])), (437, (142, 142, 28, 88, [163])), (552, (144, 144, 18, 82, [525])), (870, (150, 150, 0, 72, [843]))]
+period 437 accuracy 68/75 1/2 147849/275650 no unique triangle
+period 552 accuracy 47/50 1/2 3040/5513 triangle 26 27 [749] pairs 27 35 20
+period 870 accuracy 1 1/2 321563/551300 triangle 6 19 [390] pairs 20 27 27
+Next 252 shift 506 gap 6413938358351095380710138087013875712000000 order forecast 324
+Next A (1, 12, 30, 33, 48, 50, 63, 66, 76, 80, 83, 85, 91, 101, 130, 132, 134, 137, 141, 142, 144, 149, 153, 159, 181, 189, 195, 206, 207, 211, 212, 214, 223, 224, 227, 231, 242, 243, 245, 259, 260, 264, 268, 270, 278, 279, 281, 285, 289, 290, 306, 310, 313, 318, 323, 325, 326, 330, 335, 338, 342, 343, 348, 360, 368, 379, 383, 384, 389, 390, 394, 396, 400, 405, 407, 409, 412, 417, 419, 425, 447, 448, 450, 454, 457, 458, 461, 462, 464, 466, 473, 483, 490, 499, 509, 511, 512, 515, 520, 524, 525, 532, 537, 541, 548, 551, 561, 562, 565, 573, 577, 583, 588, 590, 593, 605, 613, 615, 621, 624, 625, 626, 635, 641, 657, 663, 666, 672, 688, 694, 703, 704, 705, 708, 714, 716, 724, 736, 739, 741, 746, 752, 756, 764, 767, 768, 778, 781, 788, 792, 797, 804, 805, 809, 814, 817, 818, 820, 830, 839, 846, 856, 863, 865, 867, 868, 871, 872, 875, 879, 881, 882, 904, 910, 912, 917, 920, 922, 924, 929, 933, 935, 939, 940, 945, 946, 950, 961, 969, 981, 986, 987, 991, 994, 999, 1003, 1004, 1006, 1011, 1016, 1019, 1023, 1039, 1040, 1044, 1048, 1050, 1051, 1059, 1061, 1065, 1069, 1070, 1084, 1086, 1087, 1098, 1102, 1105, 1106, 1115, 1117, 1118, 1122, 1123, 1134, 1140, 1148, 1170, 1176, 1180, 1185, 1187, 1188, 1192, 1195, 1197, 1199, 1228, 1238, 1244, 1246, 1249, 1253, 1263, 1266, 1279, 1281, 1296, 1299, 1317, 1328)
+Next B (4, 6, 36, 39, 45, 49, 56, 57, 74, 77, 90, 105, 107, 109, 110, 115, 118, 120, 135, 151, 157, 168, 173, 176, 180, 183, 185, 187, 188, 198, 216, 218, 230, 233, 235, 237, 241, 246, 250, 251, 258, 262, 267, 269, 275, 282, 286, 287, 291, 298, 299, 303, 308, 312, 314, 316, 324, 333, 340, 350, 357, 359, 361, 362, 365, 366, 369, 373, 375, 376, 398, 404, 406, 411, 414, 416, 418, 423, 427, 429, 433, 434, 439, 440, 444, 455, 463, 475, 480, 481, 485, 488, 493, 497, 498, 500, 505, 513, 517, 518, 533, 534, 538, 539, 544, 553, 559, 564, 569, 578, 581, 589, 591, 592, 597, 599, 600, 609, 612, 617, 628, 634, 642, 648, 659, 664, 665, 670, 681, 687, 695, 701, 712, 717, 720, 729, 730, 732, 737, 738, 740, 748, 751, 760, 765, 770, 776, 785, 790, 791, 795, 796, 811, 812, 816, 824, 829, 831, 832, 836, 841, 844, 848, 849, 854, 866, 874, 885, 889, 890, 895, 896, 900, 902, 906, 911, 913, 915, 918, 923, 925, 931, 953, 954, 956, 960, 963, 964, 967, 968, 970, 972, 979, 989, 996, 1005, 1013, 1015, 1017, 1021, 1026, 1030, 1031, 1038, 1042, 1043, 1047, 1054, 1060, 1062, 1067, 1071, 1078, 1079, 1083, 1088, 1092, 1094, 1096, 1099, 1111, 1113, 1131, 1141, 1142, 1144, 1146, 1149, 1153, 1156, 1161, 1172, 1178, 1194, 1209, 1211, 1214, 1219, 1220, 1222, 1224, 1239, 1252, 1255, 1272, 1273, 1280, 1284, 1290, 1293, 1323, 1325)
+Outward raw, eight corrections and F in units of pi: [-312/7, -16/3, 24, -320/9, 392/9, -272/5, 968/15, -7904/105, 600/7, 8/3]
+Reversed raw, eight corrections and F in units of pi: [312/7, 16/3, -24, 320/9, -392/9, 272/5, -968/15, 7904/105, -600/7, -8/3]
+Balanced raw, eight corrections and F in units of pi: [-32/7, -8/3, 32/3, -88/9, 64/9, -104/15, 32/5, -664/105, 128/21, 0]
+Pure electric raw, eight corrections and F in units of pi: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Direct
+Separated 3252525 threshold times 4N 12720925152625126999305630975465242984047432407495947833151632292073719165407906600235681506584252688893320652782410208453737820729812185576927291204999874754 12720925152625126999305630975465242984047432407495947833151632292073719165407906600235681506584252688893320652782410208453737820729812185576927291204999874770 about 3.1802312881562816e-14 ((474, 2414), (464, 2518))
+Reversed
+Separated 6502500 threshold times 4N 45570716400108057894229849805920744 45570716400108057894229849805920760 about 1.1392679100027015e-136 ((16, 2549), (0, 2533))
+Shared
+Separated 6502500 threshold times 4N 45570716400108057894229849805920744 45570716400108057894229849805920760 about 1.1392679100027015e-136 ((16, 16), (0, 0))
+
+Independent integer receiver
+A labels recovered 150 copies each 17 measured mean -0.00024180791351190398
+B labels recovered 150 copies each 17 measured mean 0.00024180791351190398
+Direct root signs confirmed. Rows 13084
+All ages A B threshold times 4N 4000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 4000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 about 10.0
+All ages level1 level-1 threshold times 4N 24426309088030555001373702456202134360341248125345965737791061189774381280050620703066270103713895117095528363985952436343466214893615689748202718646305654634922850449850 24426309088030555001373702456202134360341248125345965737791061189774381280050620703066270103713895117095528363985952436343466214893615689748202718646305654634922850449866 about 0.061065772720076385
+All ages directA directB threshold times 4N 1464189232414465321986112467795347744684410949425704263855167400256741534241653210224670382938243923565452896635372544474071171859888792350343409552020123377984191816384 1464189232414465321986112467795347744684410949425704263855167400256741534241653210224670382938243923565452896635372544474071171859888792350343409552020123377984191816400 about 0.0036604730810361635
+All ages Pplus Qminus threshold times 4N 17777777777777777777777777782524918215073955364104697174378747986823998630024009918294095074365629596984505455890533409551752301937504073676794942528186703988113465089931 17777777777777777777777777782524918215073955364104697174378747986823998630024009918294095074365629596984505455890533409551752301937504073676794942528186703988113465089947 about 0.044444444444444446
+All ages Pplus Pminus threshold times 4N 43059269039129351670838792086101157832897516578734491970514379962972975451850485572088097447990355384596842317367798859476465080596890057959870631378306507628675964 43059269039129351670838792086101157832897516578734491970514379962972975451850485572088097447990355384596842317367798859476465080596890057959870631378306507628675980 about 1.0764817259782337e-07
+
+Phase intervals
+A normalized real and imaginary parts [0.00019207240029648353520836161811979191597460634461532668, 0.00019207240029648353520836161811979191597460635337042687] [0.00066362812847054515155484255990529034436768137493977438, 0.00066362812847054515155484255990529034436768138367353421]
+B normalized real and imaginary parts [0.00019207240029648353520836161811979191597460634561727935, 0.00019207240029648353520836161811979191597460635256327281] [-0.00066362812847054515155484255990529034436768138270758034, -0.00066362812847054515155484255990529034436768137589796053]
+A damaged normalized imaginary part [-0.000066431422561272327678852659025485653754807042858150831, -0.000066431422561272327678852659025485653754807034430370355]
+B damaged normalized imaginary part [0.000066431422561272327678852659025485653754807035277929101, 0.000066431422561272327678852659025485653754807042084040912]

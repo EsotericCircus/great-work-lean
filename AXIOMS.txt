@@ -857,3 +857,288 @@
 'Observation.none_ne_verified' depends on axioms: [propext]
 'Observation.empty_hash_inadmissible' depends on axioms: [propext]
 'Observation.witness_injective' depends on axioms: [propext]
+'GreatWorkLean.Ladder.TenthRung.reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.TenthRung.factor_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.TenthRung.factor_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.TenthRung.one_age' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.TenthRung.eighth_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.TenthRung.blend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.TenthRung.signal_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.TenthRung.signal_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.TenthRung.generating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.TenthRung.eighth_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.TenthRung.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.TenthRung.marginals' does not depend on any axioms
+'GreatWorkLean.Ladder.TenthRung.swap' does not depend on any axioms
+'GreatWorkLean.Ladder.TenthRung.decode' does not depend on any axioms
+'GreatWorkLean.Ladder.TenthRung.first_perfect' does not depend on any axioms
+'GreatWorkLean.Ladder.TenthRung.ppm_transition' depends on axioms: [propext]
+'GreatWorkLean.Ladder.TenthRung.next_mirror' does not depend on any axioms
+'GreatWorkLean.Ladder.TenthRung.nine_collision' does not depend on any axioms
+'GreatWorkLean.Ladder.EleventhRung.reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.EleventhRung.factor_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.EleventhRung.factor_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.EleventhRung.profile_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.EleventhRung.profile_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.EleventhRung.triple_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.EleventhRung.triple_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.EleventhRung.triple_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.EleventhRung.blend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.EleventhRung.ray_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.EleventhRung.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.EleventhRung.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.EleventhRung.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.EleventhRung.mirror' does not depend on any axioms
+'GreatWorkLean.Ladder.EleventhRung.blind' does not depend on any axioms
+'GreatWorkLean.Ladder.EleventhRung.old_overlap' does not depend on any axioms
+'GreatWorkLean.Ladder.EleventhRung.new_unique' does not depend on any axioms
+'GreatWorkLean.Ladder.EleventhRung.first_perfect' does not depend on any axioms
+'GreatWorkLean.Ladder.EleventhRung.old_orientation' does not depend on any axioms
+'GreatWorkLean.Ladder.EleventhRung.new_orientation' does not depend on any axioms
+'GreatWorkLean.Ladder.EleventhRung.ppm_transition' depends on axioms: [propext]
+'GreatWorkLean.Ladder.EleventhRung.nine_collision' does not depend on any axioms
+'GreatWorkLean.Ladder.EleventhRung.ten_collision' does not depend on any axioms
+'GreatWorkLean.Ladder.TwelfthRung.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.TwelfthRung.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.TwelfthRung.reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.TwelfthRung.factor_E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.TwelfthRung.factor_F' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.TwelfthRung.profile_E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.TwelfthRung.profile_F' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.TwelfthRung.triple_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.TwelfthRung.triple_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.TwelfthRung.pair_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.TwelfthRung.triple_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.TwelfthRung.blend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.TwelfthRung.both_symmetric' does not depend on any axioms
+'GreatWorkLean.Ladder.TwelfthRung.blind' does not depend on any axioms
+'GreatWorkLean.Ladder.TwelfthRung.calibrated' does not depend on any axioms
+'GreatWorkLean.Ladder.TwelfthRung.first_perfect' does not depend on any axioms
+'GreatWorkLean.Ladder.TwelfthRung.gaps' does not depend on any axioms
+'GreatWorkLean.Ladder.TwelfthRung.old_test' does not depend on any axioms
+'GreatWorkLean.Ladder.TwelfthRung.consecutive' does not depend on any axioms
+'GreatWorkLean.Ladder.TwelfthRung.F_unique' does not depend on any axioms
+'GreatWorkLean.Ladder.TwelfthRung.sharp_overlap' does not depend on any axioms
+'GreatWorkLean.Ladder.TwelfthRung.ppm_transition' depends on axioms: [propext]
+'GreatWorkLean.Ladder.TwelfthRung.ten_collision' does not depend on any axioms
+'GreatWorkLean.Ladder.TwelfthRung.lifted_mirrors' does not depend on any axioms
+'GreatWorkLean.Ladder.TwelfthRung.lifted_collision' does not depend on any axioms
+'GreatWorkLean.Ladder.ThirteenthRung.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.ThirteenthRung.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.ThirteenthRung.reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.ThirteenthRung.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.ThirteenthRung.odd_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.ThirteenthRung.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.ThirteenthRung.reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.ThirteenthRung.pair_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.ThirteenthRung.triple_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.ThirteenthRung.common_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.ThirteenthRung.quadratic_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.ThirteenthRung.mirrors' does not depend on any axioms
+'GreatWorkLean.Ladder.ThirteenthRung.collision' does not depend on any axioms
+'GreatWorkLean.Ladder.ThirteenthRung.blind' does not depend on any axioms
+'GreatWorkLean.Ladder.ThirteenthRung.hidden14' does not depend on any axioms
+'GreatWorkLean.Ladder.ThirteenthRung.consecutive' does not depend on any axioms
+'GreatWorkLean.Ladder.ThirteenthRung.orientation' does not depend on any axioms
+'GreatWorkLean.Ladder.ThirteenthRung.witness' does not depend on any axioms
+'GreatWorkLean.Ladder.ThirteenthRung.calibrated' does not depend on any axioms
+'GreatWorkLean.Ladder.ThirteenthRung.max63' does not depend on any axioms
+'GreatWorkLean.Ladder.ThirteenthRung.max72' does not depend on any axioms
+'GreatWorkLean.Ladder.ThirteenthRung.max90' does not depend on any axioms
+'GreatWorkLean.Ladder.ThirteenthRung.error_bound' depends on axioms: [propext, Quot.sound]
+'GreatWorkLean.Ladder.ThirteenthRung.rounded_mirror' does not depend on any axioms
+'GreatWorkLean.Ladder.ThirteenthRung.successor' does not depend on any axioms
+'GreatWorkLean.Ladder.FourteenthRung.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.FourteenthRung.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.FourteenthRung.factor_U' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.FourteenthRung.factor_V' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.FourteenthRung.even_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.FourteenthRung.even_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.FourteenthRung.constant_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.FourteenthRung.composed_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.FourteenthRung.blend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.FourteenthRung.pair_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.FourteenthRung.triple_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.FourteenthRung.common_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.FourteenthRung.symmetric' does not depend on any axioms
+'GreatWorkLean.Ladder.FourteenthRung.collision' does not depend on any axioms
+'GreatWorkLean.Ladder.FourteenthRung.midpoint_bounds' does not depend on any axioms
+'GreatWorkLean.Ladder.FourteenthRung.blind' does not depend on any axioms
+'GreatWorkLean.Ladder.FourteenthRung.hidden38' does not depend on any axioms
+'GreatWorkLean.Ladder.FourteenthRung.common_lags' does not depend on any axioms
+'GreatWorkLean.Ladder.FourteenthRung.triple_witness' does not depend on any axioms
+'GreatWorkLean.Ladder.FourteenthRung.calibrated' does not depend on any axioms
+'GreatWorkLean.Ladder.FourteenthRung.max63' does not depend on any axioms
+'GreatWorkLean.Ladder.FourteenthRung.max90' does not depend on any axioms
+'GreatWorkLean.Ladder.FourteenthRung.max437' does not depend on any axioms
+'GreatWorkLean.Ladder.FourteenthRung.error_bound' depends on axioms: [propext, Quot.sound]
+'GreatWorkLean.Ladder.FourteenthRung.successor_mirror' does not depend on any axioms
+'GreatWorkLean.Ladder.FourteenthRung.successor' does not depend on any axioms
+'GreatWorkLean.Ladder.FifteenthRung.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.FifteenthRung.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.FifteenthRung.ray_reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.FifteenthRung.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.FifteenthRung.odd_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.FifteenthRung.inside_mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.FifteenthRung.M_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.FifteenthRung.D_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.FifteenthRung.integer_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.FifteenthRung.composition_mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.FifteenthRung.shared_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.FifteenthRung.translation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.FifteenthRung.reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.FifteenthRung.pair_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.FifteenthRung.triple_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.FifteenthRung.common_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.FifteenthRung.common_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.FifteenthRung.at_most_two' depends on axioms: [propext]
+'GreatWorkLean.Ladder.FifteenthRung.real_brackets' depends on axioms: [propext]
+'GreatWorkLean.Ladder.FifteenthRung.mirrors' does not depend on any axioms
+'GreatWorkLean.Ladder.FifteenthRung.collision' does not depend on any axioms
+'GreatWorkLean.Ladder.FifteenthRung.blind' does not depend on any axioms
+'GreatWorkLean.Ladder.FifteenthRung.oriented' does not depend on any axioms
+'GreatWorkLean.Ladder.FifteenthRung.no_duplicate_phases' does not depend on any axioms
+'GreatWorkLean.Ladder.FifteenthRung.calibrated' does not depend on any axioms
+'GreatWorkLean.Ladder.FifteenthRung.exact_shift' does not depend on any axioms
+'GreatWorkLean.Ladder.FifteenthRung.max437' does not depend on any axioms
+'GreatWorkLean.Ladder.FifteenthRung.error_bound' depends on axioms: [propext, Quot.sound]
+'GreatWorkLean.Ladder.FifteenthRung.successor_symmetry' does not depend on any axioms
+'GreatWorkLean.Ladder.FifteenthRung.successor' does not depend on any axioms
+'GreatWorkLean.Ladder.SixteenthRung.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.SixteenthRung.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.SixteenthRung.even_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.SixteenthRung.two_then_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.SixteenthRung.seven_then_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.SixteenthRung.reflected_age' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.SixteenthRung.factor_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.SixteenthRung.nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.SixteenthRung.level_score' does not depend on any axioms
+'GreatWorkLean.Ladder.SixteenthRung.pair_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.SixteenthRung.triple_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.SixteenthRung.pair_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.SixteenthRung.triple_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.SixteenthRung.common_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.SixteenthRung.degree_shift' depends on axioms: [propext]
+'GreatWorkLean.Ladder.SixteenthRung.first_index' does not depend on any axioms
+'GreatWorkLean.Ladder.SixteenthRung.gap_scale' does not depend on any axioms
+'GreatWorkLean.Ladder.SixteenthRung.symmetry' does not depend on any axioms
+'GreatWorkLean.Ladder.SixteenthRung.collision' does not depend on any axioms
+'GreatWorkLean.Ladder.SixteenthRung.blind' does not depend on any axioms
+'GreatWorkLean.Ladder.SixteenthRung.gaps' does not depend on any axioms
+'GreatWorkLean.Ladder.SixteenthRung.triangle' does not depend on any axioms
+'GreatWorkLean.Ladder.SixteenthRung.unique_phases' does not depend on any axioms
+'GreatWorkLean.Ladder.SixteenthRung.calibrated' does not depend on any axioms
+'GreatWorkLean.Ladder.SixteenthRung.exact_shift' does not depend on any axioms
+'GreatWorkLean.Ladder.SixteenthRung.max437' does not depend on any axioms
+'GreatWorkLean.Ladder.SixteenthRung.brackets_P' depends on axioms: [propext]
+'GreatWorkLean.Ladder.SixteenthRung.brackets_Q' depends on axioms: [propext]
+'GreatWorkLean.Ladder.SixteenthRung.low_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.SixteenthRung.mode196' does not depend on any axioms
+'GreatWorkLean.Ladder.SixteenthRung.before196' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.SixteenthRung.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.SixteenthRung.error_bound' depends on axioms: [propext, Quot.sound]
+'GreatWorkLean.Ladder.SixteenthRung.tolerances' does not depend on any axioms
+'GreatWorkLean.Ladder.SeventeenthRung.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.SeventeenthRung.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.SeventeenthRung.three_inside_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.SeventeenthRung.five_inside_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.SeventeenthRung.odd_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.SeventeenthRung.reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.SeventeenthRung.score_reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.SeventeenthRung.common_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.SeventeenthRung.bispectral_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.SeventeenthRung.bispectral_reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.SeventeenthRung.two_flashes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.SeventeenthRung.three_flashes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.SeventeenthRung.direct_mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.SeventeenthRung.control_mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.SeventeenthRung.degree_shift' depends on axioms: [propext]
+'GreatWorkLean.Ladder.SeventeenthRung.index225' does not depend on any axioms
+'GreatWorkLean.Ladder.SeventeenthRung.gap225' does not depend on any axioms
+'GreatWorkLean.Ladder.SeventeenthRung.mirrors' does not depend on any axioms
+'GreatWorkLean.Ladder.SeventeenthRung.collision' does not depend on any axioms
+'GreatWorkLean.Ladder.SeventeenthRung.low_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.SeventeenthRung.mode225' does not depend on any axioms
+'GreatWorkLean.Ladder.SeventeenthRung.before225' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.SeventeenthRung.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.SeventeenthRung.blind' does not depend on any axioms
+'GreatWorkLean.Ladder.SeventeenthRung.triangle' does not depend on any axioms
+'GreatWorkLean.Ladder.SeventeenthRung.unique' does not depend on any axioms
+'GreatWorkLean.Ladder.SeventeenthRung.calibrated' does not depend on any axioms
+'GreatWorkLean.Ladder.SeventeenthRung.exact_shift' does not depend on any axioms
+'GreatWorkLean.Ladder.SeventeenthRung.alias_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.SeventeenthRung.overlap_witness' does not depend on any axioms
+'GreatWorkLean.Ladder.SeventeenthRung.reverse_brackets' depends on axioms: [propext]
+'GreatWorkLean.Ladder.SeventeenthRung.max_two' depends on axioms: [propext]
+'GreatWorkLean.Ladder.SeventeenthRung.error_bound' depends on axioms: [propext, Quot.sound]
+'GreatWorkLean.Ladder.SeventeenthRung.tolerances' does not depend on any axioms
+'GreatWorkLean.Ladder.EighteenthRung.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.EighteenthRung.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.EighteenthRung.four_maps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.EighteenthRung.eight_maps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.EighteenthRung.even_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.EighteenthRung.even_receiver' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.EighteenthRung.difference_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.EighteenthRung.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.EighteenthRung.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.EighteenthRung.reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.EighteenthRung.inner_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.EighteenthRung.nested_order' depends on axioms: [propext]
+'GreatWorkLean.Ladder.EighteenthRung.order256' does not depend on any axioms
+'GreatWorkLean.Ladder.EighteenthRung.reverse_order' does not depend on any axioms
+'GreatWorkLean.Ladder.EighteenthRung.exact_gap' does not depend on any axioms
+'GreatWorkLean.Ladder.EighteenthRung.symmetric' does not depend on any axioms
+'GreatWorkLean.Ladder.EighteenthRung.collision' does not depend on any axioms
+'GreatWorkLean.Ladder.EighteenthRung.low_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.EighteenthRung.mode256' does not depend on any axioms
+'GreatWorkLean.Ladder.EighteenthRung.before256' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.EighteenthRung.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.EighteenthRung.blind' does not depend on any axioms
+'GreatWorkLean.Ladder.EighteenthRung.gap_counts' does not depend on any axioms
+'GreatWorkLean.Ladder.EighteenthRung.triangle' does not depend on any axioms
+'GreatWorkLean.Ladder.EighteenthRung.joint' does not depend on any axioms
+'GreatWorkLean.Ladder.EighteenthRung.wrap' does not depend on any axioms
+'GreatWorkLean.Ladder.EighteenthRung.unwrapped' does not depend on any axioms
+'GreatWorkLean.Ladder.EighteenthRung.harmonic_choice' does not depend on any axioms
+'GreatWorkLean.Ladder.EighteenthRung.bracketsP' depends on axioms: [propext]
+'GreatWorkLean.Ladder.EighteenthRung.bracketsQ' depends on axioms: [propext]
+'GreatWorkLean.Ladder.EighteenthRung.error_bound' depends on axioms: [propext, Quot.sound]
+'GreatWorkLean.Ladder.EighteenthRung.tolerances' does not depend on any axioms
+'GreatWorkLean.Ladder.NineteenthRung.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.NineteenthRung.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.NineteenthRung.odd_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.NineteenthRung.reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.NineteenthRung.score_reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.NineteenthRung.common_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.NineteenthRung.bispectral_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.NineteenthRung.bispectral_reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.NineteenthRung.two_flashes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.NineteenthRung.three_flashes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.NineteenthRung.direct_mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.NineteenthRung.control_mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.NineteenthRung.degree_shift' depends on axioms: [propext]
+'GreatWorkLean.Ladder.NineteenthRung.index289' does not depend on any axioms
+'GreatWorkLean.Ladder.NineteenthRung.gap289' does not depend on any axioms
+'GreatWorkLean.Ladder.NineteenthRung.mirrors' does not depend on any axioms
+'GreatWorkLean.Ladder.NineteenthRung.collision' does not depend on any axioms
+'GreatWorkLean.Ladder.NineteenthRung.low_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.NineteenthRung.mode289' does not depend on any axioms
+'GreatWorkLean.Ladder.NineteenthRung.before289' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.NineteenthRung.first_stretched' depends on axioms: [propext]
+'GreatWorkLean.Ladder.NineteenthRung.blind' does not depend on any axioms
+'GreatWorkLean.Ladder.NineteenthRung.triangle' does not depend on any axioms
+'GreatWorkLean.Ladder.NineteenthRung.unique' does not depend on any axioms
+'GreatWorkLean.Ladder.NineteenthRung.calibrated' does not depend on any axioms
+'GreatWorkLean.Ladder.NineteenthRung.exact_shift' does not depend on any axioms
+'GreatWorkLean.Ladder.NineteenthRung.overlap_witness' does not depend on any axioms
+'GreatWorkLean.Ladder.NineteenthRung.reverse_brackets' depends on axioms: [propext]
+'GreatWorkLean.Ladder.NineteenthRung.max_two' depends on axioms: [propext]
+'GreatWorkLean.Ladder.NineteenthRung.error_bound' depends on axioms: [propext, Quot.sound]
+'GreatWorkLean.Ladder.NineteenthRung.tolerances' does not depend on any axioms
+'GreatWorkLean.Ladder.FoldComposition.degree_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.FoldComposition.fold_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.FoldComposition.order289' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.FoldComposition.two_folds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.FoldComposition.rejected_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.FoldComposition.phase_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreatWorkLean.Ladder.FoldComposition.timing_ambiguity' depends on axioms: [propext, Classical.choice, Quot.sound]
