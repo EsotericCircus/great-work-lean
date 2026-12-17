@@ -1,0 +1,88 @@
+--- echo-test ---
+{
+  "count": 16384,
+  "maxLag": 600,
+  "delay": 436,
+  "errors": 0.1,
+  "echoAtDelay": 0.8096923828125,
+  "controlAtDelay": -0.007568359375,
+  "echoPeak": {
+    "lag": 436,
+    "absoluteScore": 0.8096923828125
+  },
+  "otherEchoPeak": {
+    "lag": 323,
+    "absoluteScore": 0.025390625
+  },
+  "controlPeak": {
+    "lag": 516,
+    "absoluteScore": 0.0244140625
+  }
+}
+
+--- fifth-sweep ---
+{"n":3,"histories":1330,"recoveredProfiles":1330,"ambiguousAfterTwo":351,"ambiguousAfterThree":0,"ambiguousAfterFour":0,"ambiguousAfterFive":0,"ambiguousAfterFourAndPairs":0,"ambiguousAfterFourPairsAndTriples":0}
+{"n":4,"histories":7315,"recoveredProfiles":7315,"ambiguousAfterTwo":5595,"ambiguousAfterThree":104,"ambiguousAfterFour":0,"ambiguousAfterFive":0,"ambiguousAfterFourAndPairs":0,"ambiguousAfterFourPairsAndTriples":0}
+{"n":5,"histories":33649,"recoveredProfiles":33649,"ambiguousAfterTwo":31898,"ambiguousAfterThree":2048,"ambiguousAfterFour":2,"ambiguousAfterFive":0,"ambiguousAfterFourAndPairs":2,"ambiguousAfterFourPairsAndTriples":0}
+
+--- check_sixth ---
+Raw sums: (50, 720, 11600, 195684, 3371600) (50, 720, 11600, 195684, 3396800)
+All integer solutions: [(1, 5, 9, 17, 18), (2, 3, 11, 15, 19)]
+Sharp real oldest-age bounds: 17.532053847305 19.049345070246
+Extra real history at zero constant: [1.34553590670500, 4.07545349770401, 10.0000000000000, 15.9245465022960, 18.6544640932950]
+Fourth powers on younger and older sides: [7187, 6497] difference: -690
+Fourth powers on younger and older sides: [6497, 7187] difference: 690
+swirl: U=1/2, M2''=1, M4''''=-20, J''=4, raw ratio=-5/3, corrected=1
+z times swirl: U=1/4, M2''=1/2, M4''''=-42, J''=6, raw ratio=-7, corrected=1
+curl of swirl: U=5/4, M2''=5/2, M4''''=110, J''=-10, raw ratio=11/3, corrected=1
+
+--- check_seventh ---
+Allowed |K| <= 2960.102788307672
+Elapsed 0 raw tolerance threshold in ppm 3723.184208971101
+Elapsed 64 raw tolerance threshold in ppm 1.0507364787102027
+Elapsed 65 raw tolerance threshold in ppm 0.9844910718819417
+Elapsed 100 raw tolerance threshold in ppm 0.1509683067656631
+1 ppm crossover 64.7588258479285
+(1, 5, 9, 17, 18) central sums = (0, 220, 0, 13684, -12600) raw fifth sum = 3371600
+(2, 3, 11, 15, 19) central sums = (0, 220, 0, 13684, 12600) raw fifth sum = 3396800
+Six-packet sums (72, 1228, 23472, 472036, 9770352, 205745188) (72, 1228, 23472, 472036, 9770352, 206349988)
+Unknown weights, equal moments through order five: {1: 2, 3: 15, 5: 15, 7: 2, 2: 1} {2: 7, 4: 20, 6: 6, 1: 1, 7: 1}
+1001 real-valued histories pass the moment checks.
+Change in oldest age for K plus one at 0 : 0.00016771339662824403
+Change in oldest age for K plus one at -2520 : 0.0005024503976329697
+Change in oldest age for K plus one at -2960.1027883076677 : 0.023581365954918
+Off-axis ray factor at radial velocity c/2 = 203/256
+Outward U = 123*pi**(3/2)/16 raw = -16*pi R1'/2 = -16*pi/3 R3'''/8 = 24*pi radial current = 8*pi/3 normalized = 128/(369*sqrt(pi))
+Reversed U = 123*pi**(3/2)/16 raw = 16*pi R1'/2 = 16*pi/3 R3'''/8 = -24*pi radial current = -8*pi/3 normalized = -128/(369*sqrt(pi))
+Pure electric U = pi**(3/2)/2 raw = 0 R1'/2 = 0 R3'''/8 = 0 radial current = 0 normalized = 0
+Balanced integrated current U = 7*pi**(3/2)/4 raw = -8*pi R1'/2 = -8*pi/3 R3'''/8 = 32*pi/3 radial current = 0 normalized = 0
+
+--- check_eighth ---
+(2, 3, 11, 13, 21, 22) raw = (72, 1228, 23472, 472036, 9770352, 205745188) centered = (0, 364, 0, 33124, 0, 3062884) K = 8100
+(1, 6, 7, 17, 18, 23) raw = (72, 1228, 23472, 472036, 9770352, 206349988) centered = (0, 364, 0, 33124, 0, 3667684) K = 108900
+All integer magnitudes: [(1, 9, 10), (5, 6, 11)]
+6006 one-flash reconstructions. Largest age error (ticks): 7.105427357601002e-14
+Direct quadratic formula maximum age error (ticks): 8.615330671091215e-14
+1 ppm crossover (elapsed ticks): 46.3709888749426
+Last whole tick of guaranteed separation: 46
+Seven-flash sums: (364, 27356, 2299024, 204566180, 18840609424, 1775731779716, 170103522940624) (364, 27356, 2299024, 204566180, 18840609424, 1775731779716, 170201295815824)
+swirl raw, R2, R4, total: 7/3 8/3 -4 1
+z times swirl raw, R2, R4, total: 21 8 -28 1
+curl of swirl raw, R2, R4, total: -7/5 -8/3 76/15 1
+outward raw, R2, R4, total: -2443/369 -856/369 3668/369 1
+reversed raw, R2, R4, total: -2443/369 -856/369 3668/369 1
+
+--- check_ninth ---
+ages (1, 19, 28, 59, 65, 90, 102) raw sums 1-7 (364, 27356, 2299024, 204566180, 18840609424, 1775731779716, 170103522940624) K -6983776800
+ages (2, 14, 39, 45, 76, 85, 103) raw sums 1-7 (364, 27356, 2299024, 204566180, 18840609424, 1775731779716, 170201295815824) K 6983776800
+Equal blend vs K=0: normalized gap at order 14 = 48773138392218240000
+K=0 centered polynomial: x*(x**6 - 4214*x**4 + 4716649*x**2 - 1218798036)
+Admissible |K| bound 7882870042.720532
+Integer solutions: [(1, 19, 28, 59, 65, 90, 102), (2, 14, 39, 45, 76, 85, 103)]
+1 ppm crossover after 113.74349024506237095661165604510355 ticks
+Eight-packet gap at degree eight: 9686476800
+Ray at radial velocity c/2: 1759/2048
+Outward raw, three corrections and F in units of pi: [176/9, -16/3, 24, -320/9, 8/3]
+Reversed raw, three corrections and F in units of pi: [-176/9, 16/3, -24, 320/9, -8/3]
+Pure electric raw, three corrections and F in units of pi: [0, 0, 0, 0, 0]
+Balanced raw, three corrections and F in units of pi: [16/9, -8/3, 32/3, -88/9, 0]

@@ -87,3 +87,10 @@ Every module in `great-work-lean` carries a named boundary or degenerate case so
 | `NivenCardinalPoles` | Only the 4 cardinal poles `{(±1,0), (0,±1)}` have both rational circle coords and rational angle; `(3/5, 4/5)` cannot occur at any `jπ/n` | `(3/5)² + (4/5)² = 1` yet `θ/π ∉ ℚ` | `pythagorean_345_angle_irrat` / `niven_cardinal_poles_iff` | `exact` |
 | `NivenChebyshevBridge` | `twiceCheb 3 = X³ - 3X` and `twiceCheb 4 = X⁴ - 4X² + 2` are monic in `ℤ[X]`, and `2 cos(jπ/n)` annihilates `twiceCheb n - (±2)` | `P.Monic ∧ aeval (2 cos(jπ/n)) P = 0` | `twiceCheb_three_eq` / `twiceCos_isIntegral_root` | `exact` |
 | `AuditChainAndNonceSoundness` | Differing equal-length lists at any index `k` or unequal lengths (`taggedChain`) change final digest; accepted nonce increments `used.card` and never repeats in `Trace` | `taggedChain_tamper`; `accept_unique_trace_idx` | `chainFold_tamper_at` / `accept_unique_trace_idx` | `exact` |
+| `Ladder/InterfaceTest` | Same marginal counts, distinct independence | A shared reading cannot decide independence | `shared_reading_insufficient` | `pinned` |
+| `Ladder/DeepTime` | Matching curves, oldest ages 4 and 5 | No decoder for the oldest age from those curves | `no_oldest_from_curves` | `pinned` |
+| `Ladder/FifthRung` | Five flashes with identical pair counts | Three-point counts separate them | `pairs_blind_five`, `triple_reads_five` | `pinned` |
+| `Ladder/SixthRung` | Same fourth sum, exchanged halves | Split at age 10 | `split_distinguishes` | `pinned` |
+| `Ladder/SeventhRung` | Five moments fail for six packets | Raw threshold ticks 64 and 65 in the five-packet example | `six_collision`, `ppm_transition` | `pinned` |
+| `Ladder/EighthRung` | Sixth sums coincide for seven packets | Seventh sums differ | `seven_collision` | `pinned` |
+| `Ladder/NinthRung` | Seven moments fail for eight packets | Eighth sums differ by 9686476800 | `eight_collision` | `pinned` |

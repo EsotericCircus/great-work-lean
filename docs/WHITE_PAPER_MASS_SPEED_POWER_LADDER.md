@@ -110,3 +110,7 @@ Researchers and physicists are invited to test or falsify the `[HYPOTHESIS]` cla
 1. **Test Energy–Information Operational Bounds:** Evaluate whether any physical protocol beyond Landauer erasure connects higher powers of $c$ ($mc^3 / \varepsilon$ or $\rho c^3 / \varepsilon$) to measurable channel capacity or state-space compression rates.
 2. **Test Collimation & Incidence Limits:** Verify how angular dispersion and non-normal incidence reduce net radiation energy flux below $\rho c^3$, measuring the boundary between directed Poynting flux and object-level $mc^3$.
 3. **Investigate the $mc^4$ Bridge:** Propose or falsify a dimensionally consistent observable at $(M^1 L^4 T^{-4})$ before assigning physical time semantics to rung 4.
+
+## 8. Reproducible follow-up
+
+The [ladder review](ladder/README.md) tests the receiver, radial moments and reflection examples from rungs three through nine. Its Lean statements cover algebra and finite models. The field derivations supply their own assumptions, and the symbolic checks are reproducible in Python. The interpretation of a power of c as information or historical depth remains [HYPOTHESIS].
