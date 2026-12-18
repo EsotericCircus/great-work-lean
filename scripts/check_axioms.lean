@@ -1287,3 +1287,12 @@ import GreatWorkLean
 #print axioms GreatWorkLean.Ladder.FoldComposition.rejected_mode
 #print axioms GreatWorkLean.Ladder.FoldComposition.phase_sum
 #print axioms GreatWorkLean.Ladder.FoldComposition.timing_ambiguity
+-- Newton first-difference theorem and the rung 19 root multisets
+#print axioms GreatWorkLean.Ladder.NewtonGap.psum_first_difference
+#print axioms GreatWorkLean.Ladder.NewtonGap.gap_of_roots
+#print axioms GreatWorkLean.Ladder.NewtonGap.gap_of_polynomials
+#print axioms GreatWorkLean.Ladder.NewtonGap.degree_of_first_difference
+#print axioms GreatWorkLean.Ladder.NewtonGap.P_eq
+#print axioms GreatWorkLean.Ladder.NewtonGap.Q_eq
+#print axioms GreatWorkLean.Ladder.NewtonGap.difference
+#print axioms GreatWorkLean.Ladder.NewtonGap.rung19_gap
