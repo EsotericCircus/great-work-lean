@@ -25,6 +25,9 @@ and discrete fiber-partition identities underlying `GreatWorkLean.CoupledNodeAut
    to `(false, false)` in two steps and remains fixed thereafter (`xor_two_step_collapse`).
 4. **Finite fiber conservation:** `∑ o : O, fiberCard b o = Fintype.card A` (`fiber_card_sum_eq`),
    and injectivity holds iff every fiber has cardinality at most `1` (`inj_iff_fiber_le_one`).
+
+This is a deliberately small model: a node is a two-input yes/no (`Bool`) rule, so the `10 / 16`
+count is about those 16 rules, not a general claim about agency in larger systems.
 -/
 
 namespace BoolCensus

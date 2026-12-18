@@ -4,6 +4,8 @@ So here's the polite version: don't believe us. Build it.
 
 This repo is Lean 4 proofs. Lean is a program that checks every step, and you don't have to trust anyone, including us. Clone it, run `lake build`, and see what passes.
 
+Run `lake exe cache get` before `lake build`, or Mathlib rebuilds from scratch and that takes hours.
+
 What it is: machine-checked maths, with the toolchain and Mathlib pinned. There are no sorry, no admit and no hidden axioms.
 
 What it isn't: a physics claim. Where physics comes in, it comes in as a stated assumption at the top of the file. Lean checks the logic from those assumptions, not whether the universe agrees with them. Some models are small on purpose, and each file says what its model is.
