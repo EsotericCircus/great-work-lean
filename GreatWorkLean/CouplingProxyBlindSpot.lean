@@ -21,6 +21,10 @@ Formalizes structural failure modes of naive alignment proxies:
 3. Minimizing an unconstrained hinge loss `max 0 (δ * I * A * J - C)` attains `0` at
    zero capability (`I = 0`, `C = 0`), whereas pairing it with strict capability floors
    forces `C ≥ δ * I_min * A_min * J_min > 0`.
+
+This is a deliberately tiny model: each policy is a two-input yes/no (`Bool`) function, and the
+hinge-loss part is one scalar formula. The results are about this model, not a general claim
+about real AI systems or how they are trained.
 -/
 
 /-- Policy that adopts a corrective signal `u = true` by inverting its prior action `c`. -/

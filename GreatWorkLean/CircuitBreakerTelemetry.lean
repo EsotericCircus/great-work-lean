@@ -32,6 +32,10 @@ Formalizes finite scalar trajectory telemetry and compression-vs-amnesia witness
    produces identical impurity drop `1 / 2` while raising squared error from `1 / 4` to `1`
    (`overpruning_amnesia_blind_spot`); reopening `p_wrong = 1` to `p_open = 1 / 2` raises impurity
    while lowering error.
+
+The blind-spot results in items 2 and 3 are small worked examples with fixed numbers (short
+traces and one probability). They show that each failure can happen, not how often it happens
+in real systems.
 -/
 
 /-- One-step trajectory drop `H(t) - H(t + 1)` along a finite scalar sequence
