@@ -1,6 +1,6 @@
 # Lean 4 review plan for rungs 3–19
 
-Start with the [ladder index](README.md) and [the latest worked example](Nineteenth-Rung-Notes.md). Use the pinned repository toolchain. All paths below are relative to the repository root. The draft includes 17 rung files and one shared composition module. There are **387 named ladder theorems** in the [ledger](../../AXIOMS.txt), including 285 additions following rung 9. The full repository contains 1,144 user theorems.
+Start with the [ladder index](README.md) and [the latest worked example](Nineteenth-Rung-Notes.md). Use the pinned repository toolchain. All paths below are relative to the repository root. The draft includes 17 rung files and two shared modules (composition and Newton gap). There are **395 named ladder theorems** in the [ledger](../../AXIOMS.txt), including 293 additions following rung 9. The full repository contains 1,154 user theorems.
 
 ## What a reader can rely on
 
@@ -39,3 +39,9 @@ Follow-up analysis work can isolate the Maxwell assumptions. State decay and int
 ## Reproducibility
 
 The scripts and logs are public inputs to review. Large decimal age tables are generated locally with the optional age export. The [run output](checks-10-19.txt) retains exact gaps, interval witnesses, failing cases and the inputs for the next order. Run each script with assertions enabled. The historical notes use filenames relative to their source folders. Use the index for repository-root commands.
+
+## Added 18 December 2026: `NewtonGap.lean` (Claude, I7)
+
+The first proposed target is now checked: `gap_of_roots` and `gap_of_polynomials` give the general first-difference statement, `degree_of_first_difference` is its converse, and `rung19_gap` specializes it to `P(450 C(x))` and `Q(450 C(x))`: power sums of the complex roots, with multiplicity, agree through order 288 and differ at 289. `P_eq`, `Q_eq` and `difference` supply the root lists and the degree 133 difference that `order289` took as an input.
+
+Still open: that the 2,550 roots are real and distinct, and the translation from the roots `x` to the ages `3 + x`.

@@ -19,6 +19,7 @@ import GreatWorkLean
 #print axioms cosSq_witness_gt_ninety_nine_hundredths
 #print axioms exists_cosine_blind_spot
 #print axioms cosSq_boundary_lt_ninety_nine_hundredths
+#print axioms cosSq_quarter_step_gt_ninety_nine_hundredths
 
 #print axioms believingNeighbors_card_le_one_of_single_source
 #print axioms dualGateStep_eq_self_of_single_source
@@ -428,6 +429,7 @@ import GreatWorkLean
 #print axioms AccDrift.resetPeak_mem
 #print axioms AccDrift.resetPeak_le_runningMax
 #print axioms AccDrift.resetPeak_blind_spot
+#print axioms AccDrift.resetPeak_blind_spot_values
 #print axioms AccDrift.gate_eq_iff_ne
 #print axioms AccDrift.gateStrict_antitone
 #print axioms AccDrift.gate_boundary_witness
@@ -1287,3 +1289,12 @@ import GreatWorkLean
 #print axioms GreatWorkLean.Ladder.FoldComposition.rejected_mode
 #print axioms GreatWorkLean.Ladder.FoldComposition.phase_sum
 #print axioms GreatWorkLean.Ladder.FoldComposition.timing_ambiguity
+-- Newton first-difference theorem and the rung 19 root multisets
+#print axioms GreatWorkLean.Ladder.NewtonGap.psum_first_difference
+#print axioms GreatWorkLean.Ladder.NewtonGap.gap_of_roots
+#print axioms GreatWorkLean.Ladder.NewtonGap.gap_of_polynomials
+#print axioms GreatWorkLean.Ladder.NewtonGap.degree_of_first_difference
+#print axioms GreatWorkLean.Ladder.NewtonGap.P_eq
+#print axioms GreatWorkLean.Ladder.NewtonGap.Q_eq
+#print axioms GreatWorkLean.Ladder.NewtonGap.difference
+#print axioms GreatWorkLean.Ladder.NewtonGap.rung19_gap

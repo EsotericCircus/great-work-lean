@@ -100,3 +100,4 @@ import GreatWorkLean.Ladder.SeventeenthRung
 import GreatWorkLean.Ladder.EighteenthRung
 import GreatWorkLean.Ladder.NineteenthRung
 import GreatWorkLean.Ladder.FoldComposition
+import GreatWorkLean.Ladder.NewtonGap

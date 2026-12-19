@@ -24,10 +24,11 @@ This review follows [the original dimensional ladder](../WHITE_PAPER_MASS_SPEED_
 | 18 | [Eight quadratic steps, two clocks and the 256 test](Eighteenth-Rung-Notes.md) | [EighteenthRung](../../GreatWorkLean/Ladder/EighteenthRung.lean) | 32 |
 | 19 | [Seventeenth order, three compositions, timing tolerance and the 289 test](Nineteenth-Rung-Notes.md) | [NineteenthRung](../../GreatWorkLean/Ladder/NineteenthRung.lean) | 31 |
 | Shared | [General degree and phase identities, and exact timing ambiguity](Lean-review.md) | [FoldComposition](../../GreatWorkLean/Ladder/FoldComposition.lean) | 7 |
+| Shared | [Newton first-difference theorem, and rung 19 carried to the complex roots](Lean-review.md) | [NewtonGap](../../GreatWorkLean/Ladder/NewtonGap.lean) | 8 |
 
 ## What is checked
 
-- [FORMAL] The 387 named Lean statements in the table cover discrete models, counterexamples, polynomial identities and conditional reductions. Each appears in the [axiom audit](../../scripts/check_axioms.lean). The induction in EighthRung takes the two-step recurrence as a premise.
+- [FORMAL] The 395 named Lean statements in the table cover discrete models, counterexamples, polynomial identities and conditional reductions. Each appears in the [axiom audit](../../scripts/check_axioms.lean). The induction in EighthRung takes the two-step recurrence as a premise.
 - [CHOSEN] The equal-weight history examples specify what the receiver measures. The field calculations assume a localized source-free solution, sufficient decay and a fixed frame. The notes derive consequences in ordinary mathematics. Neither the PDE nor the measurement apparatus is formalized.
 - [OBSERVED] The companion scripts calculate synthetic examples and exact symbolic checks. No physical receiver was tested.
 - [HYPOTHESIS] A universal relationship between the powers of c and information, accessible history or thermodynamic irreversibility remains unestablished. The two even and odd derivative sequences reduce to energy and signed flow under the stated assumptions.

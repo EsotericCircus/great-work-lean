@@ -90,6 +90,12 @@ public theorem resetPeak_blind_spot :
     resetPeak 0 [1, 3, 1] < runningMax 0 [1, 3, 1] := by
   norm_num [resetPeak, runningMax, max_def]
 
+/-- Exact values on `[1, 3, 1]`: the snapshot tracker ends at `1`, the running maximum
+at `3`. -/
+public theorem resetPeak_blind_spot_values :
+    resetPeak 0 [1, 3, 1] = 1 ∧ runningMax 0 [1, 3, 1] = 3 := by
+  norm_num [resetPeak, runningMax, max_def]
+
 /-- Strict and non-strict threshold gates agree if and only if the sample differs from `τ`. -/
 public theorem gate_eq_iff_ne (τ x : ℝ) :
     (gateStrict τ x ↔ gateNonstrict τ x) ↔ x ≠ τ := by
