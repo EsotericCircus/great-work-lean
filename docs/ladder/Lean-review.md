@@ -1,6 +1,6 @@
 # Lean 4 review plan for rungs 3–19
 
-Start with the [ladder index](README.md) and [the latest worked example](Nineteenth-Rung-Notes.md). Use the pinned repository toolchain. All paths below are relative to the repository root. The draft includes 17 rung files and two shared modules (composition and Newton gap). There are **395 named ladder theorems** in the [ledger](../../AXIOMS.txt), including 293 additions following rung 9. The full repository contains 1,152 user theorems.
+Start with the [ladder index](README.md) and [the latest worked example](Nineteenth-Rung-Notes.md). Use the pinned repository toolchain. All paths below are relative to the repository root. The draft includes 17 rung files and two shared modules (composition and Newton gap). There are **395 named ladder theorems** in the [ledger](../../AXIOMS.txt), including 293 additions following rung 9. The full repository contains 1,154 user theorems.
 
 ## What a reader can rely on
 

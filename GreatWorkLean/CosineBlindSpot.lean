@@ -77,6 +77,14 @@ public theorem exists_cosine_blind_spot :
   ⟨piDist, xDist, piDist_sum_eq_one, xDist_sum_eq_one, piDist_pos, xDist_pos,
     tail_inflation_eq_four, cosSq_witness_gt_ninety_nine_hundredths⟩
 
+/-- A `4.25x` tail state (`85/1000`), with the added mass taken from the first state, still
+passes `99 / 100`, so `4x` is not a sharp cutoff. -/
+public theorem cosSq_quarter_step_gt_ninety_nine_hundredths :
+    (![655 / 1000, 16 / 100, 10 / 100, 85 / 1000] : Fin 4 → ℚ) 3 / piDist 3 = 17 / 4 ∧
+      (99 : ℚ) / 100 <
+        cosSq4 piDist ![655 / 1000, 16 / 100, 10 / 100, 85 / 1000] := by
+  constructor <;> norm_num [cosSq4, normSq4, dotProd4, piDist, Fin.sum_univ_four]
+
 /-- Boundary distribution with `4.5x` tail state (`9/100`), dropping squared cosine below
 `99 / 100`. -/
 public def xBoundaryDist : Fin 4 → ℚ :=
