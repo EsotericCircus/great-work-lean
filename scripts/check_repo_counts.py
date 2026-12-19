@@ -7,6 +7,61 @@ import sys
 
 ROOT = Path(__file__).resolve().parent.parent
 
+# Ladder theorems that existed through rung 9; the review header counts additions after it.
+LADDER_THROUGH_RUNG_9 = 102
+
+DECLARATION = re.compile(
+    r"^\s*(?:@\[[^\]]*\]\s*)?(?:(?:protected|public|nonrec|noncomputable)\s+)*(?:theorem|lemma)\s",
+    re.M,
+)
+
+
+def count_theorems(path: Path) -> int:
+    """Count non-private theorem and lemma declarations outside block comments."""
+    source = re.sub(r"/-.*?-/", "", path.read_text(encoding="utf-8"), flags=re.S)
+    return len(DECLARATION.findall(source))
+
+
+def check_readme_rows(readme: str) -> list[str]:
+    """Every module row that states a theorem count must match its source file."""
+    errors = []
+    for line in readme.splitlines():
+        row = re.match(r"\| `(GreatWorkLean/[^`]+\.lean)`", line)
+        stated = re.findall(r"\((\d+) theorems?\b", line)
+        if not (row and stated and (ROOT / row[1]).is_file()):
+            continue
+        actual = count_theorems(ROOT / row[1])
+        if int(stated[-1]) != actual:
+            errors.append(f"README.md row for {row[1]} says {stated[-1]} theorems, file has {actual}")
+    return errors
+
+
+def check_ladder_review(axioms_lines: list[str]) -> list[str]:
+    """The counts in the ladder review header must match the ledger."""
+    path = ROOT / "docs" / "ladder" / "Lean-review.md"
+    if not path.is_file():
+        return []
+    text = path.read_text(encoding="utf-8")
+    ladder = sum(".Ladder." in line or line.startswith("'Ladder.") for line in axioms_lines)
+    expected = [
+        (r"\*\*([\d,]+) named ladder theorems\*\*", ladder),
+        (r"including ([\d,]+) additions following rung 9", ladder - LADDER_THROUGH_RUNG_9),
+        (r"full repository contains ([\d,]+) user theorems", len(axioms_lines)),
+    ]
+    errors = []
+    for pattern, actual in expected:
+        found = re.search(pattern, text)
+        if not found:
+            errors.append(f"Lean-review.md: no text matches {pattern!r}")
+        elif int(found[1].replace(",", "")) != actual:
+            errors.append(f"Lean-review.md says {found[0]!r}, expected {actual}")
+    index = ROOT / "docs" / "ladder" / "README.md"
+    if index.is_file():
+        stated = re.search(r"The ([\d,]+) named Lean statements", index.read_text(encoding="utf-8"))
+        if not stated or int(stated[1].replace(",", "")) != ladder:
+            errors.append(f"docs/ladder/README.md named statement count should be {ladder}")
+    return errors
+
 
 def main() -> int:
     lean_files = sorted(
@@ -43,6 +98,12 @@ def main() -> int:
     expected_files_snippet = f"({n_files} `.lean` files"
     if expected_files_snippet not in readme:
         errors.append(f"README.md missing file count snippet: {expected_files_snippet!r}")
+
+    if len(set(axioms_lines)) != n_axioms:
+        errors.append("AXIOMS.txt has repeated lines")
+
+    errors += check_readme_rows(readme)
+    errors += check_ladder_review(axioms_lines)
 
     # Verify every imported module appears in README.md (SignFlip/* or module filename)
     for mod in content_modules:
