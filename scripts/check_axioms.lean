@@ -998,6 +998,8 @@ import GreatWorkLean
 #print axioms PteSize11.roots_splitPolynomialMod
 #print axioms PteSize11.splitPolynomialMod_eq_of_dvd
 #print axioms PteSize11.residue_eq_of_dvd_constant
+#print axioms PteSize11.splitPolynomial_sub_eq_C_of_pow_eq
+#print axioms PteSize11.residue_eq_of_pow_eq_of_dvd
 #print axioms PteSize11.sum_pow_eq_of_residue_eq
 #print axioms PteSize11.cyclotomic_dvd_differencePolynomial_of_residue_eq
 #print axioms PteSize11.forcedPolynomial11_monic

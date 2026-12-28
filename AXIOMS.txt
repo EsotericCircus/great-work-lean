@@ -862,6 +862,8 @@
 'PteSize11.roots_splitPolynomialMod' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PteSize11.splitPolynomialMod_eq_of_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PteSize11.residue_eq_of_dvd_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PteSize11.splitPolynomial_sub_eq_C_of_pow_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PteSize11.residue_eq_of_pow_eq_of_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PteSize11.sum_pow_eq_of_residue_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PteSize11.cyclotomic_dvd_differencePolynomial_of_residue_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PteSize11.forcedPolynomial11_monic' depends on axioms: [propext, Classical.choice, Quot.sound]

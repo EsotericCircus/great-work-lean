@@ -14,19 +14,20 @@ This module records the elementary polynomial part of the asymmetric size-11 res
 addendum. It defines difference polynomials for integer multisets after a common
 translation to nonnegative exponents, defines the displayed forced cyclotomic factor,
 and proves its degree and the resulting conditional span and height bounds. It also
-proves the generic modular root-multiset consequence of a constant split-polynomial
-difference and turns equal residue multisets into roots-of-unity sum identities and
-cyclotomic divisibility.
+derives a constant split-polynomial difference from equal power sums via Newton's
+identities and Vieta's formula, proves the generic modular root-multiset consequence,
+and turns equal residue multisets into roots-of-unity sum identities and cyclotomic
+divisibility.
 
-The derivation of that constant difference from PTE power sums and the prime-power norm
-argument remain outside this formalization. Accordingly, no theorem in this file asserts
+The prime-power norm argument remains outside this formalization.
+Accordingly, no theorem in this file asserts
 an unconditional bound for an ideal PTE pair. The explicit divisibility and geometric
 hypotheses below are part of the proved statements, not hidden assumptions.
 -/
 
 namespace PteSize11
 
-open Polynomial
+open Polynomial Finset
 
 /-- Difference polynomial of two multisets with nonnegative translated exponents.
 Repeated entries are retained by `Multiset.map` and `Multiset.sum`. -/
@@ -91,6 +92,147 @@ public theorem residue_eq_of_dvd_constant {A B : Multiset ℤ} {c : ℤ} {p : �
     A.map (fun a => (a : ZMod p)) = B.map fun b => (b : ZMod p) := by
   rw [← roots_splitPolynomialMod A p, ← roots_splitPolynomialMod B p]
   exact congrArg roots (splitPolynomialMod_eq_of_dvd hconstant hc)
+
+/-- The split polynomial associated to an enumeration of `n` integer roots. -/
+private noncomputable def splitPolynomialEnum {n : ℕ} (a : Fin n → ℤ) : ℤ[X] :=
+  ((Finset.univ.val.map a).map fun x => X - C x).prod
+
+private lemma psumEval {n : ℕ} (a : Fin n → ℤ) (k : ℕ) :
+    MvPolynomial.aeval a (MvPolynomial.psum (Fin n) ℤ k) = ∑ i, a i ^ k := by
+  simp [MvPolynomial.psum]
+
+/-- Newton's identities evaluated at an enumerated integer root multiset. -/
+private lemma newtonEval {n : ℕ} (a : Fin n → ℤ) (k : ℕ) :
+    (k : ℤ) * (Finset.univ.val.map a).esymm k =
+      (-1) ^ (k + 1) *
+        ∑ x ∈ HasAntidiagonal.antidiagonal k with x.1 < k,
+          (-1) ^ x.1 * (Finset.univ.val.map a).esymm x.1 * ∑ i, a i ^ x.2 := by
+  have h := congrArg (fun p : MvPolynomial (Fin n) ℤ => MvPolynomial.aeval a p)
+    (MvPolynomial.mul_esymm_eq_sum (Fin n) ℤ k)
+  simpa only [map_mul, map_natCast, map_pow, map_neg, map_one, map_sum,
+    MvPolynomial.aeval_esymm_eq_multiset_esymm, psumEval] using h
+
+private lemma esymmEval_eq_of_pow_eq {n : ℕ} (a b : Fin n → ℤ)
+    (hpow : ∀ k, 1 ≤ k → k < n → (∑ i, a i ^ k) = ∑ i, b i ^ k) :
+    ∀ k, k < n → (Finset.univ.val.map a).esymm k = (Finset.univ.val.map b).esymm k := by
+  intro k
+  induction k using Nat.strong_induction_on with
+  | ind k ih =>
+    intro hkn
+    by_cases hk0 : k = 0
+    · subst k
+      simp only [Multiset.esymm_zero]
+    · apply mul_left_cancel₀ (show (k : ℤ) ≠ 0 by exact_mod_cast hk0)
+      have hsum :
+          (∑ x ∈ HasAntidiagonal.antidiagonal k with x.1 < k,
+            (-1 : ℤ) ^ x.1 * (Finset.univ.val.map a).esymm x.1 * ∑ i, a i ^ x.2) =
+          ∑ x ∈ HasAntidiagonal.antidiagonal k with x.1 < k,
+            (-1 : ℤ) ^ x.1 * (Finset.univ.val.map b).esymm x.1 * ∑ i, b i ^ x.2 := by
+        apply Finset.sum_congr rfl
+        intro x hx
+        have hxanti := (Finset.mem_filter.mp hx).1
+        have hxk := (Finset.mem_filter.mp hx).2
+        have hxadd : x.1 + x.2 = k := HasAntidiagonal.mem_antidiagonal.mp hxanti
+        have hesymm : (Finset.univ.val.map a).esymm x.1 =
+            (Finset.univ.val.map b).esymm x.1 := by
+          by_cases hx0 : x.1 = 0
+          · simp only [hx0, Multiset.esymm_zero]
+          · exact ih x.1 (by omega) (by omega)
+        have hpow' : (∑ i, a i ^ x.2) = ∑ i, b i ^ x.2 :=
+          hpow x.2 (by omega) (by omega)
+        rw [hesymm, hpow']
+      rw [newtonEval a k, newtonEval b k, hsum]
+
+private lemma splitPolynomialEnum_natDegree {n : ℕ} (a : Fin n → ℤ) :
+    (splitPolynomialEnum a).natDegree = n := by
+  unfold splitPolynomialEnum
+  rw [natDegree_multiset_prod_X_sub_C_eq_card]
+  simp
+
+private lemma splitPolynomialEnum_coeff_eq_of_pow_eq {n : ℕ} (a b : Fin n → ℤ)
+    (hpow : ∀ k, 1 ≤ k → k < n → (∑ i, a i ^ k) = ∑ i, b i ^ k)
+    {k : ℕ} (hkpos : 0 < k) (hkn : k ≤ n) :
+    (splitPolynomialEnum a).coeff k = (splitPolynomialEnum b).coeff k := by
+  unfold splitPolynomialEnum
+  rw [Multiset.prod_X_sub_C_coeff _ (by simpa using hkn),
+    Multiset.prod_X_sub_C_coeff _ (by simpa using hkn)]
+  have h := esymmEval_eq_of_pow_eq a b hpow (n - k) (by omega)
+  simpa using congrArg (fun z : ℤ => (-1) ^ (n - k) * z) h
+
+private lemma splitPolynomialEnum_eq_coe {n : ℕ} (a : Fin n → ℤ) :
+    splitPolynomialEnum a = splitPolynomial (List.ofFn a : Multiset ℤ) := by
+  unfold splitPolynomialEnum splitPolynomial
+  rw [List.ofFn_eq_map]
+  rfl
+
+private lemma splitPolynomialEnum_sub_eq_C_of_pow_eq {n : ℕ} (a b : Fin n → ℤ)
+    (hpow : ∀ k, 1 ≤ k → k < n → (∑ i, a i ^ k) = ∑ i, b i ^ k) :
+    splitPolynomialEnum a - splitPolynomialEnum b =
+      C ((splitPolynomialEnum a).coeff 0 - (splitPolynomialEnum b).coeff 0) := by
+  ext k
+  rw [Polynomial.coeff_sub, Polynomial.coeff_C]
+  by_cases hk0 : k = 0
+  · subst k
+    simp
+  · simp only [hk0, ↓reduceIte]
+    by_cases hkn : k ≤ n
+    · rw [splitPolynomialEnum_coeff_eq_of_pow_eq a b hpow (Nat.pos_of_ne_zero hk0) hkn]
+      exact sub_self _
+    · have hlt : n < k := by omega
+      rw [Polynomial.coeff_eq_zero_of_natDegree_lt
+          (by rw [splitPolynomialEnum_natDegree]; exact hlt),
+        Polynomial.coeff_eq_zero_of_natDegree_lt
+          (by rw [splitPolynomialEnum_natDegree]; exact hlt)]
+      exact sub_self _
+
+private lemma splitPolynomial_coe_sub_eq_C_of_list {la lb : List ℤ}
+    (hcard : la.length = lb.length)
+    (hpow : ∀ k, 1 ≤ k → k < la.length →
+      (la.map fun a => a ^ k).sum = (lb.map fun b => b ^ k).sum) :
+    splitPolynomial (la : Multiset ℤ) - splitPolynomial (lb : Multiset ℤ) =
+      C ((splitPolynomial (la : Multiset ℤ)).coeff 0 -
+        (splitPolynomial (lb : Multiset ℤ)).coeff 0) := by
+  induction la using List.ofFnRec with
+  | _ n a =>
+    induction lb using List.ofFnRec with
+    | _ m b =>
+      simp only [List.length_ofFn] at hcard
+      subst m
+      have hpow' : ∀ k, 1 ≤ k → k < n → (∑ i, a i ^ k) = ∑ i, b i ^ k := by
+        intro k hk hkn
+        have h := hpow k hk (by simpa only [List.length_ofFn] using hkn)
+        simpa only [List.map_ofFn, List.sum_ofFn, Function.comp_apply] using h
+      simpa only [← splitPolynomialEnum_eq_coe] using
+        splitPolynomialEnum_sub_eq_C_of_pow_eq a b hpow'
+
+/-- Equal power sums below the common cardinality make two split polynomials differ by exactly
+the difference of their constant coefficients. -/
+public theorem splitPolynomial_sub_eq_C_of_pow_eq {A B : Multiset ℤ}
+    (hcard : A.card = B.card)
+    (hpow : ∀ k, 1 ≤ k → k < A.card →
+      (A.map fun a => a ^ k).sum = (B.map fun b => b ^ k).sum) :
+    splitPolynomial A - splitPolynomial B =
+      C ((splitPolynomial A).coeff 0 - (splitPolynomial B).coeff 0) := by
+  let la := A.toList
+  let lb := B.toList
+  have hcard' : la.length = lb.length := by
+    simpa only [la, lb, Multiset.length_toList] using hcard
+  have hpow' : ∀ k, 1 ≤ k → k < la.length →
+      (la.map fun a => a ^ k).sum = (lb.map fun b => b ^ k).sum := by
+    intro k hk hkn
+    have h := hpow k hk (by simpa only [la, Multiset.length_toList] using hkn)
+    simpa only [la, lb, ← Multiset.map_coe, ← Multiset.sum_coe, Multiset.coe_toList] using h
+  simpa only [la, lb, Multiset.coe_toList] using splitPolynomial_coe_sub_eq_C_of_list hcard' hpow'
+
+/-- Equal lower power sums and divisibility of the constant-coefficient difference force
+equality of the integer root multisets modulo a prime. -/
+public theorem residue_eq_of_pow_eq_of_dvd {A B : Multiset ℤ} {p : ℕ} [Fact p.Prime]
+    (hcard : A.card = B.card)
+    (hpow : ∀ k, 1 ≤ k → k < A.card →
+      (A.map fun a => a ^ k).sum = (B.map fun b => b ^ k).sum)
+    (hc : (p : ℤ) ∣ (splitPolynomial A).coeff 0 - (splitPolynomial B).coeff 0) :
+    A.map (fun a => (a : ZMod p)) = B.map fun b => (b : ZMod p) := by
+  exact residue_eq_of_dvd_constant (splitPolynomial_sub_eq_C_of_pow_eq hcard hpow) hc
 
 /-- Equal residue multisets induce equal sums of powers of any `p`-th root of unity. -/
 public theorem sum_pow_eq_of_residue_eq {R : Type*} [CommSemiring R] {ζ : R} {p : ℕ}
