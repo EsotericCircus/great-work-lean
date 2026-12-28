@@ -15,13 +15,13 @@ addendum. It defines difference polynomials for integer multisets after a common
 translation to nonnegative exponents, defines the displayed forced cyclotomic factor,
 and proves its degree and the resulting conditional span and height bounds. It also
 proves the generic modular root-multiset consequence of a constant split-polynomial
-difference.
+difference and turns equal residue multisets into roots-of-unity sum identities and
+cyclotomic divisibility.
 
-The derivation of that constant difference from PTE power sums, the passage from equal
-root multisets to cyclotomic divisibility, and the prime-power norm argument remain
-outside this formalization. Accordingly, no theorem in this file asserts an unconditional
-bound for an ideal PTE pair. The explicit divisibility and geometric hypotheses below
-are part of the proved statements, not hidden assumptions.
+The derivation of that constant difference from PTE power sums and the prime-power norm
+argument remain outside this formalization. Accordingly, no theorem in this file asserts
+an unconditional bound for an ideal PTE pair. The explicit divisibility and geometric
+hypotheses below are part of the proved statements, not hidden assumptions.
 -/
 
 namespace PteSize11
@@ -91,6 +91,45 @@ public theorem residue_eq_of_dvd_constant {A B : Multiset ℤ} {c : ℤ} {p : �
     A.map (fun a => (a : ZMod p)) = B.map fun b => (b : ZMod p) := by
   rw [← roots_splitPolynomialMod A p, ← roots_splitPolynomialMod B p]
   exact congrArg roots (splitPolynomialMod_eq_of_dvd hconstant hc)
+
+/-- Equal residue multisets induce equal sums of powers of any `p`-th root of unity. -/
+public theorem sum_pow_eq_of_residue_eq {R : Type*} [CommSemiring R] {ζ : R} {p : ℕ}
+    (hζ : ζ ^ p = 1) {A B : Multiset ℕ}
+    (hres : A.map (fun a => (a : ZMod p)) = B.map fun b => (b : ZMod p)) :
+    (A.map fun a => ζ ^ a).sum = (B.map fun b => ζ ^ b).sum := by
+  have hmod : A.map (fun a => a % p) = B.map fun b => b % p := by
+    have hval := congrArg (Multiset.map ZMod.val) hres
+    simpa only [← map_eq_pure_bind, Multiset.fmap_def, Multiset.map_map,
+      Function.comp_apply, ZMod.val_natCast] using hval
+  calc
+    (A.map fun a => ζ ^ a).sum = (A.map fun a => ζ ^ (a % p)).sum := by
+      apply congrArg Multiset.sum
+      apply Multiset.map_congr rfl
+      intro a ha
+      exact pow_eq_pow_mod a hζ
+    _ = (B.map fun b => ζ ^ (b % p)).sum := by
+      have hsum := congrArg (fun s : Multiset ℕ => (s.map fun a => ζ ^ a).sum) hmod
+      simpa only [Multiset.map_map, Function.comp_apply] using hsum
+    _ = (B.map fun b => ζ ^ b).sum := by
+      apply congrArg Multiset.sum
+      apply Multiset.map_congr rfl
+      intro b hb
+      exact (pow_eq_pow_mod b hζ).symm
+
+/-- Equal residue multisets modulo a prime force cyclotomic divisibility of the
+difference polynomial. -/
+public theorem cyclotomic_dvd_differencePolynomial_of_residue_eq {A B : Multiset ℕ} {p : ℕ}
+    (hp : p.Prime)
+    (hres : A.map (fun a => (a : ZMod p)) = B.map fun b => (b : ZMod p)) :
+    cyclotomic p ℤ ∣ differencePolynomial A B := by
+  let ζ : ℂ := Complex.exp (2 * Real.pi * Complex.I / p)
+  have hζ : IsPrimitiveRoot ζ p := by
+    exact Complex.isPrimitiveRoot_exp p hp.ne_zero
+  rw [cyclotomic_eq_minpoly hζ hp.pos]
+  apply minpoly.isIntegrallyClosed_dvd (hζ.isIntegral hp.pos)
+  simp only [differencePolynomial, map_sub, map_multiset_sum, Multiset.map_map,
+    Function.comp_apply, aeval_X_pow]
+  exact sub_eq_zero.mpr (sum_pow_eq_of_residue_eq hζ.pow_eq_one hres)
 
 /-- The product of the prime and prime-power cyclotomic factors in the size-11 addendum. -/
 @[expose] public noncomputable def forcedPolynomial11 : ℤ[X] :=
