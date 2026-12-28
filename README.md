@@ -153,7 +153,7 @@ Directed by Bull. Written, attacked and cross-checked by a team of AI agents, cr
 | `GreatWorkLean/SignFlip/Doubling.lean` | The threshold law is sharp at `2τ`: `0 ≤ τ` and `2τ ≤ T` ⟹ `flipCount T xs ≤ flipCount τ xs` for every list, and for `0 < τ < T` the converse holds: `(∀ xs, flipCount T xs ≤ flipCount τ xs) ↔ 2τ ≤ T` | Verified (`v0.5.1`; 16 theorems) |
 | `GreatWorkLean/SignFlip/Coupling.lean` | Coupled fine/coarse counters: for `0 ≤ τ` and `2τ ≤ T`, both run from a fresh start on the same list, on any step where the coarse (`T`) counter emits, the fine (`τ`) counter's `lastSign` agrees afterwards (`t3`, via the invariant `Coupled τ T f c`); for `0 < τ < T`, `T3` holds universally iff `2τ ≤ T` (`t3_below_double`, `t3_iff_double`) | Verified (`v0.5.3`; 7 theorems) |
 | `GreatWorkLean/ObservedWitness.lean` | Measurement witness for the `.observed` tier: `Observation` carries the run as data (claim, output hash, seat provenance, timestamp); total computable 4-valued integrity verdict (`verified`/`stale`/`unprovenanced`/`inadmissible`) with zero silent failure; `.verified` iff exact hash match on a well-formed record; no promotion from stale or unrecomputed (`none`) records; empty-fingerprint boundary; witness canonicity (issue #31) | Verified (5 theorems; `[propext]` only) |
-| `GreatWorkLean/PteSize11.lean` | Multiset difference polynomial, explicit size-11 forced cyclotomic product of degree 82, and conditional span/height lower bounds | Draft (7 theorems) |
+| `GreatWorkLean/PteSize11.lean` | Multiset difference polynomial, explicit size-11 forced cyclotomic product of degree 82, and conditional span/height lower bounds | Verified (7 theorems) |
 
 ## Separation of Formalism and Conceptual Context
 

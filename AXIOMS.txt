@@ -862,5 +862,5 @@
 'PteSize11.forcedPolynomial11_natDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PteSize11.degree_ge_of_forced_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PteSize11.span_ge_of_forced_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
-'PteSize11.height_ge_of_span_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PteSize11.height_ge_of_span_bound' depends on axioms: [propext, Quot.sound]
 'PteSize11.height_ge_of_forced_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
