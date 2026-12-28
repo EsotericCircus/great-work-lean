@@ -45,7 +45,7 @@ private theorem cyclotomicList_monic (ns : List ℕ) :
   | nil => simp
   | cons n ns ih =>
       simp only [List.map_cons, List.prod_cons]
-      exact (monic_cyclotomic n ℤ).mul ih
+      exact (cyclotomic.monic n ℤ).mul ih
 
 private theorem cyclotomicList_natDegree (ns : List ℕ) :
     (ns.map fun n => cyclotomic n ℤ).prod.natDegree = (ns.map Nat.totient).sum := by
@@ -53,7 +53,7 @@ private theorem cyclotomicList_natDegree (ns : List ℕ) :
   | nil => simp
   | cons n ns ih =>
       simp only [List.map_cons, List.prod_cons, List.sum_cons]
-      rw [(monic_cyclotomic n ℤ).natDegree_mul' (cyclotomicList_monic ns).ne_zero,
+      rw [(cyclotomic.monic n ℤ).natDegree_mul' (cyclotomicList_monic ns).ne_zero,
         natDegree_cyclotomic, ih]
 
 /-- Every factor in `forcedPolynomial11` is monic, hence the product is monic. -/
@@ -63,7 +63,8 @@ public theorem forcedPolynomial11_monic : forcedPolynomial11.Monic := by
 
 /-- The forced size-11 polynomial has degree `11 + φ(2) + ... + φ(19) = 82`. -/
 public theorem forcedPolynomial11_natDegree : forcedPolynomial11.natDegree = 82 := by
-  rw [forcedPolynomial11, forcedPolynomial11_monic.natDegree_mul'
+  have hmon : ((X - 1 : ℤ[X]) ^ 11).Monic := (monic_X_sub_C (1 : ℤ)).pow 11
+  rw [forcedPolynomial11, hmon.natDegree_mul'
       (cyclotomicList_monic [2, 3, 4, 5, 7, 11, 13, 17, 19]).ne_zero]
   rw [natDegree_pow, natDegree_X_sub_C, cyclotomicList_natDegree]
   norm_num [Nat.totient]

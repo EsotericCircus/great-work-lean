@@ -16,7 +16,7 @@ No ideal integer PTE solution of size 11 is known. This addendum does not change
 3. **[OBSERVED]** A standalone exact suffix walk reproduced all 16 known-path controls and five brute-force comparison cells, recovered the known size-8 span-50 witness, and found no size-11 solution through **span 107**. Its five size-11 node counts match the external implementation's published record exactly.
 4. **[UNVERIFIED EXTERNAL REPORT]** Anton Lebed's online research report claims exhaustive asymmetric coverage through **span 249**, including repeated entries, using a second, differently pruned implementation as a cross-check. The source and derivations were inspected here, but the full run was not reproduced and the report has not been treated as peer-reviewed literature.
 
-The new height and span statements are elementary consequences of cited divisibility results and a norm argument, not newly claimed theorems and not Lean formalization.
+The new height and span statements are elementary consequences of cited divisibility results and a norm argument, not newly claimed theorems. The companion `GreatWorkLean/PteSize11.lean` module records the final conditional degree, span, and height steps in Lean; the residue-multiset and norm inputs remain outside that formalization.
 
 ## 2. General Polynomial Formulation
 
@@ -204,7 +204,7 @@ A defensible Lean development could proceed in small independently checkable lem
 4. formalize the prime-power norm inequality and its five size-11 instances;
 5. combine the forced factors into `82 ≤ span` and `41 ≤ height`.
 
-None of those Lean declarations is implemented in this addendum. Computationally, the next meaningful step would be an independently logged reproduction of the external width-250 run, preserving source hashes and receipts, rather than an untracked larger search. The exact residue and polynomial certificates are also suitable targets for a second implementation because they matter more than raw node throughput.
+The companion `GreatWorkLean/PteSize11.lean` module implements the difference polynomial, the explicit forced factor, its degree-82 computation, and conditional degree/span/height lemmas. Items 1–4 remain future work: the module does not prove the forced divisibility for an arbitrary ideal size-11 pair, and its geometric identifications are explicit hypotheses. Computationally, the next meaningful step would be an independently logged reproduction of the external width-250 run, preserving source hashes and receipts, rather than an untracked larger search. The exact residue and polynomial certificates are also suitable targets for a second implementation because they matter more than raw node throughput.
 
 **Bottom line:** asymmetric size 11 remains open. The team now has a general span-82 and height-41 implication, an exact local null run through span 107, and a carefully bounded assessment of the external span-249 report—without confusing any of these with a solution or universal nonexistence proof.
 
