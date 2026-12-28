@@ -991,3 +991,12 @@ import GreatWorkLean
 #print axioms Observation.none_ne_verified
 #print axioms Observation.empty_hash_inadmissible
 #print axioms Observation.witness_injective
+
+-- PteSize11: conditional asymmetric size-11 polynomial degree, span, and height bounds
+#print axioms PteSize11.differencePolynomial_swap
+#print axioms PteSize11.forcedPolynomial11_monic
+#print axioms PteSize11.forcedPolynomial11_natDegree
+#print axioms PteSize11.degree_ge_of_forced_dvd
+#print axioms PteSize11.span_ge_of_forced_dvd
+#print axioms PteSize11.height_ge_of_span_bound
+#print axioms PteSize11.height_ge_of_forced_dvd
