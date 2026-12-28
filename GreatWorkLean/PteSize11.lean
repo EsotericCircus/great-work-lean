@@ -69,7 +69,7 @@ public theorem forcedPolynomial11_natDegree : forcedPolynomial11.natDegree = 82 
   rw [forcedPolynomial11, hmon.natDegree_mul'
       (cyclotomicList_monic [2, 3, 4, 5, 7, 11, 13, 17, 19]).ne_zero]
   rw [natDegree_pow, hdeg, cyclotomicList_natDegree]
-  norm_num [Nat.totient]
+  decide
 
 /-- A nonzero integer polynomial divisible by the forced factor has degree at least 82. -/
 public theorem degree_ge_of_forced_dvd {P : ℤ[X]} (hP : P ≠ 0)
