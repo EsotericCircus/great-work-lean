@@ -13,12 +13,15 @@ public import Mathlib
 This module records the elementary polynomial part of the asymmetric size-11 research
 addendum. It defines difference polynomials for integer multisets after a common
 translation to nonnegative exponents, defines the displayed forced cyclotomic factor,
-and proves its degree and the resulting conditional span and height bounds.
+and proves its degree and the resulting conditional span and height bounds. It also
+proves the generic modular root-multiset consequence of a constant split-polynomial
+difference.
 
-The residue-multiset theorem and prime-power norm argument that justify divisibility by
-`forcedPolynomial11` are **not** formalized here. Accordingly, no theorem in this file
-asserts an unconditional bound for an ideal PTE pair. The explicit divisibility and
-geometric hypotheses below are part of the proved statements, not hidden assumptions.
+The derivation of that constant difference from PTE power sums, the passage from equal
+root multisets to cyclotomic divisibility, and the prime-power norm argument remain
+outside this formalization. Accordingly, no theorem in this file asserts an unconditional
+bound for an ideal PTE pair. The explicit divisibility and geometric hypotheses below
+are part of the proved statements, not hidden assumptions.
 -/
 
 namespace PteSize11
@@ -34,6 +37,60 @@ Repeated entries are retained by `Multiset.map` and `Multiset.sum`. -/
 public theorem differencePolynomial_swap (A B : Multiset ℕ) :
     differencePolynomial B A = -differencePolynomial A B := by
   simp [differencePolynomial]
+
+/-- Monic split polynomial with root multiset `A`, retaining repeated entries. -/
+@[expose] public noncomputable def splitPolynomial (A : Multiset ℤ) : ℤ[X] :=
+  (A.map fun a => X - C a).prod
+
+/-- The split polynomial of `A` after reducing every root modulo `p`. -/
+@[expose] public noncomputable def splitPolynomialMod (A : Multiset ℤ) (p : ℕ) : (ZMod p)[X] :=
+  (A.map fun a => X - C (a : ZMod p)).prod
+
+/-- Integer coefficient reduction commutes with forming the split polynomial. -/
+public theorem map_splitPolynomial (A : Multiset ℤ) (p : ℕ) :
+    (splitPolynomial A).map (Int.castRingHom (ZMod p)) = splitPolynomialMod A p := by
+  unfold splitPolynomial splitPolynomialMod
+  rw [Polynomial.map_multiset_prod]
+  apply congrArg (fun s : Multiset ((ZMod p)[X]) => s.prod)
+  rw [Multiset.map_map]
+  have hbind : (do let a ← A; pure (a : ZMod p)) = A.map fun a : ℤ => (a : ZMod p) := by
+    simp only [← map_eq_pure_bind, Multiset.fmap_def]
+  rw [hbind]
+  rw [Multiset.map_map]
+  apply Multiset.map_congr rfl
+  intro a ha
+  simp
+
+/-- Over a prime field, the roots of the displayed split polynomial are its residue multiset. -/
+public theorem roots_splitPolynomialMod (A : Multiset ℤ) (p : ℕ) [Fact p.Prime] :
+    (splitPolynomialMod A p).roots = A.map fun a => (a : ZMod p) := by
+  simpa only [splitPolynomialMod, Multiset.map_map, Function.comp_apply]
+    using (roots_multiset_prod_X_sub_C (A.map fun a => (a : ZMod p)))
+
+/-- If two split polynomials differ by a constant divisible by `p`, they agree modulo `p`. -/
+public theorem splitPolynomialMod_eq_of_dvd {A B : Multiset ℤ} {c : ℤ} {p : ℕ}
+    (hconstant : splitPolynomial A - splitPolynomial B = C c)
+    (hc : (p : ℤ) ∣ c) :
+    splitPolynomialMod A p = splitPolynomialMod B p := by
+  have hmap := congrArg (Polynomial.map (Int.castRingHom (ZMod p))) hconstant
+  have hzero : (c : ZMod p) = 0 := by
+    exact (ZMod.intCast_zmod_eq_zero_iff_dvd c p).mpr hc
+  have hmap' :
+      (splitPolynomial A).map (Int.castRingHom (ZMod p)) -
+          (splitPolynomial B).map (Int.castRingHom (ZMod p)) = C (c : ZMod p) := by
+    simpa only [Polynomial.map_sub, Polynomial.map_C, Int.coe_castRingHom] using hmap
+  rw [hzero, C_0, sub_eq_zero] at hmap'
+  rw [← map_splitPolynomial A p, ← map_splitPolynomial B p]
+  exact hmap'
+
+/-- A constant difference divisible by a prime forces equality of the root multisets modulo it. -/
+public theorem residue_eq_of_dvd_constant {A B : Multiset ℤ} {c : ℤ} {p : ℕ}
+    [Fact p.Prime]
+    (hconstant : splitPolynomial A - splitPolynomial B = C c)
+    (hc : (p : ℤ) ∣ c) :
+    A.map (fun a => (a : ZMod p)) = B.map fun b => (b : ZMod p) := by
+  rw [← roots_splitPolynomialMod A p, ← roots_splitPolynomialMod B p]
+  exact congrArg roots (splitPolynomialMod_eq_of_dvd hconstant hc)
 
 /-- The product of the prime and prime-power cyclotomic factors in the size-11 addendum. -/
 @[expose] public noncomputable def forcedPolynomial11 : ℤ[X] :=

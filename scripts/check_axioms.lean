@@ -992,8 +992,12 @@ import GreatWorkLean
 #print axioms Observation.empty_hash_inadmissible
 #print axioms Observation.witness_injective
 
--- PteSize11: conditional asymmetric size-11 polynomial degree, span, and height bounds
+-- PteSize11: modular root multisets and conditional degree, span, and height bounds
 #print axioms PteSize11.differencePolynomial_swap
+#print axioms PteSize11.map_splitPolynomial
+#print axioms PteSize11.roots_splitPolynomialMod
+#print axioms PteSize11.splitPolynomialMod_eq_of_dvd
+#print axioms PteSize11.residue_eq_of_dvd_constant
 #print axioms PteSize11.forcedPolynomial11_monic
 #print axioms PteSize11.forcedPolynomial11_natDegree
 #print axioms PteSize11.degree_ge_of_forced_dvd
