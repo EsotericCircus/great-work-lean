@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="795.6pt" height="513.36pt" viewBox="0 0 795.6 513.36" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-27T18:39:33.479006</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 513.36 
+L 795.6 513.36 
+L 795.6 -0 
+L 0 -0 
+z
+" style="fill: #f7f8f5"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 266.391 178.2324 
+L 529.209 178.2324 
+Q 536.463 178.2324 536.463 171.0252 
+L 536.463 95.6268 
+Q 536.463 88.4196 529.209 88.4196 
+L 266.391 88.4196 
+Q 259.137 88.4196 259.137 95.6268 
+L 259.137 171.0252 
+Q 259.137 178.2324 266.391 178.2324 
+z
+" clip-path="url(#pc8a6416cb0)" style="fill: #ffffff; stroke: #d95d4e; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 32.031 316.8324 
+L 244.629 316.8324 
+Q 251.883 316.8324 251.883 309.6252 
+L 251.883 223.1388 
+Q 251.883 215.9316 244.629 215.9316 
+L 32.031 215.9316 
+Q 24.777 215.9316 24.777 223.1388 
+L 24.777 309.6252 
+Q 24.777 316.8324 32.031 316.8324 
+z
+" clip-path="url(#pc8a6416cb0)" style="fill: #ffffff; stroke: #34699a; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 291.501 316.8324 
+L 504.099 316.8324 
+Q 511.353 316.8324 511.353 309.6252 
+L 511.353 223.1388 
+Q 511.353 215.9316 504.099 215.9316 
+L 291.501 215.9316 
+Q 284.247 215.9316 284.247 223.1388 
+L 284.247 309.6252 
+Q 284.247 316.8324 291.501 316.8324 
+z
+" clip-path="url(#pc8a6416cb0)" style="fill: #ffffff; stroke: #7561a8; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 550.971 316.8324 
+L 763.569 316.8324 
+Q 770.823 316.8324 770.823 309.6252 
+L 770.823 223.1388 
+Q 770.823 215.9316 763.569 215.9316 
+L 550.971 215.9316 
+Q 543.717 215.9316 543.717 223.1388 
+L 543.717 309.6252 
+Q 543.717 316.8324 550.971 316.8324 
+z
+" clip-path="url(#pc8a6416cb0)" style="fill: #ffffff; stroke: #2a9d8f; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 32.031 483.1524 
+L 244.629 483.1524 
+Q 251.883 483.1524 251.883 475.9452 
+L 251.883 389.4588 
+Q 251.883 382.2516 244.629 382.2516 
+L 32.031 382.2516 
+Q 24.777 382.2516 24.777 389.4588 
+L 24.777 475.9452 
+Q 24.777 483.1524 32.031 483.1524 
+z
+" clip-path="url(#pc8a6416cb0)" style="fill: #ffffff; stroke: #2a9d8f; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 291.501 483.1524 
+L 504.099 483.1524 
+Q 511.353 483.1524 511.353 475.9452 
+L 511.353 389.4588 
+Q 511.353 382.2516 504.099 382.2516 
+L 291.501 382.2516 
+Q 284.247 382.2516 284.247 389.4588 
+L 284.247 475.9452 
+Q 284.247 483.1524 291.501 483.1524 
+z
+" clip-path="url(#pc8a6416cb0)" style="fill: #ffffff; stroke: #2a9d8f; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 550.971 483.1524 
+L 763.569 483.1524 
+Q 770.823 483.1524 770.823 475.9452 
+L 770.823 389.4588 
+Q 770.823 382.2516 763.569 382.2516 
+L 550.971 382.2516 
+Q 543.717 382.2516 543.717 389.4588 
+L 543.717 475.9452 
+Q 543.717 483.1524 550.971 483.1524 
+z
+" clip-path="url(#pc8a6416cb0)" style="fill: #ffffff; stroke: #34699a; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 140.243612 217.289354 
+Q 224.820144 191.537956 308.113208 166.177342 
+" clip-path="url(#pc8a6416cb0)" style="fill: none; opacity: 0.75; stroke: #5c6b73; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 302.38137 165.204695 
+L 308.113208 166.177342 
+L 303.895988 170.179223 
+z
+" clip-path="url(#pc8a6416cb0)" style="fill: #5c6b73; opacity: 0.75; stroke: #5c6b73; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 397.8 215.869643 
+Q 397.8 197.078476 397.8 179.628949 
+" clip-path="url(#pc8a6416cb0)" style="fill: none; opacity: 0.75; stroke: #5c6b73; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 395.2 184.828949 
+L 397.8 179.628949 
+L 400.4 184.828949 
+z
+" clip-path="url(#pc8a6416cb0)" style="fill: #5c6b73; opacity: 0.75; stroke: #5c6b73; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 655.356388 217.289354 
+Q 570.779856 191.537956 487.486792 166.177342 
+" clip-path="url(#pc8a6416cb0)" style="fill: none; opacity: 0.75; stroke: #5c6b73; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 491.704012 170.179223 
+L 487.486792 166.177342 
+L 493.21863 165.204695 
+z
+" clip-path="url(#pc8a6416cb0)" style="fill: #5c6b73; opacity: 0.75; stroke: #5c6b73; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 23px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172a3a" x="18.36" y="26.604" transform="rotate(-0 18.36 26.604)">Size-11 PTE: evidence has boundaries</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5c6b73" x="18.36" y="51.552" transform="rotate(-0 18.36 51.552)">Each result answers a different question; none may be silently promoted to universal nonexistence.</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #d95d4e" x="275.04" y="118.502203" transform="rotate(-0 275.04 118.502203)">OPEN FRONTIER</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #172a3a" transform="translate(275.04 145.462359)">No ideal integer solution of size 11 is known.</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #172a3a" transform="translate(275.04 159.214652)">Existence remains unresolved.</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #34699a" x="40.68" y="246.014203" transform="rotate(-0 40.68 246.014203)">LITERATURE · SYMMETRIC</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #172a3a" transform="translate(40.68 272.974359)">No symmetric integer solution</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #172a3a" transform="translate(40.68 286.726652)">with height ≤ 3500.</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #172a3a" transform="translate(40.68 300.478945)">Does not cover asymmetric solutions.</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #7561a8" x="300.15" y="246.014203" transform="rotate(-0 300.15 246.014203)">FORMAL IMPLICATION</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #172a3a" transform="translate(300.15 273.020297)">31 | C′₁₁ and C₁₁(A,−A)=−2∏a.</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #172a3a" transform="translate(300.15 287.064621)">Therefore symmetric height ≥ 31,</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #172a3a" transform="translate(300.15 300.816914)">even with repeated entries.</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2a9d8f" x="559.62" y="246.014203" transform="rotate(-0 559.62 246.014203)">OBSERVED · TINY SEARCH</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #172a3a" transform="translate(559.62 272.974359)">2,496,144 candidates checked.</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #172a3a" transform="translate(559.62 286.726652)">Zero survive moments 1, 3, 5.</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #172a3a" transform="translate(559.62 300.478945)">Distinct entries, height ≤ 12 only.</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2a9d8f" x="40.68" y="412.334203" transform="rotate(-0 40.68 412.334203)">OBSERVED · LOCAL CONTROLS</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #172a3a" transform="translate(40.68 439.294359)">Modulo 23 and 29, both published</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #172a3a" transform="translate(40.68 453.046652)">controls match all moments 1–10.</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #172a3a" transform="translate(40.68 466.798945)">These are finite-field solutions.</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2a9d8f" x="300.15" y="412.334203" transform="rotate(-0 300.15 412.334203)">OBSERVED · QUADRATIC</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #172a3a" transform="translate(300.15 439.294359)">Two published real-quadratic witnesses</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #172a3a" transform="translate(300.15 453.046652)">verify exactly through order 10.</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #172a3a" transform="translate(300.15 466.798945)">They are not integer solutions.</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #34699a" x="559.62" y="412.334203" transform="rotate(-0 559.62 412.334203)">RELATED INTEGER WITNESSES</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #172a3a" transform="translate(559.62 439.294359)">Two size-10 witnesses and one size-12</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #172a3a" transform="translate(559.62 453.046652)">witness independently verify exactly.</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #172a3a" transform="translate(559.62 466.798945)">They do not settle size 11.</text>
+   </g>
+   <g id="text_17">
+    <text style="font-style: italic; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5c6b73" x="21.15" y="348.156" transform="rotate(-0 21.15 348.156)">Positive and negative evidence coexist in different domains and scopes.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc8a6416cb0">
+   <rect x="7.2" y="7.2" width="781.2" height="498.96"/>
+  </clipPath>
+ </defs>
+</svg>

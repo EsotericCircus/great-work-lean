@@ -1,0 +1,294 @@
+{
+  "scope": "Two published size-11 symmetric real-quadratic PTE witnesses",
+  "orders_checked": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "cases": [
+    {
+      "name": "A1",
+      "minimal_polynomial": "t^2 + 163*t - 8 = 0",
+      "A_labels": [
+        "-95",
+        "-68-alpha",
+        "-52",
+        "-48",
+        "-13",
+        "-9",
+        "30",
+        "34",
+        "61",
+        "65",
+        "95+alpha"
+      ],
+      "A_coordinates": [
+        [
+          -95,
+          0
+        ],
+        [
+          -68,
+          -1
+        ],
+        [
+          -52,
+          0
+        ],
+        [
+          -48,
+          0
+        ],
+        [
+          -13,
+          0
+        ],
+        [
+          -9,
+          0
+        ],
+        [
+          30,
+          0
+        ],
+        [
+          34,
+          0
+        ],
+        [
+          61,
+          0
+        ],
+        [
+          65,
+          0
+        ],
+        [
+          95,
+          1
+        ]
+      ],
+      "B": "-A",
+      "A_and_B_disjoint": true,
+      "moment_differences": [
+        {
+          "order": 1,
+          "A_minus_B": [
+            0,
+            0
+          ]
+        },
+        {
+          "order": 2,
+          "A_minus_B": [
+            0,
+            0
+          ]
+        },
+        {
+          "order": 3,
+          "A_minus_B": [
+            0,
+            0
+          ]
+        },
+        {
+          "order": 4,
+          "A_minus_B": [
+            0,
+            0
+          ]
+        },
+        {
+          "order": 5,
+          "A_minus_B": [
+            0,
+            0
+          ]
+        },
+        {
+          "order": 6,
+          "A_minus_B": [
+            0,
+            0
+          ]
+        },
+        {
+          "order": 7,
+          "A_minus_B": [
+            0,
+            0
+          ]
+        },
+        {
+          "order": 8,
+          "A_minus_B": [
+            0,
+            0
+          ]
+        },
+        {
+          "order": 9,
+          "A_minus_B": [
+            0,
+            0
+          ]
+        },
+        {
+          "order": 10,
+          "A_minus_B": [
+            0,
+            0
+          ]
+        }
+      ],
+      "arithmetic": "exact integers in Q(t), represented as r+s*t"
+    },
+    {
+      "name": "A2",
+      "minimal_polynomial": "t^2 - 633*t + 30 = 0",
+      "A_labels": [
+        "-589",
+        "-546+beta",
+        "-363",
+        "-185",
+        "-170",
+        "41",
+        "87-beta",
+        "234",
+        "355",
+        "548",
+        "588"
+      ],
+      "A_coordinates": [
+        [
+          -589,
+          0
+        ],
+        [
+          -546,
+          1
+        ],
+        [
+          -363,
+          0
+        ],
+        [
+          -185,
+          0
+        ],
+        [
+          -170,
+          0
+        ],
+        [
+          41,
+          0
+        ],
+        [
+          87,
+          -1
+        ],
+        [
+          234,
+          0
+        ],
+        [
+          355,
+          0
+        ],
+        [
+          548,
+          0
+        ],
+        [
+          588,
+          0
+        ]
+      ],
+      "B": "-A",
+      "A_and_B_disjoint": true,
+      "moment_differences": [
+        {
+          "order": 1,
+          "A_minus_B": [
+            0,
+            0
+          ]
+        },
+        {
+          "order": 2,
+          "A_minus_B": [
+            0,
+            0
+          ]
+        },
+        {
+          "order": 3,
+          "A_minus_B": [
+            0,
+            0
+          ]
+        },
+        {
+          "order": 4,
+          "A_minus_B": [
+            0,
+            0
+          ]
+        },
+        {
+          "order": 5,
+          "A_minus_B": [
+            0,
+            0
+          ]
+        },
+        {
+          "order": 6,
+          "A_minus_B": [
+            0,
+            0
+          ]
+        },
+        {
+          "order": 7,
+          "A_minus_B": [
+            0,
+            0
+          ]
+        },
+        {
+          "order": 8,
+          "A_minus_B": [
+            0,
+            0
+          ]
+        },
+        {
+          "order": 9,
+          "A_minus_B": [
+            0,
+            0
+          ]
+        },
+        {
+          "order": 10,
+          "A_minus_B": [
+            0,
+            0
+          ]
+        }
+      ],
+      "arithmetic": "exact integers in Q(t), represented as r+s*t"
+    }
+  ],
+  "integer_solution_claimed": false
+}

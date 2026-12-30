@@ -1,0 +1,207 @@
+{
+  "scope": "General asymmetric multisets; exact small controls through span 107",
+  "not_claimed": [
+    "No size-11 solution found",
+    "No universal nonexistence claim",
+    "The external span-249 run was not reproduced",
+    "No Lean formalization was produced"
+  ],
+  "required_constant_divisor": 5866372512000,
+  "required_constant_factorization": "2^8*3^4*5^3*7^2*11*13*17*19",
+  "norm_forced_prime_powers": [
+    2,
+    3,
+    4,
+    5,
+    7
+  ],
+  "cyclotomic_indices": [
+    2,
+    3,
+    4,
+    5,
+    7,
+    11,
+    13,
+    17,
+    19
+  ],
+  "class_moduli": [
+    3,
+    4,
+    5,
+    7,
+    11,
+    13,
+    17,
+    19
+  ],
+  "forced_polynomial_degree": 82,
+  "general_span_lower_bound": 82,
+  "general_height_lower_bound": 41,
+  "known_path_controls": [
+    {
+      "size": 2,
+      "width": 4,
+      "alive": true
+    },
+    {
+      "size": 3,
+      "width": 7,
+      "alive": true
+    },
+    {
+      "size": 4,
+      "width": 12,
+      "alive": true
+    },
+    {
+      "size": 5,
+      "width": 19,
+      "alive": true
+    },
+    {
+      "size": 6,
+      "width": 23,
+      "alive": true
+    },
+    {
+      "size": 2,
+      "width": 3,
+      "alive": true
+    },
+    {
+      "size": 3,
+      "width": 5,
+      "alive": true
+    },
+    {
+      "size": 4,
+      "width": 8,
+      "alive": true
+    },
+    {
+      "size": 6,
+      "width": 17,
+      "alive": true
+    },
+    {
+      "size": 8,
+      "width": 51,
+      "alive": true
+    },
+    {
+      "size": 9,
+      "width": 199,
+      "alive": true
+    },
+    {
+      "size": 9,
+      "width": 349,
+      "alive": true
+    },
+    {
+      "size": 10,
+      "width": 627,
+      "alive": true
+    },
+    {
+      "size": 10,
+      "width": 1031,
+      "alive": true
+    },
+    {
+      "size": 12,
+      "width": 303,
+      "alive": true
+    },
+    {
+      "size": 7,
+      "width": 103,
+      "alive": true
+    }
+  ],
+  "brute_force_cells": [
+    {
+      "size": 2,
+      "width": 8,
+      "forms": 12,
+      "matches_brute": true
+    },
+    {
+      "size": 3,
+      "width": 12,
+      "forms": 8,
+      "matches_brute": true
+    },
+    {
+      "size": 4,
+      "width": 16,
+      "forms": 6,
+      "matches_brute": true
+    },
+    {
+      "size": 5,
+      "width": 22,
+      "forms": 2,
+      "matches_brute": true
+    },
+    {
+      "size": 6,
+      "width": 24,
+      "forms": 2,
+      "matches_brute": true
+    }
+  ],
+  "size_8_positive_control": {
+    "children": 17271,
+    "spans": [
+      50
+    ]
+  },
+  "size_11_observed_walks": [
+    {
+      "width": 84,
+      "maximum_span_covered": 83,
+      "children": 96745,
+      "matches_external_record": true,
+      "ideal_solutions": 0,
+      "seconds": 1.1078872680664062
+    },
+    {
+      "width": 90,
+      "maximum_span_covered": 89,
+      "children": 198307,
+      "matches_external_record": true,
+      "ideal_solutions": 0,
+      "seconds": 2.39265775680542
+    },
+    {
+      "width": 96,
+      "maximum_span_covered": 95,
+      "children": 389272,
+      "matches_external_record": true,
+      "ideal_solutions": 0,
+      "seconds": 4.790713310241699
+    },
+    {
+      "width": 102,
+      "maximum_span_covered": 101,
+      "children": 737649,
+      "matches_external_record": true,
+      "ideal_solutions": 0,
+      "seconds": 9.356274366378784
+    },
+    {
+      "width": 108,
+      "maximum_span_covered": 107,
+      "children": 1368313,
+      "matches_external_record": true,
+      "ideal_solutions": 0,
+      "seconds": 18.622787952423096
+    }
+  ],
+  "external_algorithm_source": "https://antonlebed.com/code/l1walk.py",
+  "external_l1walk_sha256": "048563cf3281da98e0a467d601d8053db8ce795d41f2735c04e0600380f4a736",
+  "elapsed_seconds": 38.41594433784485
+}
